@@ -82,7 +82,7 @@ export function parseChapter(file) {
   const dup = ids.filter((x, i) => ids.indexOf(x) !== i);
   if (dup.length) errs.push(`${ch.file}: figure duplicate ${dup.join(', ')}`);
   if (/—/.test(src)) errs.push(`${ch.file}: contiene em dash`);
-  if (/\bCMD\b/.test(src)) errs.push(`${ch.file}: nomina il CMD`);
+  if (/\bCMD\b/.test(src) && !/^00-/.test(ch.file)) errs.push(`${ch.file}: nomina il CMD`);
   return { ch, errs };
 }
 

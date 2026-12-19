@@ -4,7 +4,7 @@ const CH=[
  ['Come si usa il cursore dell\'impazienza',1,'n'],
  ['A cosa serve questa guida',2,'t'],
  ['Scritta da amatori per inesperti',2,'t'],
- ['Grazie a Giovanni Gasperi (inchinatevi)',2,'t'],
+ ['Grazie a Giovanni (inchinatevi)',2,'t'],
  ['Un linguaggio diretto, con parole inventate',3,'t'],
  ['Il mixer di riferimento: un analogico da 22 canali',3,'t'],
  ['Come leggere le figure e i comandi scritti come tasti',4,'n'],

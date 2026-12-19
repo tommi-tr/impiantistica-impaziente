@@ -54,6 +54,8 @@ Ti spiega come funziona un impianto audio in generale e poi, nello specifico, co
 - **corrente e impianto**: da dove viene l'energia e come non farsi male;
 - **il mixer**, pezzo per pezzo;
 - **montaggio, sicurezza e problemi comuni**: cosa fare prima, durante e dopo, e cosa fare quando fischia.
+
+Questa guida è nata per l'impianto del **Centro Missionario della diocesi di Fano Fossombrone Cagli e Pergola (CMD)**, per chi ci monta le feste. Poi è diventata generale, ma qualche scelta viene da lì: il mixer da 22 canali, le casse attive, il quadro elettrico mobile con una linea per l'audio e **due linee per le luci** (destra e sinistra del palco), il palco tipo del capitolo 11. Se una cosa ti sembra strana o troppo specifica, probabilmente è colpa del CMD.
 :::
 
 ::: 3-4
@@ -74,12 +76,12 @@ Cosa significa per te? Che le spiegazioni sono pensate per chi parte da zero e c
 Una promessa: dove una semplificazione potrebbe farti sbagliare qualcosa di importante (la corrente, per dire), te lo dico. Dove la differenza è poca e non ci interessa, passo oltre e basta.
 :::
 
-## Grazie a Giovanni Gasperi (inchinatevi) {#giovanni-gasperi L2}
+## Grazie a Giovanni (inchinatevi) {#giovanni-gasperi L2}
 
-> riassunto 2-4: Tutto nasce da Giovanni Gasperi, che ha insegnato all'autore ciò che sa sugli impianti.
+> riassunto 2-4: Tutto nasce da Giovanni, che ha insegnato all'autore ciò che sa sugli impianti.
 
 ::: 2-4
-Questa guida esiste solo grazie a **Giovanni Gasperi**, che mi ha insegnato tutto ciò che so sugli impianti. Siategli grati anche voi. **Inchinatevi al suo passaggio.**
+Questa guida esiste solo grazie a **Giovanni**, che mi ha insegnato tutto ciò che so sugli impianti. Siategli grati anche voi. **Inchinatevi al suo passaggio.**
 
 Se qualcosa in queste pagine funziona, il merito è suo. Se qualcosa è sbagliato, è colpa mia.
 :::
@@ -114,7 +116,7 @@ Quando una parola è gergo "da palco" e non il termine tecnico, di solito te lo 
 > riassunto 3-4: Gli esempi usano un mixer analogico da 22 canali. Gli stessi concetti valgono per quasi tutti gli altri mixer.
 
 ::: 3-4
-Per dare nomi precisi ai comandi, la guida usa come riferimento **un mixer analogico da 22 canali**. È un modello comune e ben fatto, con un compressore su quattro canali, effetti incorporati e interfaccia USB.
+Per dare nomi precisi ai comandi, la guida usa come riferimento **un mixer analogico da 22 canali**: è quello del CMD, l'impianto che conosco meglio. È un modello comune e ben fatto, con un compressore su quattro canali, effetti incorporati e interfaccia USB.
 
 Gli stessi concetti valgono, più o meno, anche per altri mixer: cambiano la posizione e il nome dei comandi, non il ragionamento. Se il tuo mixer è diverso, la strada del segnale è la stessa.
 
