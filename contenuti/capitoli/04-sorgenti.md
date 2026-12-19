@@ -243,12 +243,59 @@ Il microfono **panoramico** copre una vasta area davanti a sé. Si usa soprattut
 Ah, anche se copre più area di un gelato non pensare che sia infinito: **la voce devi alzarla comunque.** Un panoramico non si usa per sussurrare a tre metri.
 
 Sono tra le cose più costose e delicate di un impianto, quindi: maneggiali con cura e sistemali saldamente. Ricordati di premere il [[48V]], altrimenti non si sente niente.
+:::
 
+::: 2-3
 Forse non sono esattamente panoramici ma "ambientali"... la differenza è poca e non ci interessa.
 :::
 
 ::: 3-4
 Il panoramico è un microfono a **condensatore**, più sensibile del gelato. Questo vuol dire che capta tutto, anche i rumori di fondo, la sedia che scricchiola, il piede che batte sul palco. Un modo per ridurlo è attivare il [[LOW CUT]] sul canale (ne parliamo nel capitolo 6, *Il canale*).
+:::
+
+::: 4
+"Panoramico" è un nome da palco, non da catalogo: nessun costruttore vende un microfono che si chiama così. Per capire cosa hai davvero sul treppiede servono due domande separate, che la gente mescola sempre: **come trasforma il suono in segnale** (il tipo) e **da dove lo sente** (la direttività). Un microfono ha sempre una risposta per tutte e due: "condensatore cardioide", "dinamico supercardioide", "piezo" e così via.
+
+### Domanda 1: come trasforma il suono (il tipo)
+
+- **Dinamico.** Membrana, bobina, magnete: un altoparlante al contrario. Robusto, poco sensibile, niente corrente. È il gelato. Il funzionamento è nel paragrafo *Dinamici e a condensatore*.
+- **A condensatore.** La membrana è un'armatura di un condensatore: sensibilissimo, dettagliato, delicato, vuole il [[48V]] (o una batteria). Ce ne sono di due taglie:
+  - **a piccola membrana** (la "matita", sottile e lunga): preciso, direttività regolare. È il classico microfono da coro e da strumento acustico, quindi quello che di solito chiamiamo panoramico;
+  - **a grande membrana**: più caldo e pieno, da studio e da voce registrata. Dal vivo si vede poco.
+- **Electret.** Un condensatore "precaricato" in fabbrica: la polarizzazione ce l'ha già, gli serve solo un filo di corrente per il preamplificatore (batteria piccola o phantom). Sono quasi tutti i lavalier, gli archetti e molti microfoni da conferenza e a pannello.
+- **A nastro.** Un nastrino di alluminio sottilissimo in un magnete. Suono morbido, delicatissimo: niente urti, niente soffi, attenzione al phantom con cavi difettosi. Dal vivo è raro.
+- **Piezo (a contatto).** Non sente l'aria ma la **vibrazione del corpo** su cui è attaccato: il pickup sotto il ponte della chitarra acustica, il trasduttore incollato al cajón o al violino. Non prende quasi niente di quello che c'è intorno (ottimo contro il fischio), ma suona più "di legno" e meno naturale. Ha un'uscita ad alta impedenza: vuole un ingresso Hi-Z o una DI box (paragrafo *Chitarre e bassi: l'ingresso Hi-Z e la DI box*).
+
+### Domanda 2: da dove sente (la direttività)
+
+I disegni e i gradi sono nel paragrafo *Diagrammi polari: cardioide, supercardioide, omni*. In breve:
+
+- **Omnidirezionale**: sente uguale da tutte le parti. Prende tutto l'ambiente, quindi fischia prima.
+- **Cardioide**: sente davanti, ignora dietro. La scelta normale sul palco.
+- **Supercardioide e ipercardioide**: davanti più stretto, un piccolo orecchio dietro.
+- **A otto (bidirezionale)**: davanti e dietro, sordo ai lati.
+- **Shotgun (a fucile)**: un tubo lungo che stringe tantissimo la ripresa. Da cinema e da conferenza stampa, non da coro.
+- **A pannello (boundary, PZM)**: una piastra appoggiata per terra o sul tavolo, che sente mezza sfera sopra di sé. Si usa per il teatro, sul proscenio, e per le riunioni.
+
+### Allora il panoramico cos'è?
+
+Quasi sempre un **condensatore a piccola membrana, cardioide** (a volte omni), su un treppiede alto e lontano dalle bocche. "Panoramico" e "ambientale" descrivono **come lo usi**, non com'è fatto:
+
+| Come lo chiamiamo | Cosa vuol dire | Cosa è di solito |
+|---|---|---|
+| **Panoramico** (o "da coro") | Prende un gruppo di persone da un paio di metri | Condensatore cardioide a piccola membrana |
+| **Ambientale** | Prende la sala: pubblico, applausi, riverbero | Condensatore omni o cardioide, lontano dal palco, spesso in coppia |
+| **A pannello** | Prende chi si muove sul proscenio | Boundary, electret |
+
+La differenza vera è la distanza e lo scopo. Il panoramico serve per **farsi sentire** in sala, quindi cardioide e puntato sul coro, perché deve rifiutare le casse. L'ambientale serve quasi sempre per **registrare** (o per le cuffie dei musicisti), non per le casse: un omni aperto in un impianto acceso è un invito al fischio.
+
+### Come sceglierlo e piazzarlo
+
+- **Coro o gruppo**: cardioide a condensatore, uno ogni 3-5 metri di fronte, a circa un metro o due dalla prima fila, alto sopra le teste e puntato verso le bocche delle file dietro. Due microfoni vicini che prendono le stesse voci fanno cancellazioni strane: tienili distanti almeno tre volte la loro distanza dal coro (la "regola del 3 a 1", indicativa).
+- **Ambiente da registrare**: coppia di omni o di cardioidi in sala, lontani dalle casse.
+- **Teatro con attori che si muovono**: pannelli sul proscenio, oppure archetti (paragrafo *Archetti e lavalier*).
+- **Strumento acustico in un palco rumoroso**: piezo o pickup prima di tutto, magari affiancato da un condensatore per il suono naturale.
+- **Sempre**: [[48V]] acceso per condensatori ed electret, [[LOW CUT]] inserito, gain alzato con calma (sono sensibili: un colpo sul treppiede arriva in sala come una cannonata).
 :::
 
 ::: fig panoramico 2-4

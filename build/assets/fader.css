@@ -1,8 +1,9 @@
-html[data-lv="1"] #hf-cap{transform:translateY(250.8px)}
-html[data-lv="2"] #hf-cap{transform:translateY(152.0px)}
-html[data-lv="3"] #hf-cap{transform:translateY(45.6px)}
-html[data-lv="4"] #hf-cap{transform:translateY(0.0px)}
+html[data-lv="1"] #hf-cap{transform:translateY(205.2px)}
+html[data-lv="2"] #hf-cap{transform:translateY(91.2px)}
+html[data-lv="3"] #hf-cap{transform:translateY(0.0px)}
+html[data-lv="4"] #hf-cap{transform:translateY(-68.4px)}
 html[data-lv="1"] .hf-l4,html[data-lv="1"] .hf-l5,html[data-lv="1"] .hf-l6,html[data-lv="1"] .hf-l7,html[data-lv="1"] .hf-l8,html[data-lv="1"] .hf-l9,html[data-lv="1"] .hf-l10,html[data-lv="1"] .hf-l11,html[data-lv="1"] .hf-l12,html[data-lv="1"] .hf-l13{opacity:.16}
 html[data-lv="2"] .hf-l7,html[data-lv="2"] .hf-l8,html[data-lv="2"] .hf-l9,html[data-lv="2"] .hf-l10,html[data-lv="2"] .hf-l11,html[data-lv="2"] .hf-l12,html[data-lv="2"] .hf-l13{opacity:.16}
-html[data-lv="3"] .hf-l10,html[data-lv="3"] .hf-l11,html[data-lv="3"] .hf-l12,html[data-lv="3"] .hf-l13{opacity:.16}
-html[data-lv="4"] .hf-l12,html[data-lv="4"] .hf-l13{opacity:.16}
+html[data-lv="3"] .hf-l11,html[data-lv="3"] .hf-l12,html[data-lv="3"] .hf-l13{opacity:.16}
+html[data-lv="4"] #hf-cap rect:first-child{fill:var(--r)}
+html[data-lv="4"] #hf-cap rect:last-child{fill:var(--bg)}
