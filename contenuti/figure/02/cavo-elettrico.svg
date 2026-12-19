@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 365" role="img" aria-label="Cavo elettrico con la guaina esterna aperta: tre fili isolati, fase (marrone), terra (giallo-verde a strisce, evidenziato, sicurezza) e neutro (blu), collegati con linee sottili ai tre spinotti di una spina italiana, con la terra al centro." font-family="inherit" font-size="12" stroke-linecap="round" stroke-linejoin="round">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 365" role="img" aria-label="Cavo elettrico con la guaina esterna aperta: tre fili isolati, fase (marrone o nero), terra (giallo-verde a strisce, evidenziato, sicurezza) e neutro (blu), collegati con linee sottili ai tre spinotti di una spina italiana, con la terra al centro." font-family="inherit" font-size="12" stroke-linecap="round" stroke-linejoin="round">
 <g stroke="var(--ink)" stroke-width="1.6">
-<rect x="64" y="60" width="12" height="112" rx="3" fill="var(--soft)"/>
-<rect x="244" y="60" width="12" height="112" rx="3" fill="var(--sig)"/>
+<rect x="64" y="60" width="12" height="112" rx="3" fill="var(--ink)"/>
+<rect x="244" y="60" width="12" height="112" rx="3" fill="var(--pow)"/>
 <rect x="154" y="60" width="12" height="112" rx="3" fill="var(--g)"/>
 </g>
 <g fill="var(--y)" stroke="none">
@@ -23,12 +23,14 @@
 </g>
 <g fill="var(--ink)" stroke="none">
 <text x="160" y="50" text-anchor="middle">guaina esterna</text>
-<text x="58" y="125" text-anchor="end">fase</text>
-<text x="58" y="140" text-anchor="end" fill="var(--soft)">(marrone)</text>
-<text x="176" y="125" font-weight="bold">terra,</text>
-<text x="176" y="140" font-weight="bold">sicurezza</text>
-<text x="262" y="125">neutro</text>
-<text x="262" y="140" fill="var(--soft)">(blu)</text>
-<text x="160" y="352" text-anchor="middle">spina italiana, vista di fronte</text>
+<text x="58" y="112" text-anchor="end">fase</text>
+<text x="58" y="127" text-anchor="end" fill="var(--soft)">(marrone</text>
+<text x="58" y="142" text-anchor="end" fill="var(--soft)">o nero)</text>
+<text x="176" y="112" font-weight="bold">terra</text>
+<text x="176" y="127" fill="var(--soft)">(giallo</text>
+<text x="176" y="142" fill="var(--soft)">e verde)</text>
+<text x="262" y="112">neutro</text>
+<text x="262" y="127" fill="var(--soft)">(blu)</text>
+<text x="160" y="352" text-anchor="middle">spina italiana (tipo L), vista di fronte</text>
 </g>
 </svg>

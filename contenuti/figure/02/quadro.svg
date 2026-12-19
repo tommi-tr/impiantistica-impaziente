@@ -41,6 +41,6 @@
 <rect x="645" y="120" width="30" height="34" rx="5" fill="var(--bg)" stroke="var(--ink)" stroke-width="1.6"/>
 <g fill="var(--ink)" stroke="none"><circle cx="653" cy="137" r="2"/><circle cx="660" cy="137" r="2"/><circle cx="667" cy="137" r="2"/></g>
 <path d="M456 220Q456 250 420 256Q400 258 392 262" fill="none" stroke="var(--pow)" stroke-width="2"/>
-<g fill="var(--sig)" fill-opacity="0.3" stroke="var(--ink)" stroke-width="1.6"><circle cx="376" cy="262" r="16"/></g><circle cx="376" cy="262" r="8" fill="var(--card)" stroke="var(--ink)" stroke-width="1.6"/>
+<g fill="var(--pow)" fill-opacity="0.35" stroke="var(--ink)" stroke-width="1.6"><circle cx="376" cy="262" r="16"/></g><circle cx="376" cy="262" r="8" fill="var(--card)" stroke="var(--ink)" stroke-width="1.6"/>
 <g fill="var(--ink)" stroke="none" text-anchor="middle" font-size="12"><text x="376" y="292">spina industriale</text><text x="560" y="196" fill="var(--soft)">prese italiane, ognuna con il suo interruttore</text><text x="554" y="22" font-weight="bold" font-size="13">mobile (spettacoli)</text><text x="180" y="22" font-weight="bold" font-size="13">fisso (casa)</text></g>
 </svg>

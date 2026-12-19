@@ -5,13 +5,12 @@
 <circle cx="36" cy="33" r="4" fill="var(--bg)"/><circle cx="52" cy="33" r="4" fill="var(--bg)"/><circle cx="68" cy="33" r="4" fill="var(--bg)"/>
 <rect x="30" y="54" width="280" height="120" rx="3" fill="var(--bg)"/>
 <path d="M170 70L186 140H154z" fill="var(--acc)" stroke="var(--ink)"/>
-<path d="M146 148H194L198 160H142z" fill="var(--bg)"/>
+<path d="M164.1 96H175.9L178.7 108H161.3z" fill="var(--bg)" stroke="none"/><path d="M146 140H194L198 152H142z" fill="var(--acc)" stroke="var(--ink)"/>
 <path d="M30 192H310" stroke="var(--rule)" stroke-width="4"/>
 <path d="M30 192H130" stroke="var(--sig)" stroke-width="4"/>
 <circle cx="130" cy="192" r="6" fill="var(--bg)"/>
-<path d="M120 216L108 224L120 232zM148 216V232M158 216V232M184 216L196 224L184 232z" />
-<path d="M148 216V232M158 216V232" />
-<path d="M240 220H246L254 214V234L246 228H240z" fill="var(--ink)"/><path d="M262 218a8 8 0 0 1 0 12"/>
+<path d="M130 216L118 224L130 232zM114 216V232M162 216L178 224L162 232zM210 216L222 224L210 232zM226 216V232" fill="var(--ink)"/>
+<path d="M240 220H246L254 214V234L246 228H240z" fill="var(--ink)"/><path d="M262 218a8 8 0 0 1 0 12" fill="none" stroke="var(--ink)"/>
 </g>
 <g >
 <rect x="390" y="20" width="310" height="220" rx="6" fill="var(--card)"/>

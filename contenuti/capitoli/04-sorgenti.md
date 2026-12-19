@@ -14,14 +14,14 @@ Il suono nasce nelle **sorgenti**: microfoni, strumenti musicali, computer e tel
 
 ## Computer e telefono: un jack piccolo, due jack grandi {#computer-telefono L1}
 
-> riassunto 1: Ti serve: un cavo con jack piccolo da un lato e due jack grandi dall'altro. Piccolo al computer o al telefono, grandi nel mixer.
+> riassunto 1: Ti serve un cavo con un jack piccolo e due jack grandi. Il piccolo va nel computer o nel telefono, i grandi nel mixer.
 > riassunto 2-4: Il computer o il telefono si collegano con un cavo che ha un jack piccolo (per il dispositivo) e due jack grandi (per il mixer, destra e sinistra).
 
 ::: 1
-1. Cavo: jack piccolo da una parte, due jack grandi dall'altra.
-2. Jack piccolo nel computer o nel telefono.
-3. I due jack grandi in un canale doppio (19/20 o 21/22), uno per presa.
-4. Volume del computer alto, ma non al massimo.
+1. Prendi un cavo con un jack piccolo da una parte e due jack grandi dall'altra.
+2. Infila il jack piccolo nel computer o nel telefono.
+3. Infila i due jack grandi in un canale doppio (19/20 o 21/22), uno per presa.
+4. Alza il volume del computer, ma non al massimo.
 :::
 
 ::: 2-4
@@ -46,19 +46,19 @@ Nel mixer di riferimento la striscia 21/22 ha anche un tasto **USB** che le fa r
 
 ::: fig computer-mixer 1-4
 Didascalia: Computer collegato al mixer: jack piccolo da una parte, due jack grandi dall'altra.
-Disegno: a sinistra un portatile con il cavo che esce dalla presa cuffie (jack piccolo), che si sdoppia a Y in due spine jack grandi etichettate "L" e "R". A destra, la striscia dei canali 21/22 del mixer con le due prese jack evidenziate: "L (mono)" e "R". Frecce del segnale dal computer al mixer.
+Disegno: un portatile con il jack piccolo infilato nella presa cuffie; il cavo si sdoppia a Y in due cavi che finiscono in due jack grandi, con frecce del segnale dal computer al mixer. I due jack grandi entrano nelle due prese della striscia 21/22, etichettate "L (mono)" e "R". La striscia ha un solo gain e un solo cursore.
 :::
 
 ## Togli i suoni di sistema {#togli-suoni-sistema L1}
 
-> riassunto 1: Silenzia i suoni di sistema nel mixer volume del computer.
+> riassunto 1: Metti a zero i suoni di sistema nel mixer del volume del computer.
 > riassunto 2-4: I suoni di sistema (notifiche, errori, collegamento alla corrente) arrivano in mezzo allo spettacolo: silenziali prima.
 
 ::: 1
-1. Clic destro sull'icona del volume (o impostazioni audio).
+1. Fai clic destro sull'icona del volume (o apri le impostazioni audio).
 2. Apri il **mixer del volume**.
-3. Metti a zero **Suoni di sistema** (e le notifiche delle altre app).
-4. Fai una prova: scollega e ricollega il caricabatterie.
+3. Metti a zero **Suoni di sistema** e le notifiche delle altre app.
+4. Fai una prova: scollega e ricollega il caricabatterie e ascolta se suona qualcosa.
 :::
 
 ::: 2-4
@@ -73,16 +73,16 @@ Su Mac è nelle impostazioni "Suono", dove puoi azzerare il volume degli effetti
 
 ::: fig mixer-volume-pc 1-4
 Didascalia: Il mixer del volume di Windows: i suoni di sistema a zero.
-Disegno: finestra del mixer volume di Windows con alcuni cursori verticali: "Dispositivo" (alto), "Suoni di sistema" (a zero, evidenziato in rosso con una freccia), "Player" (alto). Una freccia indica l'icona dell'altoparlante nella barra delle applicazioni con l'indicazione "clic destro qui".
+Disegno: finestra "Mixer del volume" di Windows con tre cursori verticali: Dispositivo (100), Suoni di sistema (0, in rosso, con scritto "a zero"), Player (80). Sotto, la barra delle applicazioni con l'icona dell'altoparlante cerchiata e la scritta "clic destro qui" con una freccia.
 :::
 
 ## Il gelato: ATTACCATO! {#gelato L1}
 
-> riassunto 1: Tieni il microfono "gelato" attaccato alla bocca, a pochi millimetri.
+> riassunto 1: Tieni il microfono gelato attaccato alla bocca, a pochi millimetri.
 > riassunto 2-4: Il microfono gelato si tiene vicinissimo alla bocca, a due millimetri al massimo. Se lo tieni lontano non si sente.
 
 ::: 1
-1. Tienilo **attaccato** alla bocca (2 millimetri).
+1. Tieni il microfono **attaccato** alla bocca (2 millimetri).
 2. Appoggialo sotto le labbra, sul mento.
 3. Non spostarlo mentre parli.
 4. Non puntarlo verso le casse.
@@ -101,37 +101,37 @@ Non è una fissazione mia, c'è una base tecnica: il microfono dinamico (il gela
 :::
 
 ::: 4
-Un microfono tenuto a mano a distanza costante dà un suono costante. Se ti muovi avanti e indietro, il volume cambia molto (la voce si dimezza di tensione, circa -6 dB, ogni volta che raddoppi la distanza per una sorgente vicina). Inoltre c'è l'**effetto prossimità** (paragrafo dedicato più avanti): più sei vicino, più si gonfiano i bassi. Un cantante esperto lo usa a suo favore, ma è anche il motivo per cui un microfono "troppo mangiato" suona cupo.
+Un microfono tenuto a mano a distanza costante dà un suono costante. Se ti muovi avanti e indietro, il volume cambia molto (la voce si dimezza di tensione, circa -6 dB, ogni volta che raddoppi la distanza per una sorgente vicina). Inoltre c'è l'**effetto prossimità** (ne parliamo più avanti in questo capitolo, nel paragrafo *Effetto prossimità*): più sei vicino, più si gonfiano i bassi. Un cantante esperto lo usa a suo favore, ma è anche il motivo per cui un microfono "troppo mangiato" suona cupo.
 
 E occhio all'angolo: la capsula (la rete rotonda in cima) deve puntare **verso la bocca**. Un gelato tenuto in orizzontale davanti al petto, tipo torcia, sente il petto e poco altro.
 :::
 
 ::: fig gelato 1-4
 Didascalia: Il microfono gelato: attaccato al mento, sotto le labbra.
-Disegno: profilo di una persona con un microfono dinamico a mano. Un cerchio evidenzia la rete del microfono a circa 2 mm dalla bocca. A confronto, un secondo profilo con il microfono distante (circa 20 cm) segnato con una croce rossa e la scritta "non si sente niente". Una freccia "qui" indica il mento.
+Disegno: in alto, etichettato "giusto", il profilo di una testa con il microfono dinamico attaccato al mento, sotto le labbra, a 2 mm dalla bocca (cerchio sulla rete e freccia "qui: il mento"). In basso, etichettato "sbagliato", lo stesso profilo con il microfono a circa 20 cm, barrato da una croce rossa, e la scritta "non si sente niente".
 :::
 
 ## Microfono a cavo: cannon-cannon {#microfono-a-cavo L1}
 
-> riassunto 1: Ti serve: un cavo cannon-cannon. Maschio al microfono, femmina al mixer.
-> riassunto 2-4: Il microfono a cavo si collega al mixer con un cavo cannon-cannon: il maschio va al microfono, la femmina al mixer.
+> riassunto 1: Ti serve un cavo cannon-cannon. Il capo femmina va nel microfono, quello maschio nel mixer.
+> riassunto 2-4: Il microfono a cavo si collega al mixer con un cavo cannon-cannon: il capo femmina si infila nel microfono (che ha l'attacco maschio), il capo maschio nel mixer (che ha l'attacco femmina).
 
 ::: 1
-1. Cavo **cannon-cannon**.
-2. Capo **femmina** del cavo sul microfono.
-3. Capo **maschio** del cavo nel canale del mixer (il buco cannon in alto).
-4. Canale in [[MUTE]] prima di attaccare e staccare.
+1. Prendi un cavo **cannon-cannon**.
+2. Infila il capo **femmina** del cavo nel microfono.
+3. Infila il capo **maschio** del cavo nel canale del mixer, nel buco cannon in alto.
+4. Metti il canale in [[MUTE]] prima di attaccare e di staccare.
 :::
 
 ::: 2-4
-Un cavo, di solito cannon-cannon, collega la base del microfono (che ha un attacco maschio) al mixer (che ha un attacco femmina). **Fai attenzione a non danneggiare il microfono** quando lo colleghi o scolleghi: niente forzature, tieni il microfono con una mano e il cavo con l'altra, e ricordati del bottoncino. Un microfono che cade per terra mentre lotti con il cavo fa un rumore che il pubblico non dimentica.
+Un cavo, di solito cannon-cannon, collega il microfono al mixer. La base del microfono ha un attacco **maschio** e l'ingresso del mixer uno **femmina**, quindi il cavo ha un capo **femmina** (quello che infili nel microfono) e un capo **maschio** (quello che infili nel mixer). **Fai attenzione a non danneggiare il microfono** quando lo colleghi o scolleghi: niente forzature, tieni il microfono con una mano e il cavo con l'altra, e ricordati del bottoncino di sgancio (si preme prima di tirare). Un microfono che cade per terra mentre lotti con il cavo fa un rumore che il pubblico non dimentica.
 
 Nel mixer, il cannon entra nel buco **in alto** del canale (il primo dei tre buchi). Un solo cavo per canale!
 :::
 
 ::: fig mic-cavo 1-4
 Didascalia: Microfono a cavo: dal microfono al mixer con un cannon-cannon.
-Disegno: un microfono dinamico a mano con la base cannon maschio; un cavo cannon-cannon con le estremità etichettate "maschio" e "femmina"; la striscia di un canale del mixer con la presa cannon in alto evidenziata. Frecce del segnale: microfono -> cavo -> canale.
+Disegno: un microfono dinamico a mano con la base cannon maschio (tre piedini); sotto, il capo femmina del cavo (evidenziato). Il cavo scende con una freccia del segnale fino all'altro capo, il capo maschio (evidenziato), che entra nella presa cannon in alto della striscia di un canale; sotto la presa cannon ci sono le prese jack e insert.
 :::
 
 ## Premi 48V {#premi-48v L1}
@@ -140,11 +140,11 @@ Disegno: un microfono dinamico a mano con la base cannon maschio; un cavo cannon
 > riassunto 2-4: I panoramici hanno bisogno di corrente: premi il tasto [[48V]] sul mixer (con i canali in muto). Ai microfoni che non ne hanno bisogno non fa niente.
 
 ::: 1
-1. Microfoni attaccati e canali in [[MUTE]].
+1. Attacca i microfoni e metti i canali in [[MUTE]].
 2. Premi [[48V]].
 3. Aspetta qualche secondo.
 4. Togli il [[MUTE]] e prosegui.
-5. Prima di staccare il microfono: spegni [[48V]].
+5. Prima di staccare un microfono, spegni [[48V]].
 :::
 
 ::: 2-4
@@ -159,15 +159,14 @@ Qui basta questo: **per i panoramici, premi [[48V]] con i canali in muto e il cu
 
 ## Microfono aereo: stazione accesa, batterie cariche {#microfono-aereo L1}
 
-> riassunto 1: Ti serve: batterie cariche nel microfono, stazione accesa, cavo dalla stazione al mixer.
+> riassunto 1: Metti batterie cariche nel microfono, accendi la stazione e collegala al mixer con un cavo.
 > riassunto 2-4: Un microfono aereo manda il suono via radio a una stazione. Tutti e due vanno alimentati: batterie nel microfono, corrente alla stazione.
 
 ::: 1
-1. Batterie **cariche** nel microfono.
-2. Microfono **acceso**.
-3. Stazione **accesa** e con corrente.
-4. Antenne alzate e libere.
-5. Cavo dalla stazione al canale del mixer.
+1. Metti nel microfono batterie **cariche** e accendilo.
+2. Collega la stazione alla corrente e accendila.
+3. Alza le antenne e lasciale libere da ostacoli.
+4. Collega la stazione a un canale del mixer con un cavo.
 :::
 
 ::: 2-4
@@ -182,19 +181,19 @@ Quando un aereo si sente poco o va e viene: prima di toccare il mixer controlla 
 
 ::: fig mic-aereo 1-4
 Didascalia: Logica di un microfono aereo: radio verso la stazione, cavo verso il mixer.
-Disegno: un microfono senza cavo (con batterie evidenziate) che manda onde radio a una stazione con due antenne. Dalla stazione un cavo (cannon o jack) porta al canale del mixer. Etichette "batterie", "radio", "stazione (alla corrente)", "cavo". In basso, il confronto con il microfono a cavo: un solo cavo diretto.
+Disegno: in alto il microfono aereo senza cavo, con le batterie evidenziate, e onde radio verso una stazione con due antenne e il led acceso; la stazione ha un cavo di corrente e un cavo con freccia verso la presa di un canale del mixer. In basso, per confronto, il microfono a cavo con un solo cavo diretto al canale.
 :::
 
 ## Strumenti: un'uscita, un cavo {#strumenti-base L1}
 
-> riassunto 1: Trova l'uscita dello strumento, collega un cavo, e metti l'altro capo in un canale.
+> riassunto 1: Trova l'uscita dello strumento, collega un cavo e infila l'altro capo in un canale.
 > riassunto 2-4: Quasi sempre lo strumento ha un'uscita cannon o jack: un cavo da lì a un canale del mixer.
 
 ::: 1
-1. Cerca sullo strumento l'uscita (scritta **Output**, **Line Out** o simile).
-2. Collega un cavo.
-3. L'altro capo in un canale del mixer.
-4. Cursore del canale giù finché non sei pronto.
+1. Cerca sullo strumento l'uscita (si chiama **Output**, **Line Out** o simile).
+2. Collega un cavo a quell'uscita.
+3. Infila l'altro capo del cavo in un canale del mixer.
+4. Tieni il cursore del canale giù finché non sei pronto.
 :::
 
 ::: 2-4
@@ -205,7 +204,7 @@ Unica eccezione da ricordare: **chitarra elettrica e basso** collegati dritti ne
 
 ::: fig strumenti-base 1-4
 Didascalia: Dallo strumento al mixer.
-Disegno: tre strumenti (una tastiera, una chitarra acustica con pickup, un cajón con microfono) ognuno con un cavo che va al canale del mixer. Etichette "uscita jack", "uscita jack", "microfono + cannon". Una mano indica la posizione dell'uscita sullo strumento.
+Disegno: tre righe, ciascuna con il suo cavo verso una striscia di canali sulla destra. Tastiera: cavo jack dall'uscita a una presa jack. Chitarra acustica con pickup: cavo jack dall'uscita sul fianco a una presa jack. Cajón con un microfono su asta: cavo cannon a una presa cannon. L'uscita degli strumenti è evidenziata.
 :::
 
 ## Destra e sinistra nei canali doppi {#destra-sinistra-canali-doppi L2}
@@ -249,12 +248,12 @@ Forse non sono esattamente panoramici ma "ambientali"... la differenza è poca e
 :::
 
 ::: 3-4
-Il panoramico è un microfono a **condensatore**, più sensibile del gelato. Questo vuol dire che capta tutto, anche i rumori di fondo, la sedia che scricchiola, il piede che batte sul palco. Un modo per ridurlo è attivare il [[LOW CUT]] sul canale (ne parliamo nel capitolo sul canale).
+Il panoramico è un microfono a **condensatore**, più sensibile del gelato. Questo vuol dire che capta tutto, anche i rumori di fondo, la sedia che scricchiola, il piede che batte sul palco. Un modo per ridurlo è attivare il [[LOW CUT]] sul canale (ne parliamo nel capitolo 6, *Il canale*).
 :::
 
 ::: fig panoramico 2-4
 Didascalia: Il panoramico su treppiede copre l'area davanti a sé.
-Disegno: vista dall'alto di un palco con un coro disposto a semicerchio e un microfono panoramico su treppiede davanti. Un cono semitrasparente mostra la zona coperta. Etichette: "il panoramico copre l'area", "ma non è infinito: la voce va alzata". Una piccola icona "48V" accanto al microfono.
+Disegno: vista dall'alto di un palco: un coro disposto a semicerchio e, davanti, un microfono panoramico su treppiede con il tasto 48V accanto. Un cono tratteggiato mostra la zona coperta. Etichette: "il panoramico copre l'area" e "ma non è infinito: la voce va alzata".
 :::
 
 ## Le antenne ad angolo retto {#antenne-angolo-retto L2}
@@ -271,7 +270,7 @@ Con due antenne messe a 90° (spesso a V) la stazione riesce a ricevere bene qua
 
 ::: fig antenne 2-4
 Didascalia: Antenne ad angolo retto, con la strada libera verso il microfono.
-Disegno: una stazione radio con due antenne a V, a 90° tra loro (angolo segnato). Un microfono aereo davanti alla stazione con una linea tratteggiata libera. Una persona che si frappone tra i due ha una croce rossa; una scatola di cavi vicino alle antenne ha una croce rossa.
+Disegno: due riquadri. In alto, "giusto": la stazione con due antenne che formano un angolo di 90° (segnato) e una linea tratteggiata libera verso il microfono aereo. In basso, "sbagliato": la stessa scena con una persona e una scatola, barrate da croci rosse, in mezzo alla linea.
 :::
 
 ## Tastiera: trovare l'uscita giusta {#tastiera L2}
@@ -285,12 +284,12 @@ Molte tastiere hanno **due uscite** (L e R, destra e sinistra). Collegale a un c
 :::
 
 ::: 3-4
-La tastiera esce a livello **linea**, quindi va a un ingresso jack di linea, non all'ingresso microfono (che è fatto per segnali mille volte più deboli e la farebbe gracchiare).
+La tastiera esce a livello **linea**, quindi va a un ingresso jack di linea, non all'ingresso microfono (che è fatto per segnali centinaia di volte più deboli e la farebbe gracchiare).
 :::
 
 ::: fig cavo-tastiera 2-4
 Didascalia: Collegamento a cavo con la tastiera.
-Disegno: una tastiera vista da dietro con il pannello delle prese: "Output L/R" evidenziate, "Phones", "Sustain", "MIDI", "USB". Due cavi jack escono dalle uscite e arrivano a un canale doppio del mixer. Le altre prese sono grigie.
+Disegno: il retro di una tastiera con le prese Output L e R evidenziate e le altre (Phones, Sustain, MIDI, USB) in grigio. Due cavi jack con freccia vanno dalle uscite L e R alle prese L (mono) e R di un canale doppio del mixer, che ha un solo cursore.
 :::
 
 ## Chitarra acustica amplificabile {#chitarra-acustica L2}
@@ -308,8 +307,8 @@ Se la chitarra ha il preamplificatore di bordo, l'ingresso jack di linea di soli
 :::
 
 ::: fig cavo-chitarra 2-4
-Didascalia: Collegamento a cavo con una chitarra acustica amplificabile.
-Disegno: una chitarra acustica con il jack di uscita sul lato (evidenziato), un cavo jack-jack e, se serve, una DI box tra chitarra e mixer. Etichette "jack di uscita" e "batterie del preamp".
+Didascalia: Collegamento a cavo con una chitarra acustica amplificabile: di solito diretto, con la DI box solo se serve.
+Disegno: una chitarra acustica con il jack di uscita sul fianco e le batterie del preamp evidenziate. Due percorsi con frecce: il cavo jack diretto alla presa jack del canale (il caso normale) e, tratteggiata e con la scritta "solo se serve", la DI box con un cavo cannon verso la presa cannon del canale.
 :::
 
 ## Cajón e bongo: microfonare le percussioni {#cajon-bongo L2}
@@ -330,7 +329,7 @@ I tamburi sono sorgenti molto **dinamiche**: fortissimi nell'attacco del colpo, 
 
 ::: fig cajon 2-4
 Didascalia: Microfonare cajón e bongo.
-Disegno: un cajón visto di lato con il musicista seduto, microfono su asta davanti al foro posteriore (evidenziato). Accanto un bongo con il microfono su asta a pochi centimetri dalla pelle. Frecce "dietro" e "vicino alla pelle". Un gomito del musicista sporge: una nota "attento che non sbatta".
+Disegno: in alto un cajón visto di lato, con il foro sul retro evidenziato e un microfono su asta che punta verso il foro (la parete davanti, quella che si suona, è marcata); in basso un bongo con il microfono su asta puntato verso la pelle a pochi centimetri, con la misura segnata.
 :::
 
 ## Per chi sale sul palco: due regole sul microfono {#due-regole-microfono L2}
@@ -410,7 +409,7 @@ Per capirci, i microfoni si dividono (in modo grossolano) in due famiglie:
 | Corrente | **Non** ne ha bisogno | Ha bisogno di **48V** (o di una batteria) |
 | Uso tipico | Voce, strumenti rumorosi | Cori, ambienti, strumenti acustici |
 
-Regola d'oro: il gelato è dinamico, il panoramico è a condensatore. Se non sai cosa hai in mano, guarda il microfono o il libretto: spesso c'è scritto "condenser" o "phantom". Nel dubbio, il [[48V]] acceso a un dinamico normale non fa niente.
+Regola d'oro: il gelato è dinamico, il panoramico è a condensatore. Se non sai cosa hai in mano, guarda il microfono o il libretto: spesso c'è scritto "condenser" o "phantom". Nel dubbio, il [[48V]] acceso a un dinamico normale (a cavo bilanciato) non fa niente. Non vale però per i microfoni a nastro e per le uscite degli strumenti: il perché è nel paragrafo sul phantom, al livello 4.
 :::
 
 ::: 4
@@ -423,7 +422,7 @@ Esiste anche una terza famiglia, i microfoni a **nastro** (ribbon): molto delica
 
 ::: fig dinamico-condensatore 3-4
 Didascalia: Dinamico e a condensatore, a confronto.
-Disegno: due sezioni schematiche di microfono. A sinistra il dinamico: membrana, bobina, magnete, uscita, nessuna alimentazione. A destra il condensatore: membrana e piastra posteriore, preamplificatore, ingresso "48V" dal cavo. Sotto ogni schema una foto-icona: gelato (dinamico) e panoramico su treppiede (condensatore).
+Disegno: due sezioni schematiche affiancate, con frecce del suono da sinistra. Dinamico: membrana, bobina dentro il magnete, uscita del segnale, "non serve nessuna alimentazione", icona del gelato. A condensatore: membrana, piastra posteriore, preamplificatore con ingresso +48 V dal cavo, uscita, "serve il tasto 48V", icona del panoramico su treppiede.
 :::
 
 ## Batterie: cambiarle prima che muoiano {#batterie L3}
@@ -469,7 +468,7 @@ Il manuale del mixer ricorda proprio questa cosa: senza DI box, le chitarre su c
 
 ::: fig di-box 3-4
 Didascalia: La DI box tra chitarra e mixer.
-Disegno: una chitarra elettrica con un cavo jack che va a una DI box (etichetta: "ingresso Hi-Z", "Thru", "Pad", "Ground lift"); dall'uscita un cavo cannon-cannon arriva al canale del mixer. Una seconda freccia dal "Thru" va all'amplificatore della chitarra. Si evidenzia "alta impedenza -> bassa impedenza, bilanciato".
+Disegno: una chitarra elettrica con un cavo jack (alta impedenza) verso l'ingresso Hi-Z evidenziato di una DI box con Pad, Ground lift e Thru; dall'uscita cannon, con la scritta "bassa impedenza, bilanciato", un cavo cannon-cannon arriva alla presa cannon di un canale del mixer. Dal Thru un cavo con freccia scende all'amplificatore della chitarra.
 :::
 
 ## Phantom power: cosa fa davvero il 48V {#phantom-power L4}
@@ -514,7 +513,7 @@ Il phantom di norma fornisce al microfono pochi milliampere (la specifica standa
 
 ::: fig phantom 4
 Didascalia: Il phantom power sui pin 2 e 3 del cannon.
-Disegno: schema di un cavo cannon con i tre fili (pin 1 schermo, pin 2 +, pin 3 -). Dal mixer escono +48 V attraverso due resistenze uguali da 6,8 kΩ sui pin 2 e 3. Il microfono a condensatore a destra preleva la tensione per il suo circuito interno; il segnale audio viaggia come differenza tra i pin 2 e 3. In un riquadro, un microfono dinamico con la nota "vede 0 V: non succede nulla".
+Disegno: a sinistra il mixer con una sorgente +48 V che alimenta, attraverso due resistenze uguali da 6,8 kΩ, i pin 2 e 3 del cavo cannon; il pin 1 (schermo) è il ritorno. A destra il microfono a condensatore: il circuito interno preleva i 48 V e il segnale audio è la differenza tra pin 2 e pin 3 (freccia doppia). In basso a destra il microfono dinamico: bobina tra due fili entrambi a +48 V, quindi 0 V ai suoi capi.
 :::
 
 ## Diagrammi polari: cardioide, supercardioide, omni {#diagrammi-polari L4}
@@ -528,8 +527,8 @@ Il **diagramma polare** mostra la sensibilità di un microfono in tutte le direz
 |---|---|---|---|
 | **Omnidirezionale** | Da tutte le parti | Nessuna | Ambienti, coro, lavalier |
 | **Cardioide** (a cuore) | Davanti e un po' di lato | Dietro (circa 180°) | Voce dal vivo, il gelato più comune |
-| **Supercardioide** | Davanti, stretto | Circa 126° ai lati posteriori; sente un po' dietro | Voce con meno rientri di spie |
-| **Ipercardioide** | Davanti, ancora più stretto | Circa 110°; sente un po' di più dietro | Rumore molto alto di fondo |
+| **Supercardioide** | Davanti, stretto | Punti sordi a circa 126° dalla fronte; sente un po' dietro | Voce con meno rientri di spie |
+| **Ipercardioide** | Davanti, ancora più stretto | Punti sordi a circa 110° dalla fronte; sente un po' di più dietro | Rumore molto alto di fondo |
 | **Bidirezionale (a otto)** | Davanti e dietro | Ai lati (90°) | Studio, nastro |
 
 I valori in gradi sono indicativi: dipendono dal microfono. Il datasheet riporta il diagramma preciso.
@@ -544,7 +543,7 @@ I microfoni **panoramici** sono spesso cardioidi ampi o omni, per catturare tant
 
 ::: fig polari 4
 Didascalia: Diagrammi polari: omni, cardioide, supercardioide.
-Disegno: tre grafici polari affiancati (cerchi concentrici con asse verticale). A sinistra il cerchio pieno (omni). Al centro il cuore (cardioide) con il punto sordo in basso a 180°. A destra il supercardioide con due punti sordi laterali (circa 126° e 234°) e un piccolo lobo posteriore. Piccola icona di microfono al centro di ognuno e freccia "davanti".
+Disegno: tre grafici polari affiancati (cerchi concentrici, asse verticale, freccia "davanti" in alto, piccolo microfono al centro): omnidirezionale (cerchio pieno), cardioide (a cuore, punto sordo a 180°), supercardioide (davanti più stretto, punti sordi tratteggiati a 126° e 234°, piccolo lobo dietro). Sotto, la scritta che spiega come leggerli.
 :::
 
 ## Effetto prossimità {#effetto-prossimita L4}
@@ -558,7 +557,7 @@ Con un gelato tenuto a due millimetri dalle labbra, l'effetto è consistente: la
 
 ### Come gestirlo
 - **Usalo**: una voce sottile guadagna corpo avvicinandosi.
-- **Taglialo**: se la voce è cupa o rimbomba, attiva il [[LOW CUT]] del canale (100 Hz, vedi capitolo sul canale) e/o abbassa il *Low* dell'EQ.
+- **Taglialo**: se la voce è cupa o rimbomba, attiva il [[LOW CUT]] del canale (100 Hz, vedi capitolo 6, *Il canale*) e/o abbassa il *Low* dell'EQ.
 - **Evitalo**: tieni sempre la stessa distanza. Se un cantante va avanti e indietro, il suono cambia di continuo.
 - Con un cantante che si allontana e poi si avvicina, il compressore dei canali 11-14 aiuta a tenere il livello più costante.
 :::
@@ -595,7 +594,7 @@ La stazione ha un'**uscita** (cannon o jack): collegala a un canale come un micr
 :::
 
 ::: avviso 4
-**Attenzione.** Se la stazione ha un'uscita jack sbilanciata e la colleghi a un ingresso cannon con il 48V acceso, rischi di danneggiarla. Il [[48V]] del mixer è uno solo per tutti i canali, quindi non puoi spegnerlo solo per quel canale: collega la stazione all'**ingresso jack** del canale (che non riceve il phantom) oppure usa l'uscita bilanciata cannon.
+**Attenzione.** Se la stazione ha un'uscita jack sbilanciata e la colleghi a un ingresso cannon con il 48V acceso, rischi di danneggiarla. Il [[48V]] del mixer è uno solo per tutti i canali, quindi non puoi spegnerlo solo per quel canale: collega la stazione all'**ingresso jack** del canale (che non riceve il phantom) oppure usa l'uscita bilanciata cannon, dopo aver controllato sul libretto della stazione che sopporti il phantom.
 :::
 
 ## Archetti e lavalier {#archetti-lavalier L4}
@@ -624,7 +623,7 @@ Entrambi sono collegati a un **trasmettitore da cintura** (beltpack), che ha le 
 
 ::: fig archetto-lavalier 4
 Didascalia: Archetto e lavalier: dove metterli.
-Disegno: due figure di persona. La prima con archetto, capsula all'angolo della bocca (1-2 cm), cavo che scende sulla schiena fino al beltpack in cintura. La seconda con lavalier a clip sullo sterno (a 15-20 cm dalla bocca) e beltpack in cintura. Croci rosse su posizioni sbagliate (davanti alla bocca per l'archetto, vicino al colletto che sfrega).
+Disegno: due figure di persona a confronto. Archetto: capsula all'angolo della bocca a 1-2 cm, cavo sulla schiena (tratteggiato) fino al trasmettitore da cintura; marcatura rossa per la posizione sbagliata davanti alla bocca. Lavalier: clip sullo sterno a 15-20 cm dalla bocca, cavo al trasmettitore in cintura; croce rossa sul colletto.
 :::
 
 ## Microfonare un amplificatore {#microfonare-amplificatore L4}
@@ -653,5 +652,5 @@ Ogni microfono occupa un canale. Una chitarra con due microfoni significa due ca
 
 ::: fig microfonare-ampli 4
 Didascalia: Microfonare un amplificatore di chitarra.
-Disegno: un amplificatore di chitarra visto di fronte, con un microfono dinamico su asta davanti all'altoparlante. Due posizioni segnate sul cono: "centro: brillante" e "bordo: caldo". Distanza di pochi centimetri indicata con un righello. A lato una DI box per il basso con un cavo cannon verso il mixer.
+Disegno: in alto l'altoparlante di un amplificatore visto da davanti, con due punti evidenziati: il centro (suono brillante) e il bordo (suono più caldo). Al centro la vista di lato, con il microfono dinamico su asta a pochi centimetri dalla griglia. In basso il basso collegato a una DI box, con un cavo cannon verso il mixer.
 :::

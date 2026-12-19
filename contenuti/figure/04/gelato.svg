@@ -20,6 +20,8 @@
 </g>
 <g font-family="inherit" font-size="12" fill="var(--ink)" stroke="none">
 <text x="190" y="90">2 mm</text>
+<text x="12" y="32" font-weight="700" fill="var(--acc)">giusto</text>
+<text x="12" y="247" font-weight="700" fill="var(--r)">sbagliato</text>
 <text x="20" y="196" fill="var(--acc)">qui: il mento</text>
 <text x="198" y="326" text-anchor="middle" fill="var(--soft)">circa 20 cm</text>
 <text x="10" y="410" fill="var(--r)">non si sente niente</text>

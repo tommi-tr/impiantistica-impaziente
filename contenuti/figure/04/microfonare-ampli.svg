@@ -1,38 +1,31 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 540" role="img" aria-label="Amplificatore di chitarra visto da davanti con due posizioni del microfono segnate sul cono: al centro, suono brillante, e al bordo, suono caldo. Sotto, vista di lato con il microfono su asta a pochi centimetri dall'altoparlante. In basso una DI box per il basso con un cavo cannon verso il mixer." font-family="inherit" font-size="12" stroke-linecap="round" stroke-linejoin="round">
-<defs><marker id="microfonare-ampli-a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M1 1L9 5L1 9z" fill="var(--sig)" stroke="none"/></marker></defs>
-<g fill="none" stroke="var(--ink)" stroke-width="1.6">
-<rect x="40" y="20" width="240" height="190" rx="8" fill="var(--card)"/>
-<circle cx="160" cy="115" r="70" fill="var(--bg)"/><circle cx="160" cy="115" r="46"/><circle cx="160" cy="115" r="14" fill="var(--card)"/>
-<circle cx="160" cy="115" r="9" fill="none" stroke="var(--acc)" stroke-width="3"/>
-<circle cx="160" cy="115" r="58" stroke="var(--acc)" stroke-width="3" stroke-dasharray="4 5"/>
-<path d="M90 50L154 109" stroke="var(--acc)" stroke-width="1.2"/>
-<!-- vista laterale -->
-<rect x="30" y="270" width="80" height="110" rx="6" fill="var(--card)"/>
-<path d="M110 290L150 270V380L110 360z" fill="var(--bg)"/>
-<path d="M200 300H240" stroke-width="12" stroke-linecap="butt"/>
-<rect x="186" y="290" width="26" height="20" rx="8" fill="var(--card)" transform="rotate(0)"/>
-<path d="M250 304V400M230 400H270M240 400L234 410M240 400L246 410"/>
-<path d="M150 330H186" stroke="var(--sig)" stroke-width="1.2" stroke-dasharray="3 3"/>
-<path d="M150 410H186M150 404V416M186 404V416" stroke="var(--soft)" stroke-width="1.2"/>
-<!-- DI box basso -->
-<rect x="30" y="462" width="110" height="52" rx="6" fill="var(--card)"/>
-<circle cx="55" cy="488" r="8" fill="var(--bg)"/><circle cx="55" cy="488" r="2" fill="var(--ink)"/>
-<circle cx="112" cy="488" r="11" fill="var(--bg)"/><circle cx="112" cy="488" r="2"/><circle cx="107" cy="492" r="2"/><circle cx="117" cy="492" r="2"/>
-</g>
-<g fill="none" stroke="var(--sig)" stroke-width="2"><path d="M123 488H230" marker-end="url(#microfonare-ampli-a)"/></g>
-<g fill="var(--ink)" stroke="none">
-<text x="160" y="14" text-anchor="middle" font-size="13" font-weight="bold">amplificatore di chitarra</text>
-<text x="50" y="44" font-size="11" fill="var(--acc)" font-weight="bold">centro: brillante</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 556" role="img" aria-label="In alto il pannello frontale di un amplificatore con il cono dell altoparlante: al centro il suono è brillante, al bordo più caldo. Al centro la vista di lato con il microfono dinamico su asta a pochi centimetri dalla griglia. In basso il basso che va in una DI box e da lì con un cannon al mixer">
+<defs><marker id="microfonare-ampli-a" markerWidth="9" markerHeight="9" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L8,4 L0,8 Z" fill="var(--sig)" stroke="none"/></marker></defs>
+<g fill="none" stroke="var(--ink)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+<rect x="20" y="44" width="280" height="196" rx="6" fill="var(--card)"/>
+<circle cx="160" cy="142" r="76" fill="var(--bg)"/><circle cx="160" cy="142" r="54"/><circle cx="160" cy="142" r="16"/>
+<circle cx="160" cy="142" r="6" fill="var(--acc)" stroke="none"/><circle cx="204" cy="180" r="6" fill="var(--acc)" stroke="none"/>
 
-<text x="160" y="200" text-anchor="middle" font-size="11" fill="var(--acc)" font-weight="bold">bordo: caldo</text>
-<text x="160" y="254" text-anchor="middle" font-size="13" font-weight="bold">vista di lato</text>
-<text x="70" y="330" text-anchor="middle" font-size="11">ampli</text>
-<text x="215" y="282" text-anchor="middle" font-size="11">microfono su asta</text>
-<text x="168" y="428" text-anchor="middle" font-size="12" fill="var(--soft)">pochi centimetri</text>
-<text x="160" y="450" text-anchor="middle" font-size="13" font-weight="bold">il basso: DI box</text>
-<text x="85" y="530" text-anchor="middle" font-size="11" fill="var(--soft)">basso</text>
-<text x="112" y="509" text-anchor="middle" font-size="11" fill="var(--soft)" dx="0"></text>
-<text x="235" y="492" font-size="11" fill="var(--soft)">cannon</text>
-<text x="235" y="506" font-size="11" fill="var(--soft)">al mixer</text>
+<path d="M154 138 L110 80" stroke="var(--acc)" stroke-width="1.2"/><path d="M210 184 L250 214" stroke="var(--acc)" stroke-width="1.2"/>
+<rect x="30" y="290" width="70" height="104" rx="5" fill="var(--card)"/><path d="M100 308 L140 292 V392 L100 376 Z" fill="var(--card)"/>
+<circle cx="178" cy="342" r="8" fill="var(--bg)"/><rect x="186" y="335" width="42" height="14" rx="3" fill="var(--card)"/><path d="M216 349 V394 M192 394 H242"/>
+<path d="M140 342 H168" stroke="var(--acc)" stroke-width="1.8" stroke-dasharray="4 3"/>
+<path d="M140 408 H170 M140 402 V414 M170 402 V414" stroke="var(--soft)" stroke-width="1.4"/>
+<rect x="14" y="478" width="52" height="34" rx="6" fill="var(--card)"/><rect x="108" y="462" width="76" height="66" rx="5" fill="var(--card)"/>
+<circle cx="120" cy="495" r="6" fill="var(--bg)"/><circle cx="120" cy="495" r="2"/><circle cx="166" cy="495" r="11" fill="var(--bg)"/><circle cx="166" cy="491" r="1.5"/><circle cx="162" cy="498" r="1.5"/><circle cx="170" cy="498" r="1.5"/>
+<path d="M66 495 H112" stroke="var(--sig)" stroke-width="2" marker-end="url(#microfonare-ampli-a)"/>
+<path d="M178 495 H296" stroke="var(--sig)" stroke-width="2" marker-end="url(#microfonare-ampli-a)"/>
+<text x="160" y="32" text-anchor="middle" font-family="inherit" font-size="12" fill="var(--ink)" stroke="none" font-weight="700">amplificatore visto da davanti</text>
+<text x="30" y="76" font-family="inherit" font-size="11" fill="var(--acc)" stroke="none">centro:</text>
+<text x="30" y="90" font-family="inherit" font-size="11" fill="var(--acc)" stroke="none">suono brillante</text>
+<text x="290" y="230" text-anchor="end" font-family="inherit" font-size="11" fill="var(--acc)" stroke="none">bordo: suono più caldo</text>
+<text x="14" y="272" font-family="inherit" font-size="12" fill="var(--ink)" stroke="none" font-weight="700">visto di lato</text>
+<text x="65" y="346" text-anchor="middle" font-family="inherit" font-size="12" fill="var(--ink)" stroke="none">ampli</text>
+<text x="222" y="316" text-anchor="middle" font-family="inherit" font-size="11" fill="var(--soft)" stroke="none">microfono dinamico</text>
+<text x="155" y="428" text-anchor="middle" font-family="inherit" font-size="11" fill="var(--soft)" stroke="none">pochi cm</text>
+<text x="14" y="446" font-family="inherit" font-size="12" fill="var(--ink)" stroke="none" font-weight="700">il basso: meglio una DI box</text>
+<text x="40" y="500" text-anchor="middle" font-family="inherit" font-size="11" fill="var(--ink)" stroke="none">basso</text>
+<text x="246" y="484" text-anchor="middle" font-family="inherit" font-size="11" fill="var(--soft)" stroke="none">cannon</text>
+<text x="246" y="516" text-anchor="middle" font-family="inherit" font-size="11" fill="var(--soft)" stroke="none">al mixer</text>
+<text x="146" y="544" text-anchor="middle" font-family="inherit" font-size="11" fill="var(--soft)" stroke="none">DI box</text>
 </g>
 </svg>

@@ -1,46 +1,38 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 400" data-wide="1" role="img" aria-label="Schema del phantom power: dal mixer +48 V attraverso due resistenze uguali da 6,8 kiloohm sui pin 2 e 3 del cannon; il pin 1 è lo schermo. Il microfono a condensatore preleva la tensione per il suo circuito; il segnale audio è la differenza tra i pin 2 e 3. Un microfono dinamico vede 0 V e non succede niente." font-family="inherit" font-size="13" stroke-linecap="round" stroke-linejoin="round">
-<defs><marker id="phantom-a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M1 1L9 5L1 9z" fill="var(--sig)" stroke="none"/></marker></defs>
-<g fill="none" stroke="var(--ink)" stroke-width="1.6">
-<rect x="20" y="40" width="290" height="190" rx="6" fill="var(--card)"/>
-<rect x="450" y="40" width="250" height="190" rx="6" fill="var(--card)"/>
-<circle cx="60" cy="135" r="24" fill="var(--bg)"/>
-<path d="M120 100H450M120 150H450M60 205H700"/>
-<path d="M60 159V205"/>
-<rect x="190" y="90" width="50" height="20" rx="2" fill="var(--bg)"/>
-<rect x="190" y="140" width="50" height="20" rx="2" fill="var(--bg)"/>
-<rect x="560" y="95" width="110" height="60" rx="4" fill="var(--bg)"/>
-<path d="M450 100H560M450 150H560"/>
-</g>
-<g fill="none" stroke="var(--pow)" stroke-width="2.4"><path d="M84 135H120M120 100V150"/><path d="M120 100H190M120 150H190"/></g>
-<g fill="none" stroke="var(--ink)" stroke-width="1.6"><path d="M240 100H450M240 150H450"/></g>
-<g fill="none" stroke="var(--sig)" stroke-width="2"><path d="M505 108V142" marker-start="url(#phantom-a)" marker-end="url(#phantom-a)"/></g>
-<g fill="none" stroke="var(--ink)" stroke-width="1.6">
-<rect x="20" y="275" width="300" height="105" rx="6" fill="var(--card)"/>
-<path d="M40 300H110M40 355H110M210 300H300M210 355H300"/>
-<rect x="110" y="290" width="100" height="75" rx="4" fill="var(--bg)"/>
-<path d="M130 327H145L150 315L158 340L165 315L172 340L178 327H190"/>
-</g>
-<g fill="var(--ink)" stroke="none">
-<text x="165" y="64" font-size="14" font-weight="bold" text-anchor="middle">mixer</text>
-<text x="60" y="139" font-size="12" text-anchor="middle" font-weight="bold">+48V</text>
-<text x="215" y="125" font-size="12" text-anchor="middle" fill="var(--soft)">6,8 kΩ</text>
-<text x="215" y="178" font-size="12" text-anchor="middle" fill="var(--soft)">6,8 kΩ</text>
-<text x="215" y="193" font-size="11" text-anchor="middle" fill="var(--soft)">(uguali)</text>
-<text x="330" y="94" font-size="12">pin 2 (+)</text>
-<text x="330" y="144" font-size="12">pin 3 (−)</text>
-<text x="330" y="199" font-size="12">pin 1 (schermo)</text>
-<text x="575" y="64" font-size="14" font-weight="bold" text-anchor="middle">condensatore</text>
-<text x="615" y="122" font-size="12" text-anchor="middle">circuito</text>
-<text x="615" y="138" font-size="12" text-anchor="middle">interno</text>
-<text x="615" y="180" font-size="11" text-anchor="middle" fill="var(--soft)">preleva i 48 V</text>
-<text x="518" y="128" font-size="11" fill="var(--sig)" font-weight="bold">segnale</text>
-<text x="470" y="178" font-size="11" fill="var(--sig)" font-weight="bold">= pin 2 − pin 3</text>
-<text x="170" y="268" font-size="14" font-weight="bold" text-anchor="middle">microfono dinamico</text>
-<text x="40" y="292" font-size="11" fill="var(--soft)">+48 V</text><text x="40" y="372" font-size="11" fill="var(--soft)">+48 V</text>
-<text x="160" y="352" font-size="11" text-anchor="middle" fill="var(--soft)">bobina</text>
-<text x="350" y="318" font-size="13" fill="var(--acc)" font-weight="bold">vede 0 V:</text>
-<text x="350" y="338" font-size="13" fill="var(--acc)" font-weight="bold">non succede niente</text>
-<text x="350" y="364" font-size="12" fill="var(--soft)">stessa tensione ai due capi,</text>
-<text x="350" y="380" font-size="12" fill="var(--soft)">nessuna corrente nella bobina</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 410" data-wide="1" role="img" aria-label="Il mixer manda 48 volt attraverso due resistenze uguali da 6,8 chiloohm sui pin 2 e 3 del cannon, rispetto al pin 1 di schermo. Il microfono a condensatore usa quella tensione per il suo circuito, mentre il segnale audio è la differenza tra pin 2 e pin 3. Un microfono dinamico, collegato tra pin 2 e 3, vede la stessa tensione ai due capi: zero volt, non succede niente">
+<defs><marker id="phantom-a" markerWidth="9" markerHeight="9" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L8,4 L0,8 Z" fill="var(--sig)" stroke="none"/></marker></defs>
+<g fill="none" stroke="var(--ink)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+<rect x="14" y="14" width="290" height="250" rx="8" fill="var(--card)"/><rect x="416" y="14" width="290" height="250" rx="8" fill="var(--card)"/>
+<circle cx="60" cy="110" r="26" fill="var(--bg)"/>
+<path d="M86 110 H104 M104 70 V150 M104 70 H130 M104 150 H130" stroke="var(--pow)" stroke-width="2.2"/>
+<rect x="130" y="59" width="60" height="22" rx="3" fill="var(--bg)"/><path d="M190 70 H304" stroke="var(--pow)" stroke-width="2.2"/>
+<rect x="130" y="139" width="60" height="22" rx="3" fill="var(--bg)"/><path d="M190 150 H304" stroke="var(--pow)" stroke-width="2.2"/>
+<path d="M304 70 H540 M304 150 H540"/>
+<path d="M60 136 V225 H610 V170"/>
+<rect x="540" y="50" width="130" height="120" rx="6" fill="var(--bg)"/>
+<path d="M492 110 V80" stroke="var(--sig)" stroke-width="2" marker-end="url(#phantom-a)"/><path d="M492 110 V140" stroke="var(--sig)" stroke-width="2" marker-end="url(#phantom-a)"/>
+<rect x="416" y="294" width="290" height="100" rx="8" fill="var(--card)"/>
+<path d="M416 318 H560 M416 370 H560" stroke="var(--pow)" stroke-width="2.2"/>
+<path d="M560 318 V326 a7 7 0 0 1 0 14 a7 7 0 0 1 0 14 a7 7 0 0 1 0 14 V370"/>
+<text x="159" y="38" text-anchor="middle" font-family="inherit" font-size="14" fill="var(--ink)" stroke="none" font-weight="700">mixer</text>
+<text x="561" y="38" text-anchor="middle" font-family="inherit" font-size="14" fill="var(--ink)" stroke="none" font-weight="700">microfono a condensatore</text>
+<text x="60" y="114" text-anchor="middle" font-family="inherit" font-size="12" fill="var(--ink)" stroke="none" font-weight="700">+48 V</text>
+<text x="160" y="54" text-anchor="middle" font-family="inherit" font-size="11" fill="var(--soft)" stroke="none">6,8 kΩ</text>
+<text x="160" y="134" text-anchor="middle" font-family="inherit" font-size="11" fill="var(--soft)" stroke="none">6,8 kΩ</text>
+<text x="160" y="178" text-anchor="middle" font-family="inherit" font-size="11" fill="var(--soft)" stroke="none">due resistenze uguali</text>
+<text x="354" y="62" text-anchor="middle" font-family="inherit" font-size="12" fill="var(--ink)" stroke="none">pin 2 (+)</text>
+<text x="354" y="142" text-anchor="middle" font-family="inherit" font-size="12" fill="var(--ink)" stroke="none">pin 3 (−)</text>
+<text x="354" y="217" text-anchor="middle" font-family="inherit" font-size="12" fill="var(--ink)" stroke="none">pin 1 (schermo)</text>
+<text x="605" y="106" text-anchor="middle" font-family="inherit" font-size="12" fill="var(--ink)" stroke="none">circuito</text>
+<text x="605" y="121" text-anchor="middle" font-family="inherit" font-size="12" fill="var(--ink)" stroke="none">interno</text>
+<text x="605" y="140" text-anchor="middle" font-family="inherit" font-size="11" fill="var(--soft)" stroke="none">usa i 48 V</text>
+
+<text x="432" y="200" font-family="inherit" font-size="11" fill="var(--sig)" stroke="none">il segnale audio è la differenza</text>
+<text x="432" y="215" font-family="inherit" font-size="11" fill="var(--sig)" stroke="none">tra pin 2 e pin 3</text>
+<text x="14" y="322" font-family="inherit" font-size="14" fill="var(--ink)" stroke="none" font-weight="700">microfono dinamico</text>
+<text x="14" y="348" font-family="inherit" font-size="12" fill="var(--acc)" stroke="none">+48 V uguali ai due capi della bobina:</text>
+<text x="14" y="364" font-family="inherit" font-size="12" fill="var(--acc)" stroke="none">0 V tra i due fili, non succede niente</text>
+<text x="430" y="312" font-family="inherit" font-size="11" fill="var(--soft)" stroke="none">+48 V</text>
+<text x="430" y="364" font-family="inherit" font-size="11" fill="var(--soft)" stroke="none">+48 V</text>
+<text x="580" y="348" font-family="inherit" font-size="12" fill="var(--ink)" stroke="none">bobina</text>
 </g>
 </svg>

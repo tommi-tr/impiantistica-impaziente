@@ -1,51 +1,45 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 350" data-wide="1" role="img" aria-label="Il giro dell'effetto esterno: le manopole FX dei canali vanno all'FX MASTER, che alimenta sia l'effetto interno (con uscite TO MAIN e TO MON) sia il jack FX SEND verso un processore esterno. L'uscita del processore torna negli ingressi STEREO RETURN L/R ed entra nel MAIN MIX. L'uscita dell'effetto interno non passa dall'FX SEND." font-family="inherit" font-size="12" fill="none" stroke="none">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 350" data-wide="1" role="img" aria-label="Schema del giro degli effetti. Dentro il mixer: le manopole FX dei canali vanno al blocco FX MASTER. Da lì il segnale prende due strade: l'effetto interno, che rientra nel MAIN MIX e nelle spie, e l'uscita FX SEND, che esce dal mixer verso un processore esterno. L'uscita dell'effetto interno non passa dall'FX SEND. L'uscita del processore esterno rientra negli STEREO RETURN L/R e va nel MAIN MIX." font-family="inherit" font-size="13" fill="none" stroke="none" stroke-linecap="round" stroke-linejoin="round">
 <defs><marker id="fx-esterno-a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M1 1L9 5L1 9z" fill="var(--sig)" stroke="none"/></marker></defs>
-<g fill="none" stroke="var(--ink)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
-<rect x="5" y="10" width="535" height="330" rx="8" stroke="var(--rule)"/>
-<rect x="15" y="40" width="80" height="44" rx="4" fill="var(--card)"/><circle cx="76" cy="62" r="10" fill="var(--bg)"/><path d="M76 62v-7"/>
-<rect x="15" y="100" width="80" height="44" rx="4" fill="var(--card)"/><circle cx="76" cy="122" r="10" fill="var(--bg)"/><path d="M76 122v-7"/>
-<rect x="15" y="160" width="80" height="44" rx="4" fill="var(--card)"/><circle cx="76" cy="182" r="10" fill="var(--bg)"/><path d="M76 182v-7"/>
-<rect x="140" y="95" width="80" height="50" rx="4" fill="var(--card)"/>
-<rect x="280" y="30" width="110" height="50" rx="4" fill="var(--card)"/>
-<rect x="425" y="25" width="85" height="26" rx="4" fill="var(--card)"/>
-<rect x="425" y="62" width="85" height="26" rx="4" fill="var(--card)"/>
-<circle cx="540" cy="160" r="6" fill="var(--bg)"/>
-<rect x="590" y="125" width="120" height="70" rx="4" fill="var(--card)"/>
-<circle cx="540" cy="262" r="6" fill="var(--bg)"/><circle cx="540" cy="292" r="6" fill="var(--bg)"/>
-<rect x="400" y="245" width="100" height="62" rx="4" fill="var(--card)"/>
-<path d="M335 84V143" stroke="var(--soft)" stroke-dasharray="5 4"/>
-<path d="M328 144l14 10M342 144l-14 10" stroke="var(--acc)" stroke-width="2.4"/>
+<rect x="10" y="10" width="552" height="330" rx="10" fill="none" stroke="var(--rule)" stroke-width="1.6"/>
+<text x="24" y="330" fill="var(--soft)" font-size="12">dentro il mixer</text>
+<g stroke="var(--ink)" stroke-width="1.6" fill="var(--card)">
+<rect x="24" y="40" width="100" height="40" rx="5"/><rect x="24" y="110" width="100" height="40" rx="5"/><rect x="24" y="180" width="100" height="40" rx="5"/>
+<rect x="170" y="100" width="110" height="60" rx="6"/>
+<rect x="300" y="40" width="100" height="60" rx="6"/>
+<rect x="430" y="40" width="90" height="190" rx="6"/>
+<rect x="600" y="245" width="110" height="80" rx="6"/>
 </g>
-<g fill="none" stroke="var(--sig)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-<path d="M95 62H115V110H134" marker-end="url(#fx-esterno-a)"/>
-<path d="M95 122H115"/><path d="M95 182H115V110"/>
-<path d="M220 105H250V55H274" marker-end="url(#fx-esterno-a)"/>
-<path d="M220 128H250V160H526" marker-end="url(#fx-esterno-a)"/>
-<path d="M390 55H408V38H419" marker-end="url(#fx-esterno-a)"/>
-<path d="M408 55V75H419" marker-end="url(#fx-esterno-a)"/>
-<path d="M547 160H584" marker-end="url(#fx-esterno-a)"/>
-<path d="M650 195V292H554" stroke-dasharray="6 5" marker-end="url(#fx-esterno-a)"/>
-<path d="M650 262H554" stroke-dasharray="6 5" marker-end="url(#fx-esterno-a)"/>
-<path d="M533 262H506" marker-end="url(#fx-esterno-a)"/>
-<path d="M533 292H506" marker-end="url(#fx-esterno-a)"/>
+<g stroke="var(--ink)" stroke-width="1.6" fill="var(--bg)">
+<circle cx="102" cy="60" r="9"/><circle cx="102" cy="130" r="9"/><circle cx="102" cy="200" r="9"/>
+<circle cx="560" cy="285" r="6"/><circle cx="560" cy="170" r="6"/>
 </g>
+<g stroke="var(--ink)" stroke-width="1.6"><path d="M102 60v-5M102 130v-5M102 200v-5"/></g>
 <g fill="var(--ink)">
-<text x="25" y="58">CH 1</text><text x="25" y="118">CH 2</text><text x="25" y="178">CH 3</text>
-<text x="76" y="80" text-anchor="middle" font-size="11">FX</text><text x="76" y="140" text-anchor="middle" font-size="11">FX</text><text x="76" y="200" text-anchor="middle" font-size="11">FX</text>
-<text x="180" y="116" text-anchor="middle">FX</text><text x="180" y="132" text-anchor="middle">MASTER</text>
-<text x="335" y="52" text-anchor="middle">EFFETTO</text><text x="335" y="68" text-anchor="middle">INTERNO</text>
-<text x="467" y="43" text-anchor="middle">TO MAIN</text><text x="467" y="80" text-anchor="middle">TO MON</text>
-<text x="500" y="152" text-anchor="end">FX SEND</text>
-<text x="650" y="157" text-anchor="middle">PROCESSORE</text><text x="650" y="173" text-anchor="middle">ESTERNO</text>
-<text x="450" y="272" text-anchor="middle">MAIN MIX</text>
-<text x="540" y="236" text-anchor="end">STEREO RETURN L/R</text>
-<text x="450" y="290" text-anchor="middle" font-size="11" fill="var(--soft)">(e mix spie)</text>
+<text x="36" y="65">canale 1</text><text x="36" y="135">canale 2</text><text x="36" y="205">canale 3</text>
+<text x="225" y="126" text-anchor="middle">FX</text><text x="225" y="144" text-anchor="middle">MASTER</text>
+<text x="350" y="66" text-anchor="middle">effetto</text><text x="350" y="84" text-anchor="middle">interno</text>
+<text x="475" y="66" text-anchor="middle">MAIN MIX</text><text x="475" y="84" text-anchor="middle">e spie</text>
+<text x="655" y="281" text-anchor="middle">processore</text><text x="655" y="299" text-anchor="middle">esterno</text>
 </g>
-<g fill="var(--soft)">
-<text x="345" y="122" font-size="11">l'uscita dell'effetto</text>
-<text x="345" y="136" font-size="11">interno non esce da qui</text>
-<text x="20" y="326">MIXER</text>
-<text x="642" y="215" text-anchor="end" font-size="11">fuori dal mixer</text>
-<text x="642" y="233" text-anchor="end" font-size="11">uscita 100% wet</text>
+<g fill="var(--ink)" font-weight="bold" font-size="12">
+<text x="560" y="268" text-anchor="middle">FX SEND</text>
+<text x="574" y="156">STEREO RETURN L/R</text>
 </g>
+<g fill="var(--soft)" font-size="12">
+<text x="300" y="32">rientra con FX to main e FX to mon</text>
+<text x="300" y="308">l'effetto interno non esce da qui</text>
+<text x="645" y="205" text-anchor="end">solo effetto</text><text x="645" y="221" text-anchor="end">(100% wet)</text>
+<text x="36" y="236" font-size="12">FX = manopola del canale</text>
+</g>
+<g stroke="var(--sig)" stroke-width="2" fill="none">
+<path d="M124 60H150M124 130H150M124 200H150M150 60V200M150 130H168" marker-end="url(#fx-esterno-a)"/>
+<path d="M280 115H290V70H298" marker-end="url(#fx-esterno-a)"/>
+<path d="M400 70H428" marker-end="url(#fx-esterno-a)"/>
+<path d="M225 160V285H552" marker-end="url(#fx-esterno-a)"/>
+<path d="M566 285H598" marker-end="url(#fx-esterno-a)"/>
+<path d="M655 245V170H574" marker-end="url(#fx-esterno-a)"/>
+<path d="M554 170H522" marker-end="url(#fx-esterno-a)"/>
+</g>
+<g stroke="var(--soft)" stroke-width="1.6" stroke-dasharray="5 4"><path d="M350 100V250"/></g>
+<g stroke="var(--acc)" stroke-width="2.4"><path d="M343 258l14 14M357 258l-14 14"/></g>
 </svg>

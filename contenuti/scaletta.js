@@ -242,8 +242,6 @@ const CH=[
  ['Il foglietto da tenere sul mixer',1,'n'],
  ['Glossario',2,'n'],
  ['Per saperne di più: video e manuali',3,'t'],
- ['Tabella dei 16 preset',4,'n'],
- ['Specifiche del mixer di riferimento',4,'n'],
  ['Indice analitico',4,'s'],
 ]},
 ];

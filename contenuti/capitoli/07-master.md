@@ -18,10 +18,10 @@ Fin qui i canali: ognuno col suo segnale, ognuno con le sue manopole. Adesso ci 
 > riassunto 2-4: Il main è il mix finale di tutti i canali, in stereo: una uscita per la cassa sinistra, una per la destra. Di qui in poi il segnale è fuori dal mixer.
 
 ::: 1
-1. Cerca in alto a destra le uscite **MAIN L** e **MAIN R**.
-2. Un cavo cannon (o jack) da **L** alla cassa di sinistra.
-3. Un cavo da **R** alla cassa di destra.
-4. Prima di collegare: cursore **MAIN MIX** al minimo.
+1. Porta il cursore **MAIN MIX** al minimo.
+2. Cerca in alto a destra le uscite **MAIN L** e **MAIN R**.
+3. Collega un cavo cannon (o jack) da **L** alla cassa di sinistra.
+4. Collega un cavo da **R** alla cassa di destra.
 :::
 
 ::: 2-4
@@ -42,7 +42,7 @@ Le due coppie (XLR maschio e jack TRS da 6,3 mm) portano lo stesso segnale, a li
 
 ::: fig main-lr 1-4
 Didascalia: Dal main alle casse: un cavo per lato.
-Disegno: schema orizzontale semplice. A sinistra il mixer (rettangolo con la scritta "MIXER"), con due uscite sul lato destro etichettate "MAIN L" e "MAIN R". Due frecce spesse (cavi) escono: quella superiore va a una cassa disegnata a sinistra del palco, quella inferiore a una cassa a destra. Sulle casse le etichette "L" e "R". Il cavo L in blu, il cavo R in rosso, per evidenziare "un cavo per lato". In basso un piccolo pittogramma del pubblico, con le casse rivolte verso di esso.
+Disegno: in basso il mixer (rettangolo con la scritta "MIXER"), con due uscite sul bordo superiore etichettate "MAIN L" e "MAIN R". Due cavi con freccia salgono, uno a una cassa sul lato sinistro del palco ("cassa L"), l'altro a una cassa sul lato destro ("cassa R"). Sotto il mixer il pubblico, verso cui sono rivolte le casse (coni tratteggiati).
 :::
 
 ## Il cursore MAIN MIX {#cursore-main-mix L1}
@@ -82,7 +82,7 @@ In pratica: **la posizione giusta del main è tra la U e un po' sotto**. Se devi
 > riassunto 2-4: BREAK mette in muto tutti i canali insieme: è il pulsante da premere tra un pezzo e l'altro (e quando fischia tutto).
 
 ::: 2-4
-Il tasto `[[BREAK]]` è quello che zittisce **tutti i canali** microfonici e di linea in un colpo solo. Perché sta nella sezione master? Perché il suo scopo è proprio *master*: tra un gruppo e l'altro, tra uno spettacolo e un annuncio, prima di staccare qualcosa, quando senti che sta per partire un fischio e non hai tempo di cercare quale canale.
+Il tasto [[BREAK]] è quello che zittisce **tutti i canali** microfonici e di linea in un colpo solo. Perché sta nella sezione master? Perché il suo scopo è proprio *master*: tra un gruppo e l'altro, tra uno spettacolo e un annuncio, prima di staccare qualcosa, quando senti che sta per partire un fischio e non hai tempo di cercare quale canale.
 
 Il suo LED si accende finché è attivo, per ricordarti che è lui a tenere tutto muto. Eh sì, anche il mixer ha i suoi sensi di colpa.
 
@@ -121,7 +121,7 @@ Una cosa importante: il meter mostra il livello **che esce dal mixer**, non quan
 ::: 3-4
 Il meter fa due lavori, e non contemporaneamente:
 - **Normale**: mostra il livello del main (sinistra e destra).
-- **Con un PFL premuto** (il LED `RUDE SOLO` lampeggia): la colonna di sinistra mostra il canale in solo, la destra si spegne. In quel momento *non* stai guardando il main, quindi non spaventarti se i numeri non tornano.
+- **Con un PFL premuto** (il LED [[RUDE SOLO]] lampeggia): la colonna di sinistra mostra il canale in solo, la destra si spegne. In quel momento *non* stai guardando il main, quindi non spaventarti se i numeri non tornano.
 
 Il led "0" della colonna di sinistra ha accanto la scritta **level set**: è il punto a cui portare il canale quando regoli il gain con il PFL.
 :::
@@ -136,7 +136,7 @@ I meter sono **di picco** (peak): reagiscono ai picchi veloci, non alla "sensazi
 
 ::: fig meter 2-4
 Didascalia: Il meter del main: due colonne, tre colori.
-Disegno: due colonne verticali affiancate di 12 led ciascuna, etichettate "L" e "R" in cima. Dal basso: valori scritti accanto alla colonna sinistra: -30, -20, -10, -6, -3, 0 (evidenziato, con la dicitura "level set"), +3, +6, +10, +14, +20 (OL). I primi led in verde, quelli fino allo 0 in verde chiaro, poi giallo da 0 a +6, rosso da +10 a OL. Una freccia con la scritta "qui stai bene" che indica la fascia 0 → +6.
+Disegno: due colonne verticali affiancate di 12 led ciascuna, etichettate "L" e "R" in cima. Valori scritti accanto alla colonna sinistra: -30, -10, 0 (evidenziato, con la dicitura "level set"), +6, +10, +20 (OL). Led verdi fino allo 0, gialli fino a +6, rossi da +10 a OL. Una parentesi con la scritta "qui stai bene" accanto alla fascia 0 → +6.
 :::
 
 ## Le spie: i master MON {#spie-master-mon L3}
@@ -159,7 +159,7 @@ Il bello delle spie è che sono **indipendenti** dal main: puoi abbassare il mai
 Dettagli utili dal manuale (sezioni 18, 28 e 44):
 - Il mixer ha **due** mix di spia, Mon 1 e Mon 2. Ognuno ha il suo jack di uscita (**MON SEND**, jack TRS da 6,3 mm, livello di linea) e la sua manopola master nella sezione **Aux Masters**.
 - Il segnale spia è la **somma** dei canali con la manopola MON "sopra il minimo". Un canale con MON al minimo non va in spia.
-- Il prelievo è **pre-fader**: né il cursore del canale né il main influenzano la spia. Ma il `[[MUTE]]` del canale **sì**: sul ProFX22v2 il muto interrompe anche tutti gli aux (sia pre che post). Occhio: se muti un canale per sistemare qualcosa, il musicista smette di sentirsi in spia.
+- Il prelievo è **pre-fader**: né il cursore del canale né il main influenzano la spia. Ma il [[MUTE]] del canale **sì**: sul ProFX22v2 il muto interrompe anche tutti gli aux (sia pre che post). Occhio: se muti un canale per sistemare qualcosa, il musicista smette di sentirsi in spia.
 - La spia 1 può prendersi l'**EQ grafico** (vedi *EQ In/Bypass e il selettore Main/Mon 1*): in quel caso il grafico lavora sulla spia anziché sul main. È la cura per il larsen delle spie.
 - Il manuale suggerisce anche di mettere un EQ grafico *esterno* tra il Mon Send e le casse-spia, se ne hai uno.
 - Gli **Stereo Return** entrano sia nel main sia nel mix spia, e l'effetto interno arriva nelle spie con le sue manopole "FX to MON" (vedi *L'effetto anche nelle spie?* nel capitolo 8).
@@ -175,10 +175,10 @@ Un **subcanale** (*sub*, o gruppo) è un cursore extra che governa **più canali
 Il mixer ne ha 4, in coppie: **SUB 1-2** e **SUB 3-4**. Il sub 1 è il lato sinistro della coppia 1-2, il 2 è il destro. Idem 3 (sinistro) e 4 (destro). Facciamo un esempio completo. **Obiettivo: un cursore solo per tutte le voci, i canali 1, 2 e 3.**
 
 **Per ognuno dei canali 1, 2 e 3:**
-1. Trova i tre tasti di assegnazione accanto al cursore del canale: `[[MAIN MIX]]`, `[[1-2]]`, `[[3-4]]`.
-2. **Togli** `[[MAIN MIX]]` (il tasto deve essere sollevato, senza LED).
-3. **Premi** `[[1-2]]` (LED acceso).
-4. Lascia il `[[PAN]]` **al centro**: il segnale va per metà al sub 1 e per metà al sub 2.
+1. Trova i tre tasti di assegnazione accanto al cursore del canale: [[MAIN MIX]], [[1-2]], [[3-4]].
+2. **Togli** [[MAIN MIX]] (il tasto deve essere sollevato, senza LED).
+3. **Premi** [[1-2]] (LED acceso).
+4. Lascia il [[PAN]] **al centro**: il segnale va per metà al sub 1 e per metà al sub 2.
 
 **Poi, sul lato dei sub:**
 5. Trova i cursori **SUB 1**, **SUB 2**, **SUB 3**, **SUB 4** (dopo il canale 22, prima del main).
@@ -188,7 +188,7 @@ Il mixer ne ha 4, in coppie: **SUB 1-2** e **SUB 3-4**. Il sub 1 è il lato sini
 
 Fatto. Adesso con **due cursori** alzi o abbassi tutte le voci, e i canali 1-3 restano nei rapporti che avevi impostato. Due dita, tre microfoni: un affare.
 
-**Attenzione:** se *non* togli `[[MAIN MIX]]` dai canali, ogni canale va due volte nel main: una direttamente, una passando dal sub. Il risultato è un mix più forte e il sub non controlla più tutto. È l'errore più comune.
+**Attenzione:** se *non* togli [[MAIN MIX]] dai canali, ogni canale va due volte nel main: una direttamente, una passando dal sub. Il risultato è un mix più forte e il sub non controlla più tutto. È l'errore più comune.
 :::
 
 ::: 4
@@ -197,7 +197,7 @@ Per chi vuole il tutto in dettaglio, rimandiamo a *Sub 1–4: gruppi per voci, s
 
 ::: fig sub-click 3-4
 Didascalia: Come mandare tre canali in un sub, passo per passo.
-Disegno: vista del pannello con tre strisce canale (1, 2, 3) a sinistra e, a destra, la sezione sub (4 cursori SUB 1, 2, 3, 4) e il cursore MAIN MIX. In ogni striscia canale, vicino al cursore, i tre tasti [MAIN MIX] [1-2] [3-4]: MAIN MIX evidenziato con una croce rossa (spento) e [1-2] evidenziato in verde con LED acceso. Numeri cerchiati 1-4 sui tasti, come nell'elenco. Frecce verdi dai tre canali verso i cursori SUB 1 e SUB 2 (con la dicitura "PAN al centro: metà e metà"). Sopra SUB 1 e SUB 2, due tasti piccoli "L" e "R" evidenziati (numero 6), con frecce verso il MAIN MIX. In fondo il MAIN MIX con la freccia che punta alle casse. Stile: icone semplici, tasti come rettangolini, LED come cerchietti.
+Disegno: tre strisce canale (CH 1, 2, 3) con PAN al centro e i tre tasti [MAIN MIX] [1-2] [3-4]: MAIN MIX spento (segnato con una x), 1-2 evidenziato con led acceso. Accanto il pannello dei sub con SUB 1, SUB 2 (attivi) e SUB 3, SUB 4 (sfumati), con i tasti L e R sopra SUB 1 e SUB 2 evidenziati e il segno U sulla scala. A destra la striscia MAIN MIX con la freccia verso le casse. Numeri cerchiati 1-8 come nell'elenco dei passi. Frecce dal fondo delle tre strisce verso SUB 1 e SUB 2 ("PAN al centro: metà e metà") e dai tasti L e R verso il MAIN MIX.
 :::
 
 ## Il tasto 48V, uno per tutti {#tasto-48v L3}
@@ -205,7 +205,7 @@ Disegno: vista del pannello con tre strisce canale (1, 2, 3) a sinistra e, a des
 > riassunto 3-4: Il tasto 48V dà corrente ai microfoni che ne hanno bisogno (i panoramici). È uno solo per tutti i canali microfonici. Premilo prima di collegare, con il main giù.
 
 ::: 3-4
-Il tasto `[[48V]]` fa una cosa sola: **manda corrente ai microfoni** che la richiedono (di solito i panoramici). Si chiama *phantom power*, alimentazione fantasma, perché i microfoni che non ne hanno bisogno la ignorano come se non ci fosse.
+Il tasto [[48V]] fa una cosa sola: **manda corrente ai microfoni** che la richiedono (di solito i panoramici). Si chiama *phantom power*, alimentazione fantasma, perché i microfoni che non ne hanno bisogno la ignorano come se non ci fosse.
 
 Due cose da sapere:
 - È **uno solo per tutti**. Non c'è un 48V per ciascun canale: quando lo premi, la corrente va a **tutti** gli ingressi microfonici (cannon) del mixer. Per questo, **non** collegare cose strane in un cannon mentre il 48V è acceso.
@@ -227,7 +227,7 @@ Il perché tecnico è in *Phantom power: cosa fa davvero il 48V* (capitolo 4, *L
 > riassunto 3-4: La manopola CR/PHONES regola il volume delle cuffie e della control room. Giù prima di indossare le cuffie e prima di premere un PFL.
 
 ::: 3-4
-Sopra al cursore main c'è la manopola `[[CR/PHONES]]`: regola quanto forte senti nelle **cuffie** e nelle uscite **control room** (CR OUT L/R). La control room è una cassa (o due) per il tecnico, che ascolta cose diverse dal pubblico (per esempio un canale in PFL).
+Sopra al cursore main c'è la manopola [[CR/PHONES]]: regola quanto forte senti nelle **cuffie** e nelle uscite **control room** (CR OUT L/R). La control room è una cassa (o due) per il tecnico, che ascolta cose diverse dal pubblico (per esempio un canale in PFL).
 
 Perché tanta prudenza? Quando premi un PFL, il canale arriva in cuffia *senza* passare dal suo cursore né dal main: se il cursore era giù, in cuffia arriva lo stesso, e forte. Il riquadro qui sotto è la regola da tatuarsi.
 
@@ -238,13 +238,13 @@ Le cuffie vanno nel jack **PHONES** (jack stereo da 6,3 mm: punta = sinistra, an
 Dal manuale (sezioni 33, 35, 59):
 - Le uscite **CR OUT L/R** sono jack da 6,3 mm, di solito collegate a un amplificatore di control room o a un distributore per cuffie. Portano **lo stesso segnale delle cuffie**.
 - Quando premi un PFL, quello che stavi ascoltando viene **sostituito** dal solo, in cuffia, nelle CR e sul meter sinistro. Cosa ascolti quando nessun PFL è premuto lo vediamo in *Assegnazioni CR/Phones*.
-- Il volume del solo lo regola la manopola `[[CR/PHONES]]`, il livello sul meter no (e meno male: sul meter vuoi vedere il livello vero del canale, non quanto hai alzato le cuffie).
+- Il volume del solo lo regola la manopola [[CR/PHONES]], il livello sul meter no (e meno male: sul meter vuoi vedere il livello vero del canale, non quanto hai alzato le cuffie).
 - Sul ProFX22v2 cuffie e CR sono **post-EQ e post-main fader** (sezione 39): quello che senti rispecchia quello che va alle casse. Sui modelli piccoli, 8 e 12, le cuffie sono invece prima di EQ e main. Occhio: nella stessa sezione il manuale dice anche che l'EQ grafico "non agisce sulle cuffie". Le due frasi non vanno d'accordo: se ti serve saperlo, muovi un cursore dell'EQ grafico con le cuffie in testa (a volume basso!) e senti.
 - Il manuale qui scrive in maiuscolo: l'amplificatore per cuffie è potente e può fare danni permanenti all'udito, anche a livelli "intermedi" con certe cuffie. La manopola va giù anche prima di "fare qualunque cosa nuova".
 :::
 
 ::: avviso 3-4
-**Orecchie.** Prima di mettere le cuffie: manopola `[[CR/PHONES]]` giù. Prima di premere un PFL: manopola giù. Poi sali piano. Il tuo udito non si riavvolge.
+**Orecchie.** Prima di mettere le cuffie: manopola [[CR/PHONES]] giù. Prima di premere un PFL: manopola giù. Poi sali piano. Il tuo udito non si riavvolge.
 :::
 
 ## L'equalizzatore grafico: main o spie {#eq-grafico-main-spie L3}
@@ -255,7 +255,7 @@ Dal manuale (sezioni 33, 35, 59):
 La fila di **sette cursori** nel centro del pannello è l'**equalizzatore grafico**. A differenza dell'EQ di canale (che tocca un solo canale), questo tocca **tutto il main**. Ogni cursore corrisponde a una "fascia" di suoni, dai più bassi (a sinistra) ai più alti (a destra).
 
 Come lo usi:
-- **Partenza**: tutti i cursori al centro (0 dB). Così, inserito o escluso col tasto `[[EQ IN]]`, non cambia niente: fai come preferisci.
+- **Partenza**: tutti i cursori al centro (0 dB). Così, inserito o escluso col tasto [[EQ IN]], non cambia niente: fai come preferisci.
 - Il suo scopo principale è **togliere**, non aggiungere. Se una certa frequenza fischia in sala, abbassi quella fascia. Più facile a dirsi che a farsi: ci arrivi con pazienza, un cursore alla volta.
 - Se la sala "rimbomba" nei bassi, abbassa un po' i cursori di sinistra. Fine. Non serve fare il DJ.
 
@@ -268,7 +268,7 @@ Per i valori e le ricette vedi *EQ grafico a 7 bande: tarare la stanza* e *EQ In
 
 ::: fig eq-grafico 3-4
 Didascalia: L'equalizzatore grafico a 7 bande.
-Disegno: sette cursori verticali affiancati, ciascuno con scala da +15 a -15 dB e posizione centrale evidenziata (0 dB). Sotto ogni cursore l'etichetta della frequenza: 125, 250, 500, 1k, 2k, 4k, 8k (Hz). Sotto la scala delle frequenze una freccia da sinistra a destra con scritte "bassi" a sinistra e "alti" a destra. A destra due interruttori: [EQ IN / BYPASS] e [MAIN MIX / MON 1] con i LED. Ispirata alla sezione "Stereo Graphic EQ" del pannello del manuale (pag. 18).
+Disegno: sette cursori verticali affiancati, ciascuno con scala da +15 a -15 dB e posizione centrale evidenziata (0 dB). Sotto ogni cursore l'etichetta della frequenza: 125, 250, 500, 1k, 2k, 4k, 8k (Hz). Sotto la scala delle frequenze una freccia da sinistra a destra con scritte "bassi" a sinistra e "alti" a destra. Sotto, due tasti: [EQ IN / BYPASS] e [MAIN MIX / MON 1], con la nota che MON 1 premuto sposta l'EQ sulla spia 1. Ispirata alla sezione "Stereo Graphic EQ" del pannello del manuale (pag. 18).
 :::
 
 ## Sub 1–4: gruppi per voci, strumenti, coro {#sub-1-4 L4}
@@ -286,9 +286,9 @@ Specifiche dal manuale (sezione 61): ogni cursore sub ha la stessa scala del mai
 ### Assign sul canale
 
 Ogni canale ha **tre tasti di assegnazione** accanto al cursore (sezione 23 del manuale):
-- `[[MAIN MIX]]`: il canale va al main.
-- `[[1-2]]`: il canale va ai sub 1 e 2.
-- `[[3-4]]`: il canale va ai sub 3 e 4.
+- [[MAIN MIX]]: il canale va al main.
+- [[1-2]]: il canale va ai sub 1 e 2.
+- [[3-4]]: il canale va ai sub 3 e 4.
 
 Funzionano insieme al **PAN**: con il PAN tutto a sinistra il segnale va al main L, al sub 1 o al sub 3 (secondo i tasti premuti); con il PAN tutto a destra va al main R, al sub 2 o al sub 4. Con il PAN al centro il segnale si divide in parti uguali (con un'attenuazione di circa 3 dB per lato: è la legge "constant loudness", per cui un canale al centro non suona più forte di uno spostato di lato).
 
@@ -311,7 +311,7 @@ Per registrare con il computer il manuale prevede un'altra strada: l'interruttor
 
 ::: fig sub-routing 4
 Didascalia: Il percorso del segnale attraverso i sub.
-Disegno: schema a blocchi orizzontale. Colonna di sinistra: tre canali (CH 1, CH 2, CH 3) con accanto i tre tasti [MAIN MIX] [1-2] [3-4] e la manopola PAN. Frecce dai canali verso due blocchi centrali "SUB 1 (L)" e "SUB 2 (R)", ciascuno con cursore e tasto "→ MAIN L" / "→ MAIN R". Frecce dai blocchi SUB 1 e SUB 2 verso il blocco "MAIN MIX" a destra, che esce in due uscite "MAIN L" e "MAIN R". Dai sub due frecce tratteggiate verso "SUB OUT 1/2" (jack in basso) e verso "USB OUT (se premuto)". Il blocco SUB 3-4 sotto, più chiaro, per indicare che funziona allo stesso modo. Ispirato agli schemi a blocchi dell'Appendice B del manuale.
+Disegno: schema a blocchi orizzontale. Colonna di sinistra: tre canali (CH 1, CH 2, CH 3) con i tre tasti [MAIN MIX] [1-2] [3-4] (1-2 evidenziato) e la manopola PAN. Frecce dai canali verso due blocchi centrali "SUB 1 (sinistra)" e "SUB 2 (destra)", ciascuno con cursore e tasto "L → MAIN" / "R → MAIN". Frecce da SUB 1 e SUB 2 verso il blocco "MAIN MIX" a destra, che esce in "L" e "R". Da ogni sub una freccia tratteggiata verso la sua uscita "SUB OUT 1" / "SUB OUT 2" (jack). Il blocco SUB 3-4 sotto, tratteggiato, per indicare che funziona allo stesso modo. (L'uscita USB è nel capitolo 9.)
 :::
 
 ## EQ grafico a 7 bande: tarare la stanza {#eq-7-bande L4}
@@ -349,7 +349,7 @@ Se il problema è un **fischio** (larsen): trova la banda, abbassa quel cursore 
 
 ::: fig eq-ricetta 4
 Didascalia: Esempio di curva per una sala rimbombante.
-Disegno: i sette cursori dell'EQ grafico con le posizioni: 125 Hz a -4 dB, 250 Hz a -3 dB, 500 Hz a 0, 1 kHz a 0, 2 kHz a +1, 4 kHz a 0, 8 kHz a 0. Sopra i cursori la curva risultante, una linea che parte bassa a sinistra e sale verso il centro, in rosso morbido. Etichetta: "sala che rimbomba: abbassa i bassi, non alzare gli alti".
+Disegno: i sette cursori dell'EQ grafico con le posizioni: 125 Hz a -4 dB, 250 Hz a -3 dB, tutte le altre bande a 0. Sopra i cursori la curva risultante, una linea che parte bassa a sinistra e diventa piatta dal centro in poi. Etichetta: "sala che rimbomba: abbassa i bassi, non alzare gli alti".
 :::
 
 ## EQ In/Bypass e il selettore Main/Mon 1 {#eq-in-bypass L4}
@@ -359,9 +359,9 @@ Disegno: i sette cursori dell'EQ grafico con le posizioni: 125 Hz a -4 dB, 250 H
 ::: 4
 Due tasti accanto all'EQ grafico (sezioni 40 e 41):
 
-**`[[EQ IN]]` / bypass.** In una posizione l'EQ grafico è **inserito** nel percorso del segnale, nell'altra il segnale lo salta (il manuale non dice quale sia "premuto": guarda la serigrafia accanto al tasto, oppure abbassa del tutto un cursore e senti se cambia qualcosa). Serve per **confronti veloci** ("senti com'era prima?") e per accorciare il percorso quando l'EQ non ti serve. Sistemi l'EQ, cambi posizione al tasto, ascolti. Se la differenza non è *migliore*, azzera tutto.
+**[[EQ IN]] / bypass.** In una posizione l'EQ grafico è **inserito** nel percorso del segnale, nell'altra il segnale lo salta (il manuale non dice quale sia "premuto": guarda la serigrafia accanto al tasto, oppure abbassa del tutto un cursore e senti se cambia qualcosa). Serve per **confronti veloci** ("senti com'era prima?") e per accorciare il percorso quando l'EQ non ti serve. Sistemi l'EQ, cambi posizione al tasto, ascolti. Se la differenza non è *migliore*, azzera tutto.
 
-**`[[MAIN MIX / MON 1]]`.** Decide **dove** viene usato l'EQ grafico:
+**[[MAIN MIX / MON 1]].** Decide **dove** viene usato l'EQ grafico:
 - **Sollevato (MAIN MIX)**: l'EQ è sul main, quindi sulle casse del pubblico.
 - **Premuto (MON 1)**: l'EQ è sulla spia 1 (e **solo** sulla spia 1, non sulla 2). Il main **non** ha più EQ.
 
@@ -392,7 +392,7 @@ Nel modello 22 canali gli Stereo Return **non hanno** il tasto mute/OL dei model
 
 ::: fig aux-return 4
 Didascalia: Aux master e Stereo Return: dove entrano e dove escono.
-Disegno: blocco centrale "SEZIONE AUX". In alto tre manopole etichettate "MON 1", "MON 2", "FX" (aux master). Le uscite sul lato destro: "MON SEND 1", "MON SEND 2", "FX SEND" (jack). Sul lato sinistro, due ingressi "STEREO RETURN L (MONO)" e "R" con una manopola "RETURN" e frecce che entrano nel blocco "MAIN MIX" a destra. Una freccia tratteggiata dal FX SEND verso un rettangolo "effetto esterno" e di ritorno verso gli Stereo Return, per mostrare il giro dell'effetto. Ispirata al pannello a pag. 20-21 del manuale.
+Disegno: riquadro "sezione AUX MASTER" con tre manopole (MON 1, MON 2, FX) e, a destra, le uscite jack "MON SEND 1", "MON SEND 2", "FX SEND". Dal FX SEND una freccia tratteggiata va a un riquadro "effetto esterno"; da lì una freccia tratteggiata torna negli ingressi "STEREO RETURN" (L (MONO) e R), poi nella manopola RETURN e infine nel riquadro "MAIN MIX e mix spia". Ispirata al pannello a pag. 20-21 del manuale.
 :::
 
 ## Assegnazioni CR/Phones {#assegnazioni-cr-phones L4}
@@ -402,7 +402,7 @@ Disegno: blocco centrale "SEZIONE AUX". In alto tre manopole etichettate "MON 1"
 ::: 4
 Qui il manuale è avaro. La sezione 59 dice di portare la manopola CR/Phones a zero *prima* di "selezionare o aggiungere una nuova sorgente", ma poi non elenca nessun tasto di selezione. Quello che si ricava con certezza:
 - **Senza PFL**, cuffie e CR portano il **main** (post-EQ e post-cursore main, come visto in *Cuffie e control room*). Se sul tuo pannello vicino alla manopola trovi dei tasti di selezione della sorgente, sono loro a decidere: leggi la serigrafia, è più affidabile di qualunque guida (compresa questa).
-- **Il solo (PFL) ha la precedenza**: finché un PFL è premuto, quello che stavi ascoltando viene sostituito dal canale in solo. Il LED `RUDE SOLO` te lo ricorda.
+- **Il solo (PFL) ha la precedenza**: finché un PFL è premuto, quello che stavi ascoltando viene sostituito dal canale in solo. Il LED [[RUDE SOLO]] te lo ricorda.
 - Le uscite CR suonano bene quanto il main e possono fare da **uscita main aggiuntiva**, con il suo volume. Ma se le usi per un'altra zona (il bar, il cortile), ricorda che **un PFL premuto interrompe il mix anche lì**: al bar sentiranno il tuo canale in solo, magari mentre regoli il gain del gelato. Per un'altra zona sono meglio i **Sub Out** o l'uscita **Tape**.
 :::
 
@@ -419,7 +419,7 @@ Qui il manuale è avaro. La sezione 59 dice di portare la manopola CR/Phones a z
 - un tasto **TAPE / USB**: decide se il return prende il segnale dalle RCA (non premuto) o dal computer via USB (premuto);
 - una manopola di livello **2-TRACK RETURN**: spenta, il **centro** è il guadagno unitario, tutta in senso orario aggiunge **fino a 15 dB**.
 
-Il suo uso classico: **musica d'intervallo**. Premi `[[BREAK]]` (microfoni zitti, 2-Track Return che continua a suonare), alzi la manopola e fai partire la musica. Una manopola sola per la musica, tutto il resto in pausa: il sogno di ogni tecnico.
+Il suo uso classico: **musica d'intervallo**. Premi [[BREAK]] (microfoni zitti, 2-Track Return che continua a suonare), alzi la manopola e fai partire la musica. Una manopola sola per la musica, tutto il resto in pausa: il sogno di ogni tecnico.
 
 Il 2-Track Return va **solo al main**: niente spie, niente effetti, niente EQ di canale. Se la musica ti serve anche in spia, o con l'EQ, falla entrare in un canale stereo: dal computer basta il canale 21/22 col tasto USB (capitolo 9, *USB e registrazione*), da un lettore usi i jack di linea di una striscia stereo. E se "la musica non si sente", prima di tutto guarda il tasto TAPE/USB: se è sulla posizione sbagliata stai alzando il volume di un lettore che non c'è.
 :::
@@ -443,12 +443,12 @@ Dal manuale (sezioni 4 e 32):
 > riassunto 4: Il LED RUDE SOLO lampeggia in rosso quando un PFL è premuto. Se il main è "strano" o la CR non fa quello che deve, controlla se c'è un solo.
 
 ::: 4
-Il led grande `RUDE SOLO` (sezione 43) **lampeggia in rosso** quando uno o più PFL sono premuti. Il suo scopo è ricordarti che quello che senti in CR e nelle cuffie **non è il mix**, è un canale in solo. Il manuale dice: "Se dimentichi di essere in modalità solo, puoi facilmente convincerti che qualcosa sia rotto. Da qui il led 'rude' (sfacciato). Perdonate la sua maleducazione, cerca solo di aiutare e vuole essere vostro amico." Ecco.
+Il led grande [[RUDE SOLO]] (sezione 43) **lampeggia in rosso** quando uno o più PFL sono premuti. Il suo scopo è ricordarti che quello che senti in CR e nelle cuffie **non è il mix**, è un canale in solo. Il manuale dice: "Se dimentichi di essere in modalità solo, puoi facilmente convincerti che qualcosa sia rotto. Da qui il led 'rude' (sfacciato). Perdonate la sua maleducazione, cerca solo di aiutare e vuole essere vostro amico." Ecco.
 
 Cose da sapere:
 - Il PFL **non** cambia quello che esce dal main (le casse del pubblico). Cambia **cuffie, CR e meter sinistro**.
 - Il PFL non è influenzato dal MUTE del canale (puoi ascoltare un canale muto) né dalla posizione del cursore del canale: PFL significa *pre-fader listen* ed è prelevato **dopo l'EQ ma prima del cursore**. Se il cursore è molto sotto la U, il solo non lo "sa" e manda un segnale a guadagno unitario: può alzare qualche sopracciglio (cioè i volumi in cuffia).
 - Il **meter sinistro** mostra il canale in solo, il destro **si spegne**.
 
-Checklist di fine gara: il LED `RUDE SOLO` spento? Bene. Altrimenti c'è un PFL dimenticato da qualche parte.
+Checklist di fine gara: il LED [[RUDE SOLO]] spento? Bene. Altrimenti c'è un PFL dimenticato da qualche parte.
 :::

@@ -1,27 +1,34 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 400" role="img" aria-label="Retro del mixer con le uscite MAIN L e MAIN R (cannon maschio): un cavo va alla cassa di sinistra e uno alla cassa di destra, sull'ingresso impostato su LINE, non MIC." fill="none" stroke="var(--ink)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" font-family="inherit" font-size="12">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 480" role="img" aria-label="Retro del mixer con le due uscite XLR maschio MAIN L e MAIN R. Da ciascuna parte un cavo cannon che va nell'ingresso XLR femmina della cassa corrispondente, sinistra con sinistra e destra con destra. Sulla cassa il selettore va su LINE, non su MIC." font-family="inherit" font-size="13" fill="none" stroke="none" stroke-linecap="round" stroke-linejoin="round">
 <defs><marker id="main-casse-a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M1 1L9 5L1 9z" fill="var(--sig)" stroke="none"/></marker></defs>
-<!-- mixer, retro -->
-<rect x="8" y="120" width="110" height="140" rx="5" fill="var(--card)"/>
-<circle cx="98" cy="160" r="11" fill="var(--bg)"/><circle cx="94" cy="157" r="1.6" fill="var(--ink)"/><circle cx="102" cy="157" r="1.6" fill="var(--ink)"/><circle cx="98" cy="165" r="1.6" fill="var(--ink)"/>
-<circle cx="98" cy="220" r="11" fill="var(--bg)"/><circle cx="94" cy="217" r="1.6" fill="var(--ink)"/><circle cx="102" cy="217" r="1.6" fill="var(--ink)"/><circle cx="98" cy="225" r="1.6" fill="var(--ink)"/>
-<path d="M18 190H78M18 250H78" stroke="var(--rule)"/>
-<!-- casse -->
-<rect x="225" y="20" width="85" height="100" rx="4" fill="var(--card)"/>
-<circle cx="275" cy="48" r="9"/><circle cx="275" cy="86" r="16"/><circle cx="275" cy="86" r="5" fill="var(--bg)"/>
-<circle cx="225" cy="70" r="9" fill="var(--acc)"/>
-<rect x="225" y="268" width="85" height="100" rx="4" fill="var(--card)"/>
-<circle cx="275" cy="296" r="9"/><circle cx="275" cy="334" r="16"/><circle cx="275" cy="334" r="5" fill="var(--bg)"/>
-<circle cx="225" cy="318" r="9" fill="var(--acc)"/>
-<g fill="none" stroke="var(--sig)" stroke-width="2">
-<path d="M110 160C170 160 170 70 205 70" marker-end="url(#main-casse-a)"/>
-<path d="M110 220C170 220 170 318 205 318" marker-end="url(#main-casse-a)"/>
+<text x="160" y="18" text-anchor="middle" fill="var(--soft)" font-size="12">retro del mixer</text>
+<g stroke="var(--ink)" stroke-width="1.6" fill="var(--card)">
+<rect x="20" y="28" width="280" height="96" rx="8"/>
+<rect x="30" y="250" width="120" height="150" rx="8"/>
+<rect x="170" y="250" width="120" height="150" rx="8"/>
 </g>
-<g fill="var(--ink)" stroke="none">
-<text x="16" y="164">MAIN L</text><text x="16" y="224">MAIN R</text>
-<text x="63" y="282" text-anchor="middle" font-size="11">retro del mixer</text>
-<text x="267" y="14" text-anchor="middle">cassa L</text><text x="267" y="388" text-anchor="middle">cassa R</text>
-<text x="63" y="312" text-anchor="middle" font-size="11">maschio sul mixer,</text><text x="63" y="328" text-anchor="middle" font-size="11">femmina sulla cassa</text>
-<text x="267" y="138" text-anchor="middle" font-size="11">LINE, non MIC</text>
-<text x="267" y="266" text-anchor="middle" font-size="11">LINE, non MIC</text>
+<g stroke="var(--ink)" stroke-width="1.6" fill="var(--bg)">
+<circle cx="90" cy="92" r="16"/><circle cx="230" cy="92" r="16"/>
+<circle cx="90" cy="272" r="16"/><circle cx="230" cy="272" r="16"/>
+<circle cx="90" cy="304" r="8"/><circle cx="230" cy="304" r="8"/>
+<circle cx="90" cy="357" r="30"/><circle cx="230" cy="357" r="30"/>
+</g>
+<g fill="var(--ink)" stroke="none"><circle cx="90" cy="357" r="8"/><circle cx="230" cy="357" r="8"/>
+<circle cx="83" cy="88" r="2.6"/><circle cx="97" cy="88" r="2.6"/><circle cx="90" cy="98" r="2.6"/>
+<circle cx="223" cy="88" r="2.6"/><circle cx="237" cy="88" r="2.6"/><circle cx="230" cy="98" r="2.6"/></g>
+<g stroke="var(--ink)" stroke-width="1.4" fill="var(--bg)"><circle cx="83" cy="268" r="2.8"/><circle cx="97" cy="268" r="2.8"/><circle cx="90" cy="278" r="2.8"/>
+<circle cx="223" cy="268" r="2.8"/><circle cx="237" cy="268" r="2.8"/><circle cx="230" cy="278" r="2.8"/></g>
+<g stroke="var(--sig)" stroke-width="2" fill="none">
+<path d="M90 110V240" marker-end="url(#main-casse-a)"/><path d="M230 110V240" marker-end="url(#main-casse-a)"/>
+</g>
+<g fill="var(--ink)" text-anchor="middle">
+<text x="90" y="58" font-weight="bold">MAIN L</text><text x="230" y="58" font-weight="bold">MAIN R</text>
+<text x="90" y="420">cassa L</text><text x="230" y="420">cassa R</text>
+</g>
+<g fill="var(--soft)" font-size="12" text-anchor="middle">
+<text x="160" y="146">uscite XLR: maschio (piedini)</text>
+<text x="160" y="164">il cavo ha qui un capo femmina</text>
+<text x="160" y="214">un cavo per lato:</text><text x="160" y="230">sinistra con sinistra</text>
+<text x="160" y="444">ingresso della cassa: femmina</text>
+<text x="160" y="462">selettore su LINE, non MIC</text>
 </g>
 </svg>

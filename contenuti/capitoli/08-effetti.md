@@ -5,7 +5,7 @@ titoli: [null, "Effetti", "Effetti", "Effetti"]
 ---
 
 ::: intro 2-4
-Il mixer ha dentro un piccolo **processore di effetti**: riverberi, echi, chorus. Sedici scelte, una manopola per sceglierle, qualche manopola per dosarle. Il 90% delle volte la risposta giusta è "non usarlo". Il restante 10% è quello che rende un coro o una voce sola molto più belli. Al livello 3 ti diciamo cosa sono gli effetti e come si dosano; al livello 4 passiamo in rassegna tutti i 16 preset e il giro completo dei segnali (compresi gli effetti esterni).
+Il mixer ha dentro un piccolo **processore di effetti**: riverberi, echi, chorus. Sedici scelte, una manopola per sceglierle, qualche altra per dosarle. Il 90% delle volte la risposta giusta è "non usarlo". Il restante 10% è quello che rende un coro o una voce sola molto più belli (e che a volte li rende molto più brutti, se esageri). Al livello 3 ti diciamo cosa sono gli effetti e come si dosano; al livello 4 passiamo in rassegna tutti i 16 preset e il giro completo dei segnali (compresi gli effetti esterni).
 :::
 
 ## FX al minimo se non servono {#fx-al-minimo L2}
@@ -31,9 +31,9 @@ Gli effetti di questo mixer sono di tre famiglie. Sono nomi che sentirai spesso:
 
 **Riverbero (*reverb*).** È quello che senti in una chiesa vuota: il suono rimbalza sulle pareti, torna indietro mescolato, e si spegne piano. Un riverbero dà alla voce l'effetto di "essere dentro una stanza" (piccola o grande, a seconda del preset). **Piccolo** = voce più morbida e presente, **grande** = voce lontana e solenne. Questa è la famiglia dei preset da 1 a 8.
 
-**Delay (o eco).** Il suono viene ripetuto, uguale uguale, dopo un breve ritardo: "ciao... ciao... ciao". Un delay cortissimo dà "spessore"; uno lungo si sente come una vera eco, come in montagna. Famiglia dei preset da 11 a 16 (l'11, il Doubler, è un delay così corto che non senti la ripetizione, solo la voce "raddoppiata").
+**Delay (o eco).** Il suono viene ripetuto, uguale uguale, dopo un breve ritardo: "ciao... ciao... ciao". Un delay cortissimo dà "spessore"; uno lungo si sente come una vera eco, come in montagna. Sono i preset da 12 a 16. Nel mezzo, al numero 11, c'è il Doubler: è un delay così corto che non senti la ripetizione, senti solo la voce "raddoppiata" (somiglia al chorus, ma senza l'ondeggiamento).
 
-**Chorus.** Il suono viene duplicato con una piccolissima variazione di intonazione e ritardo, e si ottiene un effetto "ondulato", come se ci fossero più voci (o più chitarre) allo stesso tempo. Famiglia dei preset 9 e 10 (il 10 ci aggiunge un riverbero).
+**Chorus.** Il suono viene duplicato con una piccolissima variazione di intonazione e ritardo, e si ottiene un effetto "ondulato", come se ci fossero più voci (o più chitarre) allo stesso tempo. Sono i preset 9 e 10 (il 10 ci aggiunge un riverbero).
 
 Regola per tutti: **poco**. Un effetto dosato bene non si nota: si nota quando manca. Un effetto dosato male copre la voce, e il pubblico non capisce le parole.
 :::
@@ -52,19 +52,19 @@ Come si sceglie l'effetto: una manopola **senza fine** (*endless*) chiamata **PR
 **Come scegliere senza impazzire:**
 - **Voci e cori**: parti dai riverberi (1-8). Per una voce parlata, uno dei primi (stanze piccole); per un canto o un coro, un riverbero più grande.
 - **Chitarre e strumenti**: chorus (9), o un riverbero medio.
-- **Un effetto "speciale"** (eco, ripetizioni): i delay (12-16).
+- **Un effetto "speciale"** (eco, ripetizioni): echo e delay (12-16).
 - Se non sai, **il 3 (Small Stage)** o il **4 (Warm Theater)** sono quasi sempre "ok, niente di strano".
 
 **Prova sempre con un microfono acceso** e con la manopola FX del canale a un quarto: ascolti prima, regoli dopo. Quando riaccendi il mixer ricarica **l'ultimo preset usato**: se l'ultimo che l'ha usato ha lasciato la cattedrale, ti ritrovi in cattedrale. Guarda il display prima di cominciare.
 :::
 
 ::: 4
-Dal manuale (sezioni 47 e 48): il preset si carica circa **1/4 di secondo** dopo che smetti di girare, e viene memorizzato nella memoria FX dopo circa **un secondo**. Per cui non spegnere il mixer un attimo dopo aver cambiato, o alla prossima accensione ritrovi quello di prima. Può essere attivo **un solo preset alla volta**. Tutti e 16 nel dettaglio li trovi in *I 16 preset, uno per uno*.
+Dal manuale (sezioni 47 e 48): il preset si carica circa **1/4 di secondo** dopo che smetti di girare, e viene memorizzato nella memoria FX dopo circa **un secondo**. Per cui non spegnere il mixer un attimo dopo aver cambiato, o alla prossima accensione ritrovi quello di prima. Può essere attivo **un solo preset alla volta**. Tutti e 16, uno per uno, li trovi in *I 16 preset, uno per uno*.
 :::
 
 ::: fig preset 3-4
-Didascalia: La manopola dei preset e il suo display.
-Disegno: la sezione "Internal FX" del mixer: una manopola grande a rotazione continua (senza fine corsa) con la scritta "PRESET", un display a due cifre accanto con il numero "03", e intorno, come corona, l'elenco dei 16 preset (1 Bright Room, 2 Warm Lounge, 3 Small Stage, 4 Warm Theater, 5 Warm Hall, 6 Concert Hall, 7 Plate Reverb, 8 Cathedral, 9 Chorus, 10 Chorus + Reverb, 11 Doubler, 12 Echo, 13 DLY 1 Fast, 14 DLY 2 Med, 15 DLY 3 Slow, 16 Pan Delay). Colori diversi per le famiglie: riverberi blu, chorus verde, delay arancione. Ispirata al pannello a pag. 20 del manuale.
+Didascalia: La manopola PRESET, il suo display e i 16 preset.
+Disegno: a sinistra un pannello "effetti interni" con la manopola PRESET (rotazione continua, due frecce curve opposte, scritta "gira senza fine corsa") e accanto un display con "03". A destra l'elenco dei 16 preset in tre gruppi: riverberi 1-8, chorus e doubler 9-11, echo e delay 12-16. Il 3 (Small Stage) è evidenziato e una freccia lo collega al display. Ispirata al pannello a pag. 20 del manuale.
 :::
 
 ## FX master: quanto effetto in totale {#fx-master L3}
@@ -112,7 +112,7 @@ Per tenere sotto controllo quanto effetto finisce nelle spie ricorda che è una 
 > riassunto 4: Otto riverberi (stanze, sale, plate, cattedrale), due chorus, un doubler, un eco e quattro delay. Ciascuno con il suo carattere e il suo uso.
 
 ::: 4
-La lista completa è nell'Appendice C del manuale. Le descrizioni sono (parafrasate) quelle ufficiali: la parte "come usarlo" è un misto del manuale e di buon senso.
+La lista completa è nell'Appendice C del manuale del mixer. Le descrizioni sono (parafrasate) quelle ufficiali: la parte "come usarlo" è un misto del manuale e di buon senso.
 
 ### Stanze
 
@@ -157,7 +157,7 @@ La lista completa è nell'Appendice C del manuale. Le descrizioni sono (parafras
 
 ::: fig tabella-preset 4
 Didascalia: I 16 preset a colpo d'occhio.
-Disegno: una griglia 4x4 di riquadri. Ogni riquadro riporta numero grande, nome del preset e una piccola icona: stanza (cubo) per 1-3, sala (palcoscenico con sipario) per 4-6, lastra metallica per 7, guglie di cattedrale per 8, onda ondulata per 9 e 10, due onde sovrapposte per 11, una freccia che rimbalza per 12, tre frecce con distanza crescente per 13-15, freccia che va avanti e indietro tra L e R per 16. Colori per famiglia: blu riverberi, verde chorus/doubler, arancione echi e delay.
+Disegno: una griglia 4x4 di riquadri. Ogni riquadro riporta il numero grande, il nome del preset, la famiglia in alto a destra (riverbero, chorus, doubler, echo, delay) e una piccola icona: stanza (cubo) per 1-3, sala per 4-6, lastra metallica per 7, cattedrale per 8, onda ondulata per 9 e 10, due onde sovrapposte per 11, una freccia che rimbalza per 12, ripetizioni a distanza crescente per 13-15, frecce tra sinistra e destra per 16. Riquadri pieni per i riverberi, bordo pieno per chorus e doubler, tratteggiato per echo e delay.
 :::
 
 ## FX Mute e il pedale {#fx-mute-pedale L4}
@@ -203,7 +203,7 @@ Se hai un **processore di effetti esterno** (un riverbero dedicato, un delay a p
 2. Il segnale esce dal jack **FX SEND** (jack TRS da 6,3 mm, livello di linea): è **una copia esatta** di quello che entra nell'effetto interno. L'**uscita elaborata dell'effetto interno non esce da qui**: serve solo al mix interno.
 3. Colleghi l'FX Send all'**ingresso** del processore esterno.
 4. L'**uscita** del processore esterno va nei jack **STEREO RETURN L/R**. Per un'unità mono, usa solo il **L (MONO)**.
-5. Le manopole **Stereo Returns** decidono quanto di quel segnale (bagnato) rientra nel mix.
+5. Le manopole **Stereo Returns** decidono quanto di quel segnale (bagnato) rientra nel mix, che va sia al main sia alle spie.
 
 Dato che l'FX Send è **post-fader**, il cursore del canale regola insieme la parte secca e quella che va al processore: il rapporto secco/bagnato resta lo stesso, come con l'effetto interno.
 
@@ -218,7 +218,7 @@ Gli Stereo Return accettano segnali da **-20 dB a +20 dB**, bilanciati (TRS) o s
 
 ::: fig fx-esterno 4
 Didascalia: Il giro dell'effetto esterno.
-Disegno: a sinistra tre canali con manopole FX; frecce verso un blocco "FX MASTER" e poi verso due strade: (a) il blocco "EFFETTO INTERNO" con freccia ai blocchi "TO MAIN" e "TO MON", (b) il jack "FX SEND" che esce verso un rettangolo "PROCESSORE ESTERNO" fuori dal mixer. Dall'uscita del processore una freccia torna agli ingressi "STEREO RETURN L/R" del mixer, che entrano nel "MAIN MIX". Tratteggio per evidenziare che l'uscita dell'effetto interno non passa dall'FX Send. Etichette in italiano, stile schema a blocchi dell'Appendice B del manuale.
+Disegno: schema a blocchi dentro il mixer. Tre canali con la manopola FX mandano il segnale a "FX MASTER". Da lì due strade: in alto l'"effetto interno", che rientra nel "MAIN MIX e spie" (con FX to main e FX to mon); in basso il jack "FX SEND" che esce dal mixer verso il "processore esterno". Una linea tratteggiata con una croce dice che l'uscita dell'effetto interno non passa dall'FX Send. L'uscita del processore ("solo effetto, 100% wet") torna dal jack "STEREO RETURN L/R" nel MAIN MIX. Segnale sempre nello stesso colore, frecce nella direzione del segnale.
 :::
 
 ## Ricette: voce parlata, canto, coro {#ricette-effetti L4}

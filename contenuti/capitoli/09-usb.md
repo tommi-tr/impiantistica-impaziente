@@ -5,7 +5,7 @@ titoli: [null, null, "Musica dal computer via USB", "USB e registrazione"]
 ---
 
 ::: intro 3
-Se hai un computer, puoi collegarlo al mixer con un cavo USB invece dei soliti jack. Un cavo solo, audio digitale, e il mixer lo vede come un canale in più. Funziona meglio dei jack (niente ronzii strani, niente adattatori) e puoi anche fare il percorso inverso: registrare la serata sul computer (come si fa, lo trovi al livello 4: qui ci basta far suonare la musica).
+Se hai un computer, puoi collegarlo al mixer con un cavo USB invece dei soliti jack. Un cavo solo, audio digitale, e il mixer lo vede come un canale in più. Di solito è più comodo dei jack (un cavo solo, niente adattatori) e puoi anche fare il percorso inverso: registrare la serata sul computer (come si fa lo trovi al livello 4: qui ci basta far suonare la musica).
 :::
 
 ::: intro 4
@@ -19,18 +19,18 @@ Il mixer ha dentro una piccola **scheda audio USB 2x2**: due canali in ingresso 
 
 ::: 3-4
 Per far suonare il computer dal mixer via USB:
-1. Collega un cavo USB dalla porta **USB** sul **retro** del mixer al computer (di solito serve il cavo con un capo "quadrato", quello delle stampanti: guarda la presa prima di partire da casa).
+1. Collega un cavo USB dalla porta **USB** sul **retro** del mixer al computer (di solito serve il cavo con un capo "quadrato", quello delle stampanti: guarda la presa prima di partire da casa, che alle undici di sera i negozi sono chiusi).
 2. Sul **canale 21/22**, premi il tasto `[[USB]]`.
 3. Cursore di quel canale a **U**, manopola `[[BAL]]` al centro, tasto `[[MAIN MIX]]` premuto.
 4. Sul computer, nelle impostazioni audio, scegli il mixer come uscita (come si fa su Mac e Windows lo trovi in *Impostare il computer, Mac e Windows*, al livello 4).
-5. Fai partire un brano bello forte e regola il **gain** del 21/22 come per ogni altro canale: [[PFL]] premuto, e il led **0** della colonna di sinistra che si accende sui pezzi forti, senza arrivare al rosso. Poi togli il PFL.
+5. Fai partire un brano bello forte e regola il **gain** del 21/22 come per ogni altro canale: [[PFL]] premuto, e il led **0** della colonna di sinistra deve accendersi sui pezzi forti, senza arrivare al rosso. Poi togli il PFL.
 6. Alza piano il MAIN MIX.
 
 **Perché il 21/22 e non un altro?** È l'unico canale con il tasto USB, punto.
 
 **Attenzione**: finché il tasto USB è premuto, **i jack del 21/22 sono esclusi**: il computer prende il loro posto. Se lì avevi attaccato una tastiera, la tastiera tace. Non è rotta: è il tasto USB.
 
-Se non senti niente: il cavo è saldo? Il tasto USB è premuto? Il computer ha scelto il mixer come uscita? Il volume del computer è alzato? (Quanto alto, lo spieghiamo in *Volume del computer: quanto alto*, nel capitolo 4, *Le sorgenti*.)
+Se non senti niente: il cavo è saldo? Il tasto USB è premuto? Il computer ha scelto il mixer come uscita? Il volume del computer è alzato? (Quanto alto lo spieghiamo in *Volume del computer: quanto alto*, nel capitolo 4, *Le sorgenti*.)
 :::
 
 ::: 4
@@ -46,7 +46,7 @@ Il 21/22 ha un **BAL** al posto del PAN, perché il canale è stereo: non sposta
 
 ::: fig usb-playback 3-4
 Didascalia: Computer nel mixer: il cavo USB e il canale 21/22.
-Disegno: un portatile a sinistra, collegato con un cavo USB (disegnato con il connettore quadrato tipo B lato mixer, tipo A lato computer) a una porta etichettata "USB" sul retro di un mixer disegnato in prospettiva semplice. Una freccia dal retro del mixer sale al canale 21/22 (striscia a destra della fila dei canali): il tasto "USB" è evidenziato (LED acceso, colore verde) accanto alla manopola GAIN. Da lì una freccia verso il cursore del canale e poi verso "MAIN". Etichette: "porta USB (retro)", "tasto USB del canale 21/22", "gain = livello dal computer". Ispirata ai pannelli a pag. 7 e 15 del manuale.
+Disegno: a sinistra un portatile, collegato con un cavo USB alla porta "USB" sul retro del mixer (riquadro "retro del mixer"). Dalla porta una freccia del segnale va alla striscia "canale 21/22", disegnata a destra: GAIN in alto ("livello dal computer"), tasto USB acceso (evidenziato, led verde), tasto MAIN MIX, cursore su U. In basso una freccia dalla striscia al blocco MAIN MIX. Ispirata ai pannelli a pag. 7 e 15 del manuale.
 :::
 
 ## USB Input Level e USB Thru {#usb-input-level-thru L4}
@@ -70,7 +70,7 @@ Sul 22 canali lo stesso lavoro lo fanno altri comandi, che hai già incontrato:
 
 In pratica, sul 22 canali il "Thru" non è un tasto ma una **scelta di instradamento**: il computer registra quello che c'è nel main (o nei sub 1-2), e quindi la musica del computer è nella registrazione se e solo se la mandi lì. La ricetta completa per registrare i microfoni senza la base è in *Il giro vizioso: registrare e riprodurre insieme*.
 
-Un dubbio che il manuale non scioglie: la musica che entra dal **2-Track Return** (su USB o su Tape) finisce nella registrazione USB del main? Il manuale dice che il return va "al main", ma non dice se prima o dopo il punto da cui parte l'USB. Se ti interessa, **prova**: dieci secondi di registrazione e lo sai.
+Un altro dubbio che il manuale non scioglie: la musica che entra dal **2-Track Return** (su USB o su Tape) finisce nella registrazione USB del main? Il manuale dice che il return va "al main", ma non dice se prima o dopo il punto da cui parte l'USB. Se ti interessa, **prova**: dieci secondi di registrazione e lo sai.
 
 Morale: quando nel manuale leggi *USB Input Level* o *USB Thru*, gira pagina.
 :::
@@ -102,7 +102,7 @@ Per registrare la serata sul computer serve decidere **cosa** registrare. L'inte
 
 ::: fig usb-out 4
 Didascalia: Cosa va al computer con l'interruttore USB OUT.
-Disegno: schema a blocchi. A sinistra i canali con i tasti [MAIN MIX] [1-2] [3-4]. Al centro due percorsi: in alto "MAIN MIX" con la scritta "prelievo prima del cursore main" (il cursore main disegnato dopo il punto di prelievo, con una forbice sul cavo per dire "fade non registrati"); in basso "SUB 1-2" con la scritta "pre-fader". A destra un commutatore a due posizioni "USB OUT" con le posizioni "MAIN (sollevato)" e "SUB 1-2 (premuto)", e una freccia in uscita verso un portatile. Sotto, piccolo, la freccia opposta dal portatile verso il canale 21/22 con "riproduzione".
+Disegno: schema a blocchi da sinistra a destra. I tasti dei canali (MAIN MIX, 1-2, 3-4) vanno ai bus MAIN MIX, SUB 1-2, SUB 3-4. Il main prosegue verso il "cursore main" e "alle casse", con il punto di prelievo (evidenziato) prima del cursore: "i fade fatti qui non si registrano". Il prelievo del main e quello dei sub 1-2 (pre-fader) arrivano a un selettore "USB OUT" con due posizioni, MAIN (sollevato, quella di partenza) e SUB 1-2 (premuto), la cui uscita va al computer che registra. I SUB 3-4 non vanno al computer. In basso, una freccia dal computer al canale 21/22: la riproduzione.
 :::
 
 ## Impostare il computer, Mac e Windows {#impostare-computer L4}
@@ -151,7 +151,7 @@ Cosa ci attacchi:
 
 **Cose da sapere:**
 - Il segnale Tape Out è un **segnale di linea sbilanciato**: cavi corti (pochi metri), cavi buoni, e lontani dai cavi di corrente.
-- Se il cursore main controlli il Tape Out o no, il manuale si contraddice (ne parliamo in *Il cursore MAIN MIX*, capitolo 7): nel dubbio, **fai una prova** prima della serata.
+- Se il cursore main comandi anche il Tape Out, il manuale si contraddice (una sezione dice di sì, un'altra di no: ne parliamo in *Il cursore MAIN MIX*, capitolo 7). Nel dubbio, **fai una prova** prima della serata.
 - Il Tape Out **non** passa dall'EQ grafico (l'EQ lavora sulle uscite di linea, non su tape, cuffie e USB). Se hai "sistemato" la sala con l'EQ grafico e registri dal Tape Out, la registrazione **non ha** l'EQ della sala, che è proprio quello che vuoi.
 - Il Tape *Out* (uscita) non va confuso con il Tape *In* (ingresso): sono due coppie di RCA diverse. Per non confonderti, ricorda che **In = entra la musica nel mixer**, **Out = esce il main dal mixer**.
 :::
@@ -179,5 +179,5 @@ Il computer può fare **due cose insieme** con lo stesso cavo: ricevere (registr
 
 ::: fig loop-usb 4
 Didascalia: Il giro vizioso: il computer che registra se stesso.
-Disegno: un cerchio di frecce che passa per quattro blocchi. 1. "Computer: riproduce" → 2. "Canale 21/22 (tasto USB)" → 3. "MAIN MIX" → 4. "USB OUT" → di nuovo in "Computer: registra". Evidenziato in rosso il punto "monitoraggio software" nel computer, che chiude un secondo giro verso il canale 21/22 (freccia tratteggiata rossa con un simbolo di avvertimento). In verde la scorciatoia sicura: "USB OUT = SUB 1-2" che esce dal giro. Didascalie brevi accanto ai blocchi.
+Disegno: un giro di frecce tra quattro blocchi numerati: 1 Computer (riproduce) → 2 Canale 21/22 (tasto USB) → 3 MAIN MIX → 4 USB OUT (= MAIN) → di nuovo il computer (registra il main). Il "monitoraggio software" nel computer, evidenziato con un triangolo di avvertimento, chiude un secondo giro tratteggiato verso il canale 21/22. In verde la scorciatoia sicura: "USB OUT = SUB 1-2", che esce dal giro.
 :::

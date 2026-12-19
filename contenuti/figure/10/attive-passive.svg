@@ -1,33 +1,43 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 440" role="img" aria-label="In alto: mixer, cavo cannon, cassa attiva con la sua presa di corrente. In basso: mixer, cavo cannon, amplificatore con presa di corrente, cavo speakon, cassa passiva senza presa." fill="none" stroke="var(--ink)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" font-family="inherit" font-size="12">
-<defs><marker id="attive-passive-a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M1 1L9 5L1 9z" fill="var(--sig)" stroke="none"/></marker><marker id="attive-passive-p" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M1 1L9 5L1 9z" fill="var(--pow)" stroke="none"/></marker></defs>
-<!-- attiva -->
-<rect x="8" y="50" width="82" height="62" rx="5" fill="var(--card)"/>
-<path d="M18 70H50M18 84H50M18 98H50" stroke="var(--rule)"/><circle cx="72" cy="82" r="8" fill="var(--bg)"/>
-<rect x="230" y="40" width="82" height="86" rx="4" fill="var(--card)"/>
-<circle cx="271" cy="62" r="8"/><circle cx="271" cy="98" r="15"/><circle cx="271" cy="98" r="5" fill="var(--bg)"/>
-<rect x="258" y="126" width="26" height="12" rx="2" fill="var(--acc)"/>
-<g stroke-width="2"><path d="M90 82H226" stroke="var(--sig)" marker-end="url(#attive-passive-a)"/>
-<path d="M271 138V164" stroke="var(--pow)" marker-end="url(#attive-passive-p)"/></g>
-<rect x="257" y="166" width="28" height="18" rx="3" fill="var(--card)"/><path d="M266 172V178M276 172V178"/>
-<!-- passiva -->
-<rect x="8" y="250" width="82" height="62" rx="5" fill="var(--card)"/>
-<path d="M18 270H50M18 284H50M18 298H50" stroke="var(--rule)"/><circle cx="72" cy="282" r="8" fill="var(--bg)"/>
-<rect x="119" y="250" width="82" height="62" rx="5" fill="var(--card)"/>
-<path d="M129 272H191M129 288H191" stroke="var(--rule)"/>
-<rect x="147" y="312" width="26" height="12" rx="2" fill="var(--acc)"/>
-<rect x="230" y="240" width="82" height="86" rx="4" fill="var(--card)"/>
-<circle cx="271" cy="262" r="8"/><circle cx="271" cy="298" r="15"/><circle cx="271" cy="298" r="5" fill="var(--bg)"/>
-<g stroke-width="2"><path d="M90 282H115" stroke="var(--sig)" marker-end="url(#attive-passive-a)"/>
-<path d="M201 282H226" stroke="var(--sig)" marker-end="url(#attive-passive-a)"/>
-<path d="M160 324V364" stroke="var(--pow)" marker-end="url(#attive-passive-p)"/></g>
-<rect x="146" y="366" width="28" height="18" rx="3" fill="var(--card)"/><path d="M155 372V378M165 372V378"/>
-<g fill="var(--ink)" stroke="none">
-<text x="49" y="44" text-anchor="middle">mixer</text><text x="271" y="34" text-anchor="middle">cassa attiva</text>
-<text x="49" y="244" text-anchor="middle">mixer</text><text x="160" y="244" text-anchor="middle">amplificatore</text><text x="271" y="234" text-anchor="middle">cassa passiva</text>
-<text x="158" y="72" text-anchor="middle" font-size="11">cannon</text>
-<text x="102" y="270" text-anchor="middle" font-size="11">cannon</text><text x="214" y="270" text-anchor="middle" font-size="11">speakon</text>
-<text x="262" y="154" text-anchor="end" font-size="11">corrente</text><text x="182" y="364" font-size="11">corrente</text>
-<text x="271" y="352" text-anchor="middle" font-size="11">niente presa</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 370" data-wide="1" role="img" aria-label="Due schemi. Cassa attiva: il mixer va con un cavo cannon alla cassa, che ha l'amplificatore dentro e vuole una presa di corrente. Cassa passiva: il mixer va con un cavo cannon all'amplificatore, l'amplificatore va con un cavo per casse (speakon) alla cassa, che non ha la presa. La corrente serve all'amplificatore." font-family="inherit" font-size="13" fill="none" stroke="none" stroke-linecap="round" stroke-linejoin="round">
+<defs><marker id="attive-passive-a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M1 1L9 5L1 9z" fill="var(--sig)" stroke="none"/></marker>
+<marker id="attive-passive-b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M1 1L9 5L1 9z" fill="var(--pow)" stroke="none"/></marker></defs>
+<text x="20" y="24" font-weight="bold" fill="var(--ink)">cassa attiva: l'amplificatore è dentro</text>
+<text x="20" y="206" font-weight="bold" fill="var(--ink)">cassa passiva: l'amplificatore è fuori</text>
+<g stroke="var(--ink)" stroke-width="1.6" fill="var(--card)">
+<rect x="20" y="55" width="120" height="70" rx="6"/>
+<rect x="330" y="45" width="90" height="100" rx="6"/>
+<rect x="20" y="235" width="120" height="70" rx="6"/>
+<rect x="250" y="235" width="130" height="70" rx="6"/>
+<rect x="560" y="225" width="90" height="100" rx="6"/>
 </g>
-<g fill="var(--soft)" stroke="none"><text x="8" y="18">attiva: il mix passa dritto</text><text x="8" y="218">passiva: serve l'amplificatore</text></g>
+<g stroke="var(--ink)" stroke-width="1.6" fill="var(--bg)">
+<circle cx="375" cy="70" r="9"/><circle cx="375" cy="112" r="20"/>
+<circle cx="605" cy="250" r="9"/><circle cx="605" cy="292" r="20"/>
+<rect x="520" y="100" width="40" height="30" rx="5"/><rect x="295" y="330" width="40" height="30" rx="5"/>
+</g>
+<g stroke="var(--ink)" stroke-width="1.8"><path d="M533 109v12M547 109v12M308 338v12M322 338v12"/></g>
+<g stroke="var(--rule)" stroke-width="1.8"><path d="M40 85h60M40 100h60M40 255h60M40 270h60"/></g>
+<g fill="var(--ink)" text-anchor="middle">
+<text x="80" y="148">mixer</text><text x="375" y="166">cassa attiva</text>
+<text x="80" y="328">mixer</text><text x="315" y="275">amplificatore</text>
+<text x="605" y="344">cassa passiva</text>
+<text x="234" y="80">cavo cannon</text><text x="194" y="260">cavo cannon</text>
+<text x="469" y="260">cavo per casse</text>
+</g>
+<g fill="var(--soft)" font-size="12">
+<text x="469" y="288" text-anchor="middle">(speakon)</text>
+<text x="470" y="106" text-anchor="middle">cavo di corrente</text>
+<text x="540" y="146" text-anchor="middle">presa</text>
+<text x="347" y="349">presa di corrente</text>
+<text x="605" y="360" text-anchor="middle">niente presa</text>
+</g>
+<g stroke="var(--sig)" stroke-width="2" fill="none">
+<path d="M140 90H328" marker-end="url(#attive-passive-a)"/>
+<path d="M140 270H248" marker-end="url(#attive-passive-a)"/>
+<path d="M380 270H558" marker-end="url(#attive-passive-a)"/>
+</g>
+<g stroke="var(--pow)" stroke-width="2" fill="none">
+<path d="M518 115H422" marker-end="url(#attive-passive-b)"/>
+<path d="M315 328V307" marker-end="url(#attive-passive-b)"/>
+</g>
 </svg>

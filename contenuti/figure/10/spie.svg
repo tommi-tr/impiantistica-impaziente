@@ -1,44 +1,29 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" data-wide="1" role="img" aria-label="Tre canali (voce, chitarra, tastiera) con la manopola MON evidenziata. Da ogni canale partono tre percorsi: verso MAIN MIX (e da lì alle casse davanti), verso MON 1 (spia del cantante), verso MON 2 (spia della band)." fill="none" stroke="var(--ink)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" font-family="inherit" font-size="12">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 340" data-wide="1" role="img" aria-label="Tre canali (voce, chitarra, tastiera) mandano il loro segnale a tre linee orizzontali. La linea MAIN MIX va alle casse del pubblico. La linea MON 1 va alla spia del cantante. La linea MON 2 va alla spia della band. All'incrocio con le linee MON ogni canale ha una manopola MON, che decide quanto di quel canale entra in quella spia." font-family="inherit" font-size="13" fill="none" stroke="none" stroke-linecap="round" stroke-linejoin="round">
 <defs><marker id="spie-a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M1 1L9 5L1 9z" fill="var(--sig)" stroke="none"/></marker></defs>
-<!-- canali -->
-<g>
-<rect x="10" y="40" width="130" height="60" rx="5" fill="var(--card)"/>
-<rect x="10" y="140" width="130" height="60" rx="5" fill="var(--card)"/>
-<rect x="10" y="240" width="130" height="60" rx="5" fill="var(--card)"/>
-<circle cx="108" cy="78" r="11" fill="var(--bg)" stroke="var(--acc)" stroke-width="2.6"/><path d="M108 78V69" stroke="var(--acc)" stroke-width="2.6"/>
-<circle cx="108" cy="178" r="11" fill="var(--bg)" stroke="var(--acc)" stroke-width="2.6"/><path d="M108 178V169" stroke="var(--acc)" stroke-width="2.6"/>
-<circle cx="108" cy="278" r="11" fill="var(--bg)" stroke="var(--acc)" stroke-width="2.6"/><path d="M108 278V269" stroke="var(--acc)" stroke-width="2.6"/>
+<g stroke="var(--ink)" stroke-width="1.6" fill="var(--card)">
+<rect x="40" y="16" width="100" height="40" rx="6"/><rect x="190" y="16" width="100" height="40" rx="6"/><rect x="340" y="16" width="100" height="40" rx="6"/>
+<rect x="550" y="88" width="40" height="44" rx="5"/><rect x="600" y="88" width="40" height="44" rx="5"/>
+<path d="M550 200h80l-12-40h-56z"/><path d="M550 270h80l-12-40h-56z"/>
 </g>
-<!-- bus -->
-<rect x="330" y="45" width="120" height="70" rx="5" fill="var(--card)"/>
-<rect x="330" y="145" width="120" height="70" rx="5" fill="var(--card)"/>
-<rect x="330" y="245" width="120" height="70" rx="5" fill="var(--card)"/>
-<!-- casse e spie -->
-<rect x="540" y="45" width="55" height="70" rx="4" fill="var(--card)"/><circle cx="567" cy="95" r="14"/><circle cx="567" cy="64" r="6"/>
-<rect x="610" y="45" width="55" height="70" rx="4" fill="var(--card)"/><circle cx="637" cy="95" r="14"/><circle cx="637" cy="64" r="6"/>
-<path d="M540 215L552 165H640L652 215Z" fill="var(--card)"/><circle cx="596" cy="195" r="9"/>
-<path d="M540 315L552 265H640L652 315Z" fill="var(--card)"/><circle cx="596" cy="295" r="9"/>
-<!-- segnale -->
-<g fill="none" stroke="var(--sig)" stroke-width="2">
-<path d="M140 62C230 62 240 70 324 70" marker-end="url(#spie-a)"/>
-<path d="M140 82C230 82 240 165 324 165" stroke-dasharray="7 5" marker-end="url(#spie-a)"/>
-<path d="M140 92C240 92 240 265 324 265" stroke-dasharray="2 5" marker-end="url(#spie-a)"/>
-<path d="M140 162C230 162 240 82 324 82"/>
-<path d="M140 182C230 182 240 177 324 177" stroke-dasharray="7 5"/>
-<path d="M140 192C240 192 240 277 324 277" stroke-dasharray="2 5"/>
-<path d="M140 262C230 262 240 94 324 94"/>
-<path d="M140 282C230 282 240 189 324 189" stroke-dasharray="7 5"/>
-<path d="M140 292C230 292 240 289 324 289" stroke-dasharray="2 5"/>
-<path d="M450 80H532" marker-end="url(#spie-a)"/>
-<path d="M450 180H530" stroke-dasharray="7 5" marker-end="url(#spie-a)"/>
-<path d="M450 280H530" stroke-dasharray="2 5" marker-end="url(#spie-a)"/>
+<g stroke="var(--ink)" stroke-width="1.6" fill="var(--bg)">
+<circle cx="570" cy="98" r="4"/><circle cx="570" cy="115" r="9"/><circle cx="620" cy="98" r="4"/><circle cx="620" cy="115" r="9"/>
+<circle cx="590" cy="182" r="9"/><circle cx="590" cy="252" r="9"/>
 </g>
-<g fill="var(--ink)" stroke="none">
-<text x="20" y="62">voce</text><text x="20" y="162">chitarra</text><text x="20" y="262">tastiera</text>
-<text x="108" y="102" text-anchor="middle" font-size="11">MON</text><text x="108" y="202" text-anchor="middle" font-size="11">MON</text><text x="108" y="302" text-anchor="middle" font-size="11">MON</text>
-<text x="390" y="86" text-anchor="middle">MAIN MIX</text><text x="390" y="186" text-anchor="middle">MON 1</text><text x="390" y="286" text-anchor="middle">MON 2</text>
-<text x="602" y="138" text-anchor="middle">casse davanti</text>
-<text x="596" y="232" text-anchor="middle">spia cantante</text><text x="596" y="332" text-anchor="middle">spia band</text>
+<g stroke="var(--sig)" stroke-width="2" fill="none">
+<path d="M90 56V250M240 56V250M390 56V250"/>
+<path d="M30 110H540" marker-end="url(#spie-a)"/><path d="M30 180H540" marker-end="url(#spie-a)"/><path d="M30 250H540" marker-end="url(#spie-a)"/>
 </g>
-<g fill="var(--soft)" stroke="none"><text x="390" y="132" text-anchor="middle" font-size="11">al pubblico</text><text x="390" y="232" text-anchor="middle" font-size="11">al palco</text><text x="390" y="332" text-anchor="middle" font-size="11">al palco</text></g>
+<g fill="var(--ink)" text-anchor="middle"><text x="90" y="42">voce</text><text x="240" y="42">chitarra</text><text x="390" y="42">tastiera</text></g>
+<g fill="var(--sig)" stroke="none"><circle cx="90" cy="110" r="4"/><circle cx="240" cy="110" r="4"/><circle cx="390" cy="110" r="4"/></g>
+<g stroke="var(--acc)" stroke-width="2.2" fill="var(--bg)"><circle cx="90" cy="180" r="10"/><circle cx="90" cy="250" r="10"/><circle cx="240" cy="180" r="10"/><circle cx="240" cy="250" r="10"/><circle cx="390" cy="180" r="10"/><circle cx="390" cy="250" r="10"/></g><g stroke="var(--acc)" stroke-width="2.2"><path d="M90 180v-8"/><path d="M90 250v-8"/><path d="M240 180v-8"/><path d="M240 250v-8"/><path d="M390 180v-8"/><path d="M390 250v-8"/></g>
+<g fill="var(--ink)" font-weight="bold" text-anchor="end">
+<text x="520" y="102">MAIN MIX</text><text x="520" y="172">MON 1</text><text x="520" y="242">MON 2</text>
+</g>
+<g fill="var(--ink)">
+<text x="550" y="150">casse del pubblico</text><text x="550" y="220">spia del cantante</text><text x="550" y="290">spia della band</text>
+</g>
+<g fill="var(--soft)" font-size="12" text-anchor="middle">
+<text x="360" y="316">I cerchi arancioni sono le manopole MON di ogni canale:</text>
+<text x="360" y="332">ognuna decide quanto di quel canale va in quella spia.</text>
+</g>
 </svg>

@@ -1,47 +1,41 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 400" data-wide="1" role="img" aria-label="Grafico del livello in dB: in basso zona grigia rumore di fondo, in alto zona clip, in mezzo la zona di lavoro con in alto l'headroom. Quattro punti (preamplificatore, EQ, cursore, main) uniti da una linea che resta nella zona di lavoro; una linea tratteggiata mostra l'errore: parte troppo bassa e finisce nel rumore." font-family="inherit" font-size="13" stroke-linecap="round" stroke-linejoin="round">
-<defs>
-<marker id="gain-structure-a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M1 1L9 5L1 9z" fill="var(--ink)" stroke="var(--ink)"/></marker>
-</defs>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 400" data-wide="1" role="img" aria-label="Grafico del livello del segnale nei quattro stadi del mixer: preamplificatore, EQ, cursore, main. In basso la zona del rumore di fondo, sopra la zona di lavoro, poi l'headroom, in alto il clip. La linea giusta resta nella zona di lavoro in tutti gli stadi. Con il gain troppo basso la linea resta vicina al rumore, con il gain troppo alto tocca il clip." font-family="inherit" font-size="13" stroke-linecap="round" stroke-linejoin="round">
 <g stroke="none">
-<rect x="90" y="30" width="610" height="50" fill="var(--r)" fill-opacity="0.35"/>
-<rect x="90" y="80" width="610" height="50" fill="var(--g)" fill-opacity="0.15"/>
-<rect x="90" y="130" width="610" height="130" fill="var(--g)" fill-opacity="0.35"/>
-<rect x="90" y="260" width="610" height="90" fill="var(--soft)" fill-opacity="0.25"/>
+<rect x="90" y="30" width="610" height="50" fill="var(--r)" fill-opacity="0.3"/>
+<rect x="90" y="80" width="610" height="50" fill="var(--g)" fill-opacity="0.12"/>
+<rect x="90" y="130" width="610" height="120" fill="var(--g)" fill-opacity="0.3"/>
+<rect x="90" y="250" width="610" height="80" fill="var(--rule)" fill-opacity="0.6"/>
 </g>
-<rect x="90" y="30" width="610" height="320" fill="none" stroke="var(--ink)" stroke-width="1.6"/>
-<g stroke="var(--ink)" stroke-width="1.6" fill="none">
-<path d="M90 80H700M90 260H700" stroke="var(--rule)"/>
-<path d="M130 130H700" stroke="var(--rule)" stroke-dasharray="4 4"/>
-<path d="M76 350V30" marker-end="url(#gain-structure-a)"/>
+<rect x="90" y="30" width="610" height="300" fill="none" stroke="var(--ink)" stroke-width="1.6"/>
+<path d="M60 330V40M54 50L60 38L66 50" stroke="var(--ink)" stroke-width="1.6" fill="none"/>
+<g fill="var(--soft)" stroke="none" font-size="12"><text x="8" y="14">livello del segnale</text></g>
+<g fill="none" stroke="var(--rule)" stroke-width="1.2" stroke-dasharray="4 4">
+<path d="M190 30V330"/><path d="M330 30V330"/><path d="M470 30V330"/><path d="M610 30V330"/>
 </g>
-<g stroke="var(--rule)" stroke-width="1" stroke-dasharray="3 4" fill="none">
-<path d="M260 30V350M380 30V350M500 30V350M620 30V350"/>
+<g fill="var(--ink)" stroke="none" font-size="13">
+<text x="100" y="60" font-weight="bold">clip</text>
+<text x="100" y="109">headroom</text>
+<text x="100" y="156" font-weight="bold">zona di lavoro</text>
+<text x="100" y="294">rumore di fondo</text>
 </g>
-<path d="M260 190L380 176L500 196L620 182" fill="none" stroke="var(--sig)" stroke-width="3"/>
-<path d="M260 250L380 275L500 302L620 328" fill="none" stroke="var(--r)" stroke-width="2.4" stroke-dasharray="7 5"/>
-<g fill="var(--sig)" stroke="var(--ink)" stroke-width="1.6">
-<circle cx="260" cy="190" r="6"/><circle cx="380" cy="176" r="6"/><circle cx="500" cy="196" r="6"/><circle cx="620" cy="182" r="6"/>
+<g fill="none" stroke-width="2.4">
+<path d="M190 185L330 172L470 192L610 178" stroke="var(--sig)"/>
+<path d="M190 238L330 242L470 236L610 244" stroke="var(--soft)" stroke-dasharray="6 5"/>
+<path d="M190 66L330 58L470 70L610 62" stroke="var(--acc)" stroke-dasharray="2 5"/>
 </g>
-<g fill="var(--bg)" stroke="var(--ink)" stroke-width="1.6">
-<circle cx="260" cy="250" r="5"/><circle cx="380" cy="275" r="5"/><circle cx="500" cy="302" r="5"/><circle cx="620" cy="328" r="5"/>
+<g stroke="var(--ink)" stroke-width="1.6" fill="var(--sig)">
+<circle cx="190" cy="185" r="6"/><circle cx="330" cy="172" r="6"/><circle cx="470" cy="192" r="6"/><circle cx="610" cy="178" r="6"/>
 </g>
-<g fill="var(--ink)" stroke="none" font-size="12">
-<text x="98" y="58" font-weight="bold">clip</text>
-<text x="98" y="108">headroom</text>
-<text x="98" y="205" font-weight="bold">zona di lavoro</text>
-<text x="98" y="300">rumore di fondo</text>
-<text x="76" y="22" text-anchor="middle">dB</text>
+<g stroke="var(--ink)" stroke-width="1.6" fill="var(--bg)">
+<circle cx="190" cy="238" r="5"/><circle cx="330" cy="242" r="5"/><circle cx="470" cy="236" r="5"/><circle cx="610" cy="244" r="5"/>
+<circle cx="190" cy="66" r="5"/><circle cx="330" cy="58" r="5"/><circle cx="470" cy="70" r="5"/><circle cx="610" cy="62" r="5"/>
+</g>
+<g stroke="none" font-size="12" text-anchor="middle">
+<text x="400" y="214" fill="var(--ink)" font-weight="bold">gain giusto: il segnale sta nel mezzo, in ogni stadio</text>
+<text x="400" y="272" fill="var(--ink)">gain troppo basso: il segnale resta vicino al fruscio</text>
+<text x="400" y="104" fill="var(--ink)">gain troppo alto: il segnale tocca il clip</text>
 </g>
 <g fill="var(--ink)" stroke="none" font-size="13" text-anchor="middle">
-<text x="260" y="374">preamplificatore</text>
-<text x="380" y="374">EQ</text>
-<text x="500" y="374">cursore</text>
-<text x="620" y="374">main</text>
+<text x="190" y="354">preamplificatore</text><text x="330" y="354">EQ</text><text x="470" y="354">cursore</text><text x="610" y="354">main</text>
 </g>
-<g fill="var(--ink)" stroke="none" font-size="12">
-<text x="270" y="339">errore: parte troppo bassa e finisce nel rumore</text>
-</g>
-<g fill="var(--soft)" stroke="none" font-size="12">
-<text x="270" y="162">il segnale resta nella fascia verde in ogni stadio</text>
-</g>
+<text x="400" y="376" fill="var(--soft)" font-size="12" text-anchor="middle">gli stadi del mixer, nell'ordine in cui il segnale li attraversa</text>
 </svg>

@@ -1,41 +1,35 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 440" role="img" aria-label="Tre strumenti collegati al mixer: una tastiera con uscita jack, una chitarra acustica con pickup e uscita jack, un cajón con microfono e cavo cannon; ogni cavo arriva a un canale">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 470" role="img" aria-label="Tre strumenti, ciascuno con il suo cavo verso un canale del mixer: la tastiera con un cavo jack dalla sua uscita, la chitarra acustica con pickup con un cavo jack dall'uscita sul fianco, il cajón con un microfono e un cavo cannon">
 <defs><marker id="strumenti-base-a" markerWidth="9" markerHeight="9" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L8,4 L0,8 Z" fill="var(--sig)" stroke="none"/></marker></defs>
 <g fill="none" stroke="var(--ink)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
-<rect x="272" y="10" width="40" height="420" rx="5" fill="var(--card)"/>
-<circle cx="292" cy="70" r="11" fill="var(--bg)"/><circle cx="292" cy="70" r="4"/>
-<circle cx="292" cy="215" r="11" fill="var(--bg)"/><circle cx="292" cy="215" r="4"/>
-<circle cx="292" cy="355" r="13" fill="var(--bg)"/><circle cx="292" cy="355" r="3"/>
-<path d="M12 130 H260" stroke="var(--rule)"/><path d="M12 275 H260" stroke="var(--rule)"/>
-<rect x="10" y="50" width="164" height="40" rx="3" fill="var(--card)"/>
-<path d="M30 50 V90 M50 50 V90 M70 50 V90 M90 50 V90 M110 50 V90 M130 50 V90 M150 50 V90"/>
-<path d="M22 50 V70 H24 V50 M42 50 V70 H44 V50 M82 50 V70 H84 V50 M102 50 V70 H104 V50 M122 50 V70 H124 V50 M142 50 V70 H144 V50" stroke-width="3"/>
-<rect x="174" y="64" width="8" height="12" fill="var(--card)" stroke="var(--acc)" stroke-width="2.4"/>
-<path d="M182 70 H258" stroke="var(--sig)" stroke-width="2" marker-end="url(#strumenti-base-a)"/>
-<path d="M10 195 H80" stroke-width="7" stroke="var(--ink)"/>
-<path d="M10 195 H80" stroke-width="4" stroke="var(--bg)"/>
-<circle cx="125" cy="212" r="30" fill="var(--card)"/>
-<circle cx="97" cy="200" r="20" fill="var(--card)"/>
-<circle cx="125" cy="214" r="9" fill="var(--bg)"/>
-<path d="M134 232 L148 242" stroke-width="1"/>
-<path d="M148 240 H180" stroke="var(--ink)"/>
-<rect x="148" y="236" width="14" height="8" rx="2" fill="var(--card)" stroke="var(--acc)" stroke-width="2.4"/>
-<path d="M162 240 C190 240 190 215 258 215" stroke="var(--sig)" stroke-width="2" marker-end="url(#strumenti-base-a)"/>
-<rect x="14" y="340" width="76" height="70" rx="3" fill="var(--card)"/>
-<circle cx="52" cy="365" r="10" fill="var(--bg)"/>
-<path d="M120 420 V372 M104 420 H136"/>
-<path d="M120 372 L132 360" />
-<circle cx="136" cy="356" r="8" fill="var(--bg)"/>
-<path d="M141 360 L170 380 L160 392 L132 366" fill="var(--card)"/>
-<path d="M165 386 C190 380 210 356 258 355" stroke="var(--sig)" stroke-width="2" marker-end="url(#strumenti-base-a)"/>
-<g stroke-width="1.6"><path d="M206 108 L188 84" stroke-width="9"/><path d="M206 108 L188 84" stroke="var(--card)" stroke-width="6"/><rect x="200" y="102" width="30" height="22" rx="6" fill="var(--card)"/><path d="M230 108 H238 M230 114 H238" stroke-width="1.2"/></g>
-</g>
-<g font-family="inherit" font-size="12" fill="var(--ink)" stroke="none">
-<text x="120" y="44" text-anchor="middle" fill="var(--soft)" font-size="11">tastiera</text>
-<text x="168" y="106" text-anchor="end" fill="var(--acc)">uscita jack</text>
-<text x="12" y="152" fill="var(--soft)" font-size="11">chitarra acustica con pickup</text>
-<text x="148" y="262" fill="var(--acc)" text-anchor="start">uscita jack</text>
-<text x="52" y="335" text-anchor="middle" fill="var(--soft)" font-size="11">cajón</text>
-<text x="165" y="425" fill="var(--soft)" font-size="11" text-anchor="start">microfono + cannon</text>
-<text x="292" y="30" text-anchor="middle" font-size="11" fill="var(--soft)">canali</text>
+<rect x="258" y="16" width="52" height="448" rx="6" fill="var(--card)"/>
+<circle cx="284" cy="70" r="11" fill="var(--bg)" stroke="var(--acc)" stroke-width="3"/><circle cx="284" cy="70" r="3.66667"/><circle cx="284" cy="222" r="11" fill="var(--bg)" stroke="var(--acc)" stroke-width="3"/><circle cx="284" cy="222" r="3.66667"/><circle cx="284" cy="386" r="18" fill="var(--bg)" stroke="var(--acc)" stroke-width="3"/><circle cx="284" cy="379.455" r="2.45455"/><circle cx="277.455" cy="390.909" r="2.45455"/><circle cx="290.545" cy="390.909" r="2.45455"/>
+<rect x="14" y="48" width="112" height="40" rx="4" fill="var(--card)"/>
+<path d="M36 48 V88 M58 48 V88 M80 48 V88 M102 48 V88" stroke-width="1"/>
+<rect x="30" y="48" width="12" height="22" fill="var(--ink)"/>
+<rect x="52" y="48" width="12" height="22" fill="var(--ink)"/>
+<rect x="96" y="48" width="12" height="22" fill="var(--ink)"/>
+<rect x="126" y="60" width="14" height="14" rx="2" fill="var(--card)" stroke="var(--acc)" stroke-width="2.2"/>
+<path d="M140 67 H255" stroke="var(--sig)" stroke-width="2" marker-end="url(#strumenti-base-a)"/>
+<circle cx="62" cy="236" r="26" fill="var(--card)"/><circle cx="62" cy="204" r="18" fill="var(--card)"/><circle cx="62" cy="228" r="8" fill="var(--bg)"/>
+<rect x="58" y="126" width="8" height="70" fill="var(--card)"/><rect x="55" y="112" width="14" height="16" rx="2" fill="var(--card)"/>
+<rect x="84" y="238" width="14" height="12" rx="2" fill="var(--card)" stroke="var(--acc)" stroke-width="2.2"/>
+<path d="M98 244 C160 244 190 222 255 222" stroke="var(--sig)" stroke-width="2" marker-end="url(#strumenti-base-a)"/>
+<rect x="14" y="372" width="76" height="76" rx="3" fill="var(--card)"/><circle cx="52" cy="410" r="12" fill="var(--bg)"/>
+<circle cx="112" cy="392" r="10" fill="var(--bg)"/><rect x="121" y="385" width="38" height="14" rx="3" fill="var(--card)"/><path d="M146 399 V440 M128 448 H166"/>
+<path d="M159 392 H200 C220 392 222 386 246 386 H256" stroke="var(--sig)" stroke-width="2" marker-end="url(#strumenti-base-a)"/>
+<text x="20" y="40" font-family="inherit" font-size="12" fill="var(--ink)" stroke="none">tastiera</text>
+<text x="150" y="52" font-family="inherit" font-size="11" fill="var(--soft)" stroke="none">cavo jack</text>
+<text x="76" y="100" font-family="inherit" font-size="12" fill="var(--acc)" stroke="none">uscita jack</text>
+<text x="18" y="108" font-family="inherit" font-size="12" fill="var(--ink)" stroke="none"></text>
+<text x="14" y="290" font-family="inherit" font-size="12" fill="var(--ink)" stroke="none">chitarra acustica con pickup</text>
+<text x="14" y="306" font-family="inherit" font-size="11" fill="var(--acc)" stroke="none">(uscita jack sul fianco)</text>
+<text x="150" y="214" font-family="inherit" font-size="11" fill="var(--soft)" stroke="none">cavo jack</text>
+<text x="14" y="364" font-family="inherit" font-size="12" fill="var(--ink)" stroke="none">cajón con microfono</text>
+<text x="172" y="378" font-family="inherit" font-size="11" fill="var(--soft)" stroke="none">cavo cannon</text>
+<text x="284" y="40" text-anchor="middle" font-family="inherit" font-size="11" fill="var(--soft)" stroke="none">canali</text>
+<text x="284" y="96" text-anchor="middle" font-family="inherit" font-size="11" fill="var(--soft)" stroke="none">jack</text>
+<text x="284" y="248" text-anchor="middle" font-family="inherit" font-size="11" fill="var(--soft)" stroke="none">jack</text>
+<text x="284" y="418" text-anchor="middle" font-family="inherit" font-size="11" fill="var(--soft)" stroke="none">cannon</text>
+<path d="M14 122 H240 M14 330 H240" stroke="var(--rule)"/>
 </g>
 </svg>

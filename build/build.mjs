@@ -13,8 +13,8 @@ const FIG = path.join(ROOT, 'contenuti', 'figure');
 const OUT = path.join(ROOT, 'public');
 const ASSETS = path.join(HERE, 'assets');
 
-const NOMI = ['Mi serve adesso', '…ma voglio capire', 'La teoria che serve', 'Tutto il mixer'];
-const NOMI_LUNGHI = ['Mi serve adesso', 'Mi serve adesso, ma voglio capirci qualcosa', 'La teoria che serve', 'Tutto il mixer'];
+const NOMI = ['Mi serve adesso', '…ma voglio capire', 'La teoria che serve', 'Mastro mixer'];
+const NOMI_LUNGHI = ['Mi serve adesso', 'Mi serve adesso, ma voglio capirci qualcosa', 'La teoria che serve', 'Mastro mixer'];
 
 const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 
@@ -114,15 +114,14 @@ function shell({ title, desc, body, rel = '' }) {
   <a class="home" href="${rel}index.html" aria-label="Indice">Impiantistica<span> per l'impaziente</span></a>
   <div id="fader">
     <label for="lv">Quanto vai di fretta?</label>
-    <input id="lv" type="range" min="1" max="4" step="1" value="2" aria-valuetext="Livello 2">
+    <div class="rail"><input id="lv" type="range" min="1" max="4" step="1" value="2" aria-valuetext="Livello 2"><div class="ticks" aria-hidden="true"><i></i><i></i><i></i><i></i></div></div>
     <div class="stops" id="stops">${NOMI.map((n, i) => `<button type="button" data-v="${i + 1}">${i + 1} <span>${n}</span></button>`).join('')}</div>
   </div>
-  <button type="button" id="mode" aria-label="Cambia tema chiaro o scuro"><span class="d">Notte</span><span class="n">Giorno</span></button>
+  <button type="button" id="mode" aria-label="Cambia tema chiaro o scuro"><svg class="d" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg><svg class="n" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.6M12 18.9v2.6M2.5 12h2.6M18.9 12h2.6M5.3 5.3l1.8 1.8M16.9 16.9l1.8 1.8M5.3 18.7l1.8-1.8M16.9 7.1l1.8-1.8"/></svg></button>
 </div></header>
 ${body}
 <footer><div class="in">
-  <p><b>Impiantistica per l'impaziente.</b> Di Tommaso Ruscitti, da tutto quello che gli ha insegnato Giovanni Gasperi. Scritto da amatori per inesperti: se volete saperne davvero, scegliete un manuale scritto da chi queste cose le ha studiate seriamente.</p>
-  <p>I nomi dei comandi seguono il mixer di riferimento, un analogico da 22 canali (Mackie ProFX22v2). Marchi e nomi dei prodotti appartengono ai rispettivi proprietari.</p>
+  <p><b>Impiantistica per l'impaziente.</b> Di Tommaso Ruscitti</p>
 </div></footer>
 <script src="${rel}app.js"></script>
 </body>
@@ -165,27 +164,20 @@ const tocRows = chapters.map(c => {
    <span class="cnt">${lv.map((n, i) => `<span class="r${i + 1}${i + 1}">${n ? n + ' paragrafi' : 'dal livello ' + primoLv(c)}</span>`).join('')}</span>
    <span class="sub">${sub}</span></a></li>`;
 }).join('');
-const cable = fs.readFileSync(path.join(ASSETS, 'cavo.svg'), 'utf8');
+const fader = fs.readFileSync(path.join(ASSETS, 'fader.svg'), 'utf8');
 const words = chapters.reduce((a, c) => a + c.sezioni.reduce((b, s) => b + s.blocchi.reduce((x, k) => x + k.testo.split(/\s+/).length, 0), 0), 0);
 const indexBody = `<main>
 <section id="top"><div class="in">
-  <div class="cable" aria-hidden="true">${cable}</div>
+  <div class="hfader" aria-hidden="true">${fader}</div>
   <div class="hero">
     <h1>Impiantistica per l'impaziente</h1>
     <p class="lead">Come far funzionare un impianto audio facendo meno danni possibili. Scritto da amatori per inesperti.</p>
-    <p class="by">Tommaso Ruscitti<br><span>da tutto quello che mi ha insegnato Giovanni Gasperi. Inchinatevi al suo passaggio.</span></p>
-  </div>
-  <div class="spec">
-    <div><span>Mixer di riferimento</span><b>analogico, 22 canali</b></div>
-    <div><span>Livelli</span><b>4</b></div>
-    <div><span>Capitoli</span><b>12 + premesse e appendici</b></div>
-    <div><span>Figure</span><b>${chapters.reduce((a, c) => a + c.sezioni.reduce((b, s) => b + s.blocchi.filter(k => k.tipo === 'fig').length, 0), 0)}</b></div>
-    <div><span>Livello attuale</span><b id="curlv">2</b></div>
+    <p class="by">Tommaso Ruscitti</p>
   </div>
 </div></section>
 <section class="in how">
   <h2>Prima scegli quanto vai di fretta</h2>
-  <ol class="lvls">${NOMI_LUNGHI.map((n, i) => `<li><button type="button" class="go" data-go="${i + 1}"><b>${i + 1}</b><span>${esc(n)}</span><i>${['Cosa attaccare, cosa premere, in che ordine.', 'Cosa stai facendo e perché, senza teoria.', 'La teoria di base, solo quella che serve spesso.', 'Tutto il mixer, comando per comando, con i numeri.'][i]}</i></button></li>`).join('')}</ol>
+  <ol class="lvls">${NOMI_LUNGHI.map((n, i) => `<li><button type="button" class="go" data-go="${i + 1}"><b>${i + 1}</b><span>${esc(n)}</span><i>${['Cosa attaccare, cosa premere, in che ordine.', 'Cosa stai facendo e perché, senza teoria.', 'La teoria di base, solo quella che serve spesso.', 'Il mixer comando per comando, con i numeri e le ricette.'][i]}</i></button></li>`).join('')}</ol>
   <p class="note">Il cursore resta lì in alto in ogni pagina: lo cambi quando vuoi, anche a metà capitolo. Il sito se lo ricorda.</p>
 </section>
 <section class="in idx">
@@ -204,7 +196,7 @@ for (let a = 1; a <= 4; a++) for (let b = a; b <= 4; b++) {
 for (let l = 1; l <= 4; l++) vis += `html[data-lv="${l}"] .stops [data-v="${l}"]{color:var(--ink);font-weight:700}\n`;
 for (let f = 2; f <= 4; f++) vis += [1, 2, 3, 4].filter(l => l < f).map(l => `html[data-lv="${l}"] .toc li.opt-${f}`).join(',') + '{opacity:.45}\n';
 
-fs.writeFileSync(path.join(OUT, 'style.css'), fs.readFileSync(path.join(ASSETS, 'style.css'), 'utf8') + '\n/* livelli */\n' + vis);
+fs.writeFileSync(path.join(OUT, 'style.css'), fs.readFileSync(path.join(ASSETS, 'style.css'), 'utf8') + fs.readFileSync(path.join(ASSETS, 'fader.css'), 'utf8') + '\n/* livelli */\n' + vis);
 for (const f of ['app.js', 'favicon.svg']) fs.copyFileSync(path.join(ASSETS, f), path.join(OUT, f));
 fs.cpSync(path.join(ASSETS, 'fonts'), path.join(OUT, 'fonts'), { recursive: true });
 console.log(`ok: ${chapters.length} pagine + indice, circa ${words} parole`);

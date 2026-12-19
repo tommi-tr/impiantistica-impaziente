@@ -18,9 +18,9 @@ Un impianto audio è una strada. Il segnale parte da qualche parte (una bocca, u
 > riassunto 2-4: Sorgenti, mixer, amplificatore, casse: sempre in questo ordine, sempre in questa direzione.
 
 ::: 1
-1. Le **sorgenti** (microfoni, strumenti, computer) vanno **dentro il mixer**, un cavo per ogni sorgente.
-2. Dal mixer escono le uscite [[MAIN]] L e R.
-3. Le uscite [[MAIN]] vanno **dentro le casse**.
+1. Collega le **sorgenti** (microfoni, strumenti, computer) **dentro il mixer**, un cavo per ogni sorgente.
+2. Prendi le uscite [[MAIN]] L e R del mixer.
+3. Collegale **dentro le casse**.
 4. Accendi le casse **per ultime**.
 :::
 
@@ -53,7 +53,7 @@ Nessuna di queste cambia la regola: il segnale va sempre da una *uscita* a un *i
 
 ::: fig catena 1-4
 Didascalia: Dal microfono alla cassa: la strada del segnale.
-Disegno: schema orizzontale da sinistra a destra con cinque blocchi collegati da frecce spesse. Blocco 1 "Sorgenti" con tre piccole icone impilate (microfono, chitarra, computer portatile). Blocco 2 "Mixer" (rettangolo con manopole stilizzate). Blocco 3 "Amplificatore" (rettangolo con un triangolo). Blocco 4 "Casse" (due casse, una L e una R). Sopra le frecce l'etichetta "segnale audio". Il blocco "Amplificatore" ha un tratteggio e una nota "spesso già dentro le casse". Le frecce vanno tutte nello stesso verso.
+Disegno: schema orizzontale da sinistra a destra con quattro blocchi collegati da frecce rosse. Blocco 1 "Sorgenti" con tre icone impilate (microfono, chitarra, computer portatile). Blocco 2 "Mixer" (manopole e cursori). Blocco 3 "Amplificatore" (triangolo), tratteggiato, con la nota "spesso già dentro le casse". Blocco 4 "Casse" (due casse, L e R). Sopra le frecce l'etichetta "segnale audio". Le frecce vanno tutte nello stesso verso.
 :::
 
 ## Se non va, segui il cavo {#se-non-va-segui-il-cavo L1}
@@ -62,11 +62,11 @@ Disegno: schema orizzontale da sinistra a destra con cinque blocchi collegati da
 > riassunto 2-4: Ogni problema ha un punto preciso sulla strada del segnale: trovalo seguendo il segnale tappa per tappa.
 
 ::: 1
-1. Parti dalla **sorgente**: è accesa? Ha le batterie?
-2. Segui il cavo fino al **mixer**: è infilato bene?
-3. Premi il [[PFL]] del canale: il meter si muove? Se no, il problema è prima del mixer.
-4. Controlla il canale: [[MUTE]] spento, cursore su, [[GAIN]] non a zero.
-5. Segui l'uscita [[MAIN]] fino alle **casse**: cavo, corrente, volume.
+1. Parti dalla **sorgente**: controlla che sia accesa e che abbia le batterie.
+2. Segui il cavo fino al **mixer**: controlla che sia infilato bene.
+3. Premi il [[PFL]] del canale e guarda il meter. Se non si muove, il problema è prima del mixer.
+4. Controlla il canale: spegni il [[MUTE]], alza il cursore e alza il [[GAIN]] se è tutto giù.
+5. Segui l'uscita [[MAIN]] fino alle **casse**: controlla cavo, corrente e volume.
 :::
 
 ::: 2-4
@@ -116,7 +116,7 @@ Un'altra sigla da conoscere è **Thru** (o Link): una copia dell'ingresso, rilan
 
 ::: fig inout 2-4
 Didascalia: Input e output: dipende da chi guardi.
-Disegno: due rettangoli, A a sinistra e B a destra, collegati da una freccia che va da A a B. Vicino a A, sulla freccia, etichetta "OUTPUT di A". Vicino a B, sulla stessa freccia, etichetta "INPUT di B". Sotto, la scritta "Stesso segnale, due nomi: dipende da chi guardi". Colori distinti per i due nomi.
+Disegno: due scatole, A a sinistra e B a destra, collegate da una sola freccia rossa che va da A a B. Sotto A l'etichetta "uscita di A (output)", sotto B l'etichetta "ingresso di B (input)". In alto la scritta "stesso segnale, due nomi: dipende da chi guardi".
 :::
 
 ## Tanti input, tanti output {#tanti-input-tanti-output L2}
@@ -139,7 +139,7 @@ Per non perdersi, ragiona **per gruppi** e non per prese: gli ingressi dei canal
 
 ::: fig tanti-in-out 2-4
 Didascalia: Più segnali in ingresso e in uscita in due dispositivi distinti.
-Disegno: due rettangoli, A a sinistra con tre frecce entranti (input 1, 2, 3) e due frecce uscenti (output 1, 2) verso B. B a destra ha le due frecce entranti collegate ad A e una freccia uscente verso destra. Le etichette "IN 1", "IN 2", "IN 3", "OUT 1", "OUT 2" sono sulle frecce.
+Disegno: due scatole, A a sinistra con tre frecce entranti (IN 1, 2, 3) e due frecce uscenti (OUT 1, 2) che vanno dentro B. B a destra ha le due frecce entranti collegate ad A e una freccia uscente (OUT) verso destra.
 :::
 
 ## Allora il mixer è… {#allora-il-mixer-e L2}
@@ -170,7 +170,7 @@ Il bello è che sono le stesse cinque cose in qualunque mixer, dal più piccolo 
 
 ::: fig mixer-scatola 2-4
 Didascalia: Dispositivo con input e output multipli: un mixer.
-Disegno: un rettangolo centrale etichettato "MIXER" con quattro frecce entranti da sinistra (etichette "microfono", "chitarra", "tastiera", "computer") e tre frecce uscenti verso destra ("main sinistra", "main destra", "spie"). Dentro il rettangolo tre piccole etichette in colonna: "modifica", "unisce", "distribuisce".
+Disegno: una scatola centrale etichettata "MIXER" con quattro frecce entranti da sinistra ("microfono", "chitarra", "tastiera", "computer") e tre frecce uscenti verso destra ("main sinistra", "main destra", "spie"). Dentro la scatola tre etichette in colonna: "modifica", "unisce", "distribuisce".
 :::
 
 ## L'amplificatore, l'anello che non vedi {#amplificatore L2}
@@ -199,7 +199,7 @@ Un amplificatore ha tipicamente una manopola di livello in ingresso. Se hai ampl
 
 ::: fig amplificatore 2-4
 Didascalia: L'amplificatore: fuori dalla cassa (passiva) o dentro (attiva).
-Disegno: due schemi affiancati. A sinistra: Mixer → Amplificatore → Cassa passiva, tre blocchi con frecce. A destra: Mixer → Cassa attiva, con la cassa disegnata aperta a mostrare un piccolo rettangolo "ampli" dentro. Sotto a sinistra l'etichetta "Passiva: serve l'amplificatore", sotto a destra "Attiva: l'amplificatore è già dentro, serve la corrente". Un simbolo di spina elettrica solo sull'amplificatore a sinistra e sulla cassa attiva a destra.
+Disegno: due schemi affiancati. A sinistra: Mixer → Amplificatore → Cassa passiva, tre blocchi con frecce rosse. A destra: Mixer → Cassa attiva, con la cassa aperta a mostrare un piccolo blocco "ampli" dentro. Sotto a sinistra "Passiva: serve l'amplificatore", sotto a destra "Attiva: l'amplificatore è già dentro, serve la corrente". Una spina blu tratteggiata (corrente) solo sull'amplificatore a sinistra e sulla cassa attiva a destra.
 :::
 
 ## Mono e stereo {#mono-e-stereo L2}
@@ -215,7 +215,7 @@ Un computer o un telefono ti dà un segnale **stereo**: due canali, uno per la s
 :::
 
 ::: 3-4
-Il mixer tratta i segnali mono distribuendoli tra destra e sinistra con la manopola [[PAN]]: se la lasci al centro, il segnale va uguale da entrambe le parti. I segnali stereo vanno invece in un canale doppio: una metà va a sinistra, l'altra a destra. Lì la manopola si chiama [[BAL]] (bilanciamento) e decide quale dei due lati pesa di più.
+Il mixer tratta i segnali mono distribuendoli tra destra e sinistra con la manopola [[PAN]]: se la lasci al centro, il segnale va uguale da entrambe le parti. I segnali stereo vanno invece in un canale doppio, cioè una striscia stereo (sul nostro 22 canali sono 19/20 e 21/22; anche 15/16 e 17/18 sono stereo, ma hanno in più un ingresso microfono): una metà va a sinistra, l'altra a destra. Lì la manopola si chiama [[BAL]] (bilanciamento) e decide quale dei due lati pesa di più.
 
 Pensa a un coro dal vivo: in una sala vera, ognuno sta in un punto diverso, e le voci arrivano alle orecchie in momenti e con intensità leggermente diverse. Questo dà la sensazione dello spazio. Lo stereo prova a riprodurre quella sensazione con due casse.
 :::
@@ -259,7 +259,7 @@ Poi c'è il livello di **lavoro "nominale"**: +4 dBu nell'audio professionale e 
 
 ::: fig livelli 3-4
 Didascalia: I livelli del segnale, dal più debole al più forte.
-Disegno: una scala verticale (o barra orizzontale) con quattro zone colorate crescenti, dal basso verso l'alto: "Microfono" (zona molto piccola, con icona di microfono), "Strumento" (icona chitarra), "Linea" (icona tastiera e computer), "Cassa" (icona altoparlante, zona molto alta). Accanto a ogni zona la freccia verso l'ingresso del mixer corrispondente: cannon per il microfono, jack per strumento e linea, e una X rossa sull'ingresso per la zona "Cassa". Evidenziare con un tratto che il livello di linea è il punto in cui "tutto si incontra".
+Disegno: una barra verticale con quattro zone, dal basso (più debole) all'alto (più forte): microfono (millesimi di volt), strumento (alta impedenza), linea (il livello comune, evidenziato), cassa (decine di volt). Da ogni zona parte una freccia verso l'ingresso giusto: microfono verso il cannon, strumento verso il cannon passando da una DI box, linea verso il jack, cassa verso un ingresso barrato da una X rossa con la scritta "mai in un ingresso".
 :::
 
 ## Guadagno e volume non sono la stessa cosa {#guadagno-e-volume L3}
@@ -399,7 +399,7 @@ E i cursori? Stanno attorno alla **U**: così hai margine sia per alzare sia per
 
 ::: fig gain-structure 4
 Didascalia: La struttura del guadagno: tenere il segnale tra il rumore e il clip.
-Disegno: grafico verticale che rappresenta il livello del segnale in dB, con in basso una zona grigia chiaramente etichettata "rumore di fondo" e in alto una zona rossa etichettata "clip". Nel mezzo la fascia verde "zona di lavoro" con una sottozona più chiara in alto etichettata "headroom". Sulla destra quattro piccoli punti collegati da una linea che attraversa orizzontalmente, uno per stadio: "preamplificatore", "EQ", "cursore", "main". La linea del segnale sta nella fascia verde in tutti i punti. Una seconda linea tratteggiata rossa mostra l'errore: parte troppo bassa e finisce nel rumore.
+Disegno: grafico del livello del segnale in quattro stadi (preamplificatore, EQ, cursore, main). Dal basso: zona grigia "rumore di fondo", fascia verde "zona di lavoro", fascia verde chiara "headroom", zona rossa "clip". Tre linee: quella piena rossa (gain giusto) resta nella zona di lavoro in ogni stadio; quella grigia tratteggiata (gain troppo basso) resta vicina al rumore; quella arancione puntinata (gain troppo alto) tocca il clip.
 :::
 
 ## Impedenza, in due parole {#impedenza L4}
@@ -459,5 +459,5 @@ Un ultimo concetto utile: l'**ottava**. Salire di un'ottava vuol dire **raddoppi
 
 ::: fig spettro 4
 Didascalia: Lo spettro audio: cosa vive dove.
-Disegno: asse orizzontale logaritmico da 20 Hz a 20 kHz con tacche a 20, 50, 100, 200, 500, 1k, 2k, 5k, 10k, 20k. Fasce colorate sovrapposte e etichettate: "sub", "bassi", "medio-bassi", "medi", "medio-alti (presenza)", "alti", "brillantezza". Sopra, barre orizzontali sottili che indicano l'estensione di alcuni suoni: "grancassa", "voce maschile", "voce femminile", "chitarra acustica", "piatti". Evidenziata in arancione la zona 2-4 kHz con la dicitura "qui si capiscono le parole". Linee verticali tratteggiate a 80 Hz, 100 Hz e 12 kHz con la dicitura "EQ e low cut del mixer".
+Disegno: asse orizzontale logaritmico da 20 Hz a 20 kHz con tacche a 20, 50, 100, 200, 500, 1k, 2k, 5k, 10k, 20k, diviso in fasce: sub (20-60 Hz), bassi (60-250), medio-bassi (250-500), medi (500-2k), medio-alti (2-4k), alti (4-8k), brillantezza (8-20k). Sopra, barre che indicano l'estensione approssimativa di grancassa, voce maschile, voce femminile, chitarra acustica, piatti. Evidenziata in arancione la zona 2-4 kHz: "qui si capiscono le parole". Linee tratteggiate a 80 Hz (EQ low), 100 Hz (low cut) e 12 kHz (EQ high).
 :::

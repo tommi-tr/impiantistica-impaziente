@@ -44,19 +44,19 @@ Per chi usa il manuale ufficiale, la stessa lista con i numeri dei comandi (sezi
 
 ::: fig canale-mappa 2-4
 Didascalia: La striscia del canale, dall'alto in basso.
-Disegno: pannello di un canale mono (canale 5) in verticale, tutto il pannello su una pagina alta. Dall'alto: i tre fori (cannon, jack, insert), gain, tasto low cut, le quattro manopole EQ (HI, MID, FREQ, LOW), MON 1 e 2, FX, PAN, led OL, MUTE, tre tasti di assegnazione, PFL, cursore. Accanto a ogni elemento un numero cerchiato da 1 a 13 che corrisponde alla tabella. Una freccia a sinistra lunga tutto il canale: "il segnale scende". Si ispira alla vista "Channel Strip" a pag. 9 del manuale.
+Disegno: pannello di un canale mono in verticale. Dall'alto, nell'ordine del mixer: i tre fori (cannon, jack, insert), gain, tasto low cut, le quattro manopole EQ (HI, MID, FREQ, LOW, ciascuna con il nome), MON 1 e 2 (affiancate e numerate), FX, PAN, led OL, MUTE, tre tasti di assegnazione, PFL, cursore. A destra un numero cerchiato da 1 a 13 con il nome, come nella tabella. Una freccia a sinistra lunga tutto il canale: "il segnale scende". Si ispira alla vista "Channel Strip" a pag. 9 del manuale.
 :::
 
 ## Ingresso: cannon o jack, mai tutti e due {#ingresso L1}
 
-> riassunto 1: Ricorda: in ogni canale un solo cavo, cannon oppure jack, mai tutti e due.
+> riassunto 1: Ricorda: metti in ogni canale un solo cavo, cannon oppure jack, mai tutti e due.
 > riassunto 2-3: In alto ci sono tre buchi: cannon, jack, insert. Usa uno dei primi due. Un canale, un segnale.
 > riassunto 4: Mic e linea condividono il preamplificatore: il cannon (con 48V) è per i microfoni, il jack (senza 48V) è per le sorgenti di linea. Mai collegare entrambi.
 
 ::: 1
-1. Microfono: cavo **cannon** nel buco in alto.
-2. Strumento o computer: cavo **jack** nel buco sotto il cannon.
-3. In un canale **un solo cavo**.
+1. Attacca il microfono con un cavo **cannon** nel buco in alto.
+2. Attacca strumenti e computer con un cavo **jack** nel buco sotto il cannon.
+3. Metti **un solo cavo** per canale, mai due.
 :::
 
 ::: 2-4
@@ -87,16 +87,16 @@ Impedenza d'ingresso dichiarata dal manuale: cannon microfono 3,3 kΩ, ingressi 
 
 ::: fig ingresso 1-4
 Didascalia: Dove collegare: il cannon, il jack e l'insert da non toccare.
-Disegno: ingrandimento della parte alta di un canale mono con i tre buchi in verticale. Cannon con freccia e scritta "microfoni" (con piccolo simbolo 48V), jack con freccia "strumenti, computer, linea", insert con una X rossa e "non usare". Un cavo cannon e un cavo jack vicini, con un cartello di divieto sul "tutti e due". Si ispira al disegno "Mic Inputs / Line Inputs" a pag. 8-9 del manuale.
+Disegno: ingrandimento della parte alta di un canale mono con i tre buchi in verticale. Cannon con freccia e scritta "microfoni (48V se serve)", jack con freccia "strumenti, computer, linea", insert con una X e "non usare". Sotto, un cavo cannon e un cavo jack con un divieto sul "tutti e due nello stesso canale: mai". Si ispira al disegno "Mic Inputs / Line Inputs" a pag. 8-9 del manuale.
 :::
 
 ## Il terzo buco (insert): ignoralo {#terzo-buco L1}
 
-> riassunto 1: Ricorda: il jack in basso non si tocca.
+> riassunto 1: Ricorda: non toccare il jack in basso.
 > riassunto 2-4: Il terzo buco è l'insert, serve per collegare processori esterni. Non usarlo: un jack normale dentro interrompe il segnale.
 
 ::: 1
-Il jack più in basso, sotto il cannon e il jack d'ingresso: **non usarlo**.
+Non usare il jack più in basso, quello sotto il cannon e il jack d'ingresso. Lascialo vuoto.
 :::
 
 ::: 2-4
@@ -112,11 +112,11 @@ C'è solo sui canali 1-10. Nei canali 11-14 al suo posto c'è un compressore (da
 > riassunto 4: Il gain regola il preamplificatore. Con il PFL il meter sinistro mostra il canale prima del cursore: punta al led "0" (level set), qualche picco poco sopra e mai OL.
 
 ::: 1
-1. Cursore del canale **giù**.
+1. Abbassa il cursore del canale.
 2. Premi [[PFL]] in fondo al canale.
 3. Fai suonare la sorgente come durante lo spettacolo (voce forte, strumento a volume normale).
 4. Gira [[GAIN]] finché le lucine verticali a destra stanno nel **verde**.
-5. **Mai rosso.**
+5. Non arrivare mai al **rosso**.
 6. Togli il [[PFL]].
 :::
 
@@ -149,7 +149,7 @@ Escursioni del gain, tabella e consigli per ogni tipo di sorgente: *Il gain nei 
 
 ::: fig gain-pfl 1-4
 Didascalia: Regolare il gain: PFL premuto, lucine nel verde.
-Disegno: tre elementi affiancati. A sinistra: il canale con la manopola GAIN evidenziata e il tasto PFL (cerchio rosso). Al centro: il meter verticale a due colonne (sinistra attiva, destra spenta), con i led dal basso (verdi) a +20/OL (rosso), la zona obiettivo evidenziata con una fascia verde chiara fino al led "0 level set", e la scritta "qui". A destra: il led RUDE SOLO acceso (rosso). Frecce di collegamento: PFL → meter, gain → meter. Si ispira ai meter a pag. 19 e al disegno "Parti utili per regolare il gain".
+Disegno: a sinistra il canale con PFL (passo 1) e GAIN (passo 2) evidenziati e numerati. A destra il meter a due colonne (passo 3): colonna sinistra accesa dal basso fino al led "0" (level set), destra spenta, fascia verde chiara sotto lo 0, scritta "OL: mai" in cima e una freccia che indica il led 0 ("i picchi arrivano qui"). In basso il led RUDE SOLO acceso (PFL attivo). Si ispira ai meter a pag. 19 e al disegno "Parti utili per regolare il gain".
 :::
 
 ## MUTE prima di staccare un cavo {#mute-prima-di-staccare L1}
@@ -171,13 +171,13 @@ Il colpo ("thump") nasce da un cambio improvviso di tensione all'ingresso del pr
 
 ## Il cursore: più su, più forte {#cursore-piu-su L1}
 
-> riassunto 1: Ricorda: [[L-R]] premuto, cursore a "U". Su = più forte, giù = più piano.
+> riassunto 1: Ricorda: premi [[L-R]] e porta il cursore a "U". Alzalo per più volume, abbassalo per meno.
 > riassunto 2-4: Il cursore è il volume del canale. In fondo non senti niente, a "U" il segnale passa invariato, in cima c'è un po' di extra.
 
 ::: 1
-1. Premi [[L-R]] accanto al cursore (senza, il canale non va alle casse).
+1. Premi [[L-R]] sopra il cursore (senza, il canale non va alle casse).
 2. Alza il cursore fino al segno **U**.
-3. Più su = più forte. Più giù = più piano.
+3. Alzalo ancora per far sentire di più, abbassalo per far sentire di meno.
 :::
 
 ::: 2-4
@@ -185,7 +185,7 @@ Il cursore in basso regola il **volume del canale**, quindi quanto si sente in u
 
 C'è un segno **U** sulla corsa del cursore: significa "unity gain", cioè il segnale passa **senza essere né alzato né abbassato**. È la posizione di partenza giusta. Se il suono è troppo forte o troppo piano con il cursore a U, di solito non è colpa del cursore, ma del gain (controlla quello).
 
-E se il cursore è su, il gain è giusto e non si sente niente? Guarda il tasto [[L-R]] accanto al cursore: se non è premuto, il canale non va alle casse.
+E se il cursore è su, il gain è giusto e non si sente niente? Guarda il tasto [[L-R]] sopra il cursore: se non è premuto, il canale non va alle casse.
 :::
 
 ::: 4
@@ -237,7 +237,7 @@ Dal manuale:
 
 ::: fig pfl-meter 2-4
 Didascalia: Il meter a due colonne, con PFL premuto e RUDE SOLO acceso.
-Disegno: pannello destro del mixer con il meter verticale a due colonne da 12 led ciascuna. Colonna sinistra con i led accesi fino al "0" (verde, giallo), colonna destra tutta spenta. Le scritte dei led: OL (+20), +15, +10, +6, +3, 0 (con la dicitura "level set"), -2, -4, -7, -10, -20, -30. Sotto, il led RUDE SOLO acceso di rosso con un baloon: "PFL attivo: stai ascoltando un solo canale". Si ispira al disegno a pag. 18-19 del manuale.
+Disegno: il meter verticale a due colonne da 12 led ciascuna, intestate "sinistra" e "destra". Colonna sinistra con i led accesi dal basso fino a "0", colonna destra tutta spenta. Le scritte dei led: OL (+20), +15, +10, +6, +3, 0 (con la dicitura "level set"), -2, -4, -7, -10, -20, -30. Sotto, il led RUDE SOLO acceso di rosso con un fumetto che lo indica: "PFL premuto: il meter mostra un solo canale". Si ispira al disegno a pag. 18-19 del manuale.
 :::
 
 ## Un PFL alla volta {#un-pfl-alla-volta L2}
@@ -257,7 +257,7 @@ Con più PFL premuti i segnali si sommano nel solo. È una funzione voluta (il "
 > riassunto 2-4: MUTE azzera il canale senza spostare il cursore. BREAK zittisce tutti i canali insieme.
 
 ::: 2-4
-Il pulsante **MUTE** appena sopra il cursore azzera il volume di quel canale, senza la necessità di spostare il cursore al minimo. Il MUTE è quindi **dominante** sul cursore di volume. Comodo: il cursore resta dov'era, riattivi il canale e il suo volume è già a posto.
+Il pulsante **MUTE** sopra il cursore azzera il volume di quel canale, senza la necessità di spostare il cursore al minimo. Il MUTE è quindi **dominante** sul cursore di volume. Comodo: il cursore resta dov'era, riattivi il canale e il suo volume è già a posto.
 
 Alla destra del mixer, accanto alla scritta MAIN, c'è il pulsante **BREAK** (mutes all ch). Serve per mettere in muto **tutti i canali** indifferentemente dai singoli cursori o MUTE dei canali. Si può quindi dire che **BREAK domina su MUTE**. Lo usi tra un pezzo e l'altro, o durante la pausa, per non avere microfoni aperti (e sorprese) quando nessuno parla.
 
@@ -275,7 +275,7 @@ Ma i due muti non zittiscono le stesse cose:
 ::: 4
 Il manuale lo chiama tasto "prenditi una pausa": silenzia microfoni e ingressi di linea verso main, CR e cuffie quando la band è tra un set e l'altro, così "nessun contestatore o cantante di karaoke abusivo prende d'assalto il palco nell'intervallo". La musica di sottofondo invece passa: gli ingressi Tape (RCA) e il ritorno dal computer (sezione 2-Track Return) non sono canali, e il BREAK non li tocca. Comodo: BREAK, parte la musica dal computer, tutti a prendere il caffè. Occhio però: se il computer entra nella striscia 21/22 (dai jack o con il tasto USB), quello è un canale a tutti gli effetti, e il BREAK zittisce anche lui.
 
-Specifiche del manuale: con MUTE o BREAK il segnale residuo a 1 kHz è circa -100 dBu, cioè silenzio vero (con il cursore tutto giù, invece, -75 dBu: un filo di segnale c'è ancora, ma non lo sentirai).
+Specifiche del manuale: con MUTE o BREAK il segnale residuo a 1 kHz è tra -90 e -100 dBu, cioè silenzio vero (con il cursore tutto giù, invece, -75 dBu: un filo di segnale c'è ancora, ma non lo sentirai).
 :::
 
 ## Low cut per i panoramici {#low-cut-panoramici L3}
@@ -307,7 +307,7 @@ Non andrebbe toccato tanto: **lascia le manopole a metà** finché non hai una r
 
 ::: fig eq 3-4
 Didascalia: Le quattro manopole dell'EQ e le zone di frequenza che regolano.
-Disegno: a sinistra le quattro manopole impilate (HI, MID, FREQ, LOW) con il tacca al centro evidenziata e "0 dB". A destra un grafico semplice della frequenza (asse x da 20 Hz a 20 kHz, scala logaritmica, 100 Hz, 1 kHz, 10 kHz) con tre zone colorate: LOW (sotto 80 Hz), MID (con una campana spostabile da 100 Hz a 8 kHz) e HI (sopra 12 kHz). Si ispira ai grafici EQ a pag. 12 del manuale.
+Disegno: in alto le quattro manopole impilate nell'ordine del canale (HI, MID, FREQ, LOW), tutte a metà con la tacca evidenziata. Sotto tre barre su un asse delle frequenze logaritmico (20 Hz, 100, 1k, 10k): HI sopra 12 kHz, MID da 100 Hz a 8 kHz (la sposta FREQ), LOW sotto 80 Hz. Si ispira ai grafici EQ a pag. 12 del manuale.
 :::
 
 ## MON: quanto canale va nelle spie {#mon-spie L3}
@@ -380,10 +380,10 @@ Disegno: due forme d'onda una sopra l'altra. In alto: voce con picchi molto alti
 
 ## Assegnazioni: main o sub {#assegnazioni L3}
 
-> riassunto 3-4: I tre tasti accanto al cursore decidono dove va il canale: L-R è il main (premilo sui canali che usi), 1-2 e 3-4 sono i sub. Se non premi nulla, il canale non arriva in sala.
+> riassunto 3-4: I tre tasti sopra il cursore decidono dove va il canale: L-R è il main (premilo sui canali che usi), 1-2 e 3-4 sono i sub. Se non premi nulla, il canale non arriva in sala.
 
 ::: 3-4
-Accanto al cursore di ogni canale ci sono tre tasti, le **assegnazioni**: dicono **dove** manda il suo segnale il canale.
+Sopra il cursore di ogni canale ci sono tre tasti, le **assegnazioni**: dicono **dove** manda il suo segnale il canale.
 
 - **L-R** (nel manuale: *main mix*): il segnale va nel main, cioè alle casse. È quello che premi normalmente.
 - **1-2** e **3-4**: il segnale va nei **subcanali** (gruppi). I sub servono per raggruppare più canali (per esempio tutti i coristi) e regolarli con un solo cursore. Se non ti serve, ignorali.
@@ -454,7 +454,7 @@ Il gain è il **primo** stadio dopo l'ingresso: tutto quello che viene dopo (low
 
 ::: fig gain-dettagli 4
 Didascalia: La manopola del gain e le sue tre scale.
-Disegno: manopola GAIN grande al centro, con tre archi concentrici sulla scala. Arco esterno "MIC: 0 ... +50 dB" (dal minimo al massimo). Arco medio "LINE mono: -20 ... +30 dB" con "U" a ore 12. Arco interno "LINE stereo: -20 ... +20 dB". Accanto, tre piccole icone: un microfono, una tastiera, un computer, collegate all'arco corrispondente. Si ispira alla pagina 11 del manuale ("U like unity gain").
+Disegno: in alto la manopola GAIN con i tre punti "tutta giù", "ore 12" e "tutta su". Sotto tre barre orizzontali allineate alla corsa della manopola: MIC (cannon) da 0 a +50 dB; LINEA mono (jack, canali 1-14) da -20 a +30 dB con U al centro (ore 12); LINEA stereo (jack, 19/20 e 21/22) da -20 a +20 dB con U al centro. Nota: sulle strisce 15/16 e 17/18 il gain agisce solo sul microfono. Si ispira alla pagina 11 del manuale ("U like unity gain").
 :::
 
 ## Low cut a 100 Hz: cosa taglia {#low-cut-100hz L4}
@@ -562,7 +562,7 @@ Sono punti di partenza: ogni sorgente e ogni stanza cambia le cose. Parti sempre
 
 ::: fig eq-curve 4
 Didascalia: Le tre bande dell'EQ: shelving e campana.
-Disegno: tre grafici di risposta in frequenza uno sopra l'altro (asse x log 20 Hz-20 kHz, asse y da -15 a +15 dB). (1) LOW: scaffale che sale/scende sotto 80 Hz, curva tratteggiata per +15 e -15. (2) MID: due campane (una a 500 Hz e una a 3 kHz) per mostrare che il centro si sposta con FREQ da 100 Hz a 8 kHz; freccia orizzontale "FREQ". (3) HI: scaffale sopra 12 kHz. A destra un'immagine delle quattro manopole. Si ispira ai grafici di pag. 12 del manuale.
+Disegno: tre grafici di risposta in frequenza uno sopra l'altro, nello stesso ordine delle manopole sul canale (asse x log 20 Hz-20 kHz, asse y da -15 a +15 dB). (1) HI: scaffale sopra 12 kHz. (2) MID: campana a 500 Hz alzata (continua) e abbassata (tratteggio), una campana pallida a 3 kHz e una freccia "FREQ" per mostrare che il centro si sposta da 100 Hz a 8 kHz. (3) LOW: scaffale sotto 80 Hz. Legenda: linea continua = manopola tutta a destra, tratteggio = tutta a sinistra. A destra le manopole corrispondenti. Si ispira ai grafici di pag. 12 del manuale.
 :::
 
 ## Aux Mon prima del cursore, Aux FX dopo {#aux-mon-fx L4}
@@ -631,7 +631,7 @@ Il led **OL** (*overload*) mostra se il segnale **dopo gain ed EQ, ma prima del 
 
 - Quando si accende, il segnale **distorce**: da evitare.
 - Se si accende spesso: controlla il **gain** (troppo alto) e l'**EQ** (troppa spinta: un +15 dB su una banda ti fa saturare il canale anche con il gain giusto).
-- Sul mixer di riferimento (16/22/30) il led OL **si accende anche quando premi il MUTE**: è un segnale di conferma, non un guasto. Se vuoi verificare il livello vero di un canale in muto, usa il PFL.
+- Sul mixer di riferimento (e sui modelli 16 e 30) il led OL **si accende anche quando premi il MUTE**: è un segnale di conferma, non un guasto. Se vuoi verificare il livello vero di un canale in muto, usa il PFL.
 
 ### Come lo uso con il gain
 Con il PFL e il meter regoli il gain. Il led OL conferma: se nei momenti più forti non si accende mai, il canale ha il suo margine. Se si accende, i rimedi sono due: gain più basso o meno spinta di EQ. Il cursore non c'entra: l'OL guarda prima del cursore.
@@ -686,18 +686,18 @@ I canali 1-10 hanno l'insert (vedi dopo): puoi usare un compressore esterno.
 
 ::: fig compressore 4
 Didascalia: Il compressore dei canali 11-14: ingresso contro uscita.
-Disegno: ridisegno del grafico di pag. 14 del manuale: assi x (ingresso, dBu, da -10 a +20) e y (uscita, dBu). Diagonale 1:1 tratteggiata ("compressore OFF"). Curva rossa per soglia a 0 dBu (MAX) che segue la diagonale fino a 0 dBu, poi si piega con ginocchio morbido fino alla pendenza 6:1; segnare i punti (-5, -5), (+5, +2), (+10, +3). Una o due curve verdi intermedie per soglie più alte. Un riquadro con la manopola COMP "OFF ... MAX".
+Disegno: ridisegno del grafico di pag. 14 del manuale: assi x (ingresso, dBu, da -10 a +20) e y (uscita, dBu). Diagonale 1:1 tratteggiata ("OFF: esce quanto entra"). Curva spessa per soglia a 0 dBu (MAX) che segue la diagonale fino a 0 dBu, poi si piega con ginocchio morbido verso la pendenza 6:1; punti (-5 → -5), (+5 → +2), (+10 → +3). Una curva sottile per la manopola a metà (soglia più alta). Un riquadro con la manopola COMP "OFF ... MAX" in un angolo libero.
 :::
 
 ## Insert: compressori e gate esterni {#insert-esterni L4}
 
-> riassunto 4: L'insert (canali 1-10) si trova dopo gain e low cut, prima di EQ e cursore. Con un cavo a Y (punta=mandata, anello=ritorno) ci metti un processore esterno; a metà inserimento è un'uscita diretta.
+> riassunto 4: L'insert (canali 1-10) si trova dopo il gain, prima di EQ e cursore. Con un cavo a Y (punta=mandata, anello=ritorno) ci metti un processore esterno; a metà inserimento è un'uscita diretta.
 
 ::: 4
 L'**insert** (manuale, sezione 9) è un jack **sbilanciato** da 6,3 mm che ti permette di inserire un **processore in serie** (compressore, equalizzatore, de-esser, gate, filtro) nel mezzo del canale. Il segnale esce dal canale, passa dal processore e ritorna nello **stesso jack**.
 
 ### Dove si trova nella catena
-Dopo il **gain** e il **low cut**, **prima** dell'**EQ** e del **cursore**. Quindi un processore inserito qui lavora sul segnale già regolato e non è influenzato dal cursore.
+Dopo il **gain**, **prima** dell'**EQ** e del **cursore**. Quindi un processore inserito qui lavora sul segnale già regolato e non è influenzato dal cursore.
 
 ### Il cavo giusto (cavo a Y)
 Serve un cavo **insert** con un jack **stereo (TRS)** da un lato e due jack **mono (TS)** dall'altro:
@@ -727,7 +727,7 @@ L'ingresso di ritorno dell'insert ha **10 kΩ** di impedenza (specifiche del man
 
 ::: fig insert 4
 Didascalia: Il cavo a Y dell'insert: mandata e ritorno nello stesso jack.
-Disegno: a sinistra il jack TRS (punta, anello, corpo evidenziati con tre colori) che entra nel buco insert del canale; dal jack escono due fili che si separano in due jack mono: "SEND" (rosso, punta) collegato all'ingresso di un processore (disegno di un rack), "RETURN" (blu, anello) collegato all'uscita del processore. Sotto un piccolo schema con i due "click" del jack mono: 1° click = uscita diretta senza interruzione, 2° click = uscita con interruzione. Si ispira a pag. 10 del manuale.
+Disegno: in alto il buco insert del canale con il jack TRS inserito (punta, anello, corpo in tre colori, ciascuno con la sua etichetta). Dal jack due cavi si separano in due jack mono: "SEND" (punta) con freccia verso l'ingresso IN di un processore esterno, "RETURN" (anello) con freccia dall'uscita OUT del processore. Sotto un piccolo schema con i due "click" del jack mono: 1° click = uscita diretta, il canale continua; 2° click = uscita con canale interrotto. Si ispira a pag. 10 del manuale.
 :::
 
 ## L'interruttore USB del canale doppio {#interruttore-usb L4}

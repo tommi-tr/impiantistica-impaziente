@@ -18,10 +18,10 @@ Montare un impianto è un po' come fare le valigie: se lo fai nell'ordine giusto
 > riassunto 2-4: Prima metti le cose dove devono stare, poi i cavi della corrente, poi quelli dell'audio. Solo a quel punto fai il punto della situazione e accendi. Se accendi mentre colleghi, prima o poi qualcosa fa boom.
 
 ::: 1
-1. **Posiziona**: mixer, casse, spie, microfoni, strumenti. Tutto dove deve stare.
-2. **Corrente**: collega i cavi elettrici. Interruttori **spenti**.
-3. **Audio**: collega i cavi audio (microfoni, strumenti, main, spie). Ancora **tutto spento**.
-4. **Controlla** che sia tutto attaccato, poi **accendi**.
+1. **Posiziona** mixer, casse, spie, microfoni e strumenti dove devono stare.
+2. **Collega la corrente**: tutte le spine dentro, interruttori **spenti**.
+3. **Collega l'audio** (microfoni, strumenti, main, spie): ancora **tutto spento**.
+4. **Controlla** che ogni cavo sia attaccato da tutte e due le parti, poi **accendi**.
 :::
 
 ::: 2-4
@@ -45,11 +45,11 @@ Un trucco da chi lo fa spesso: segui sempre lo stesso senso di marcia, **dalla s
 > riassunto 2-4: Con il mixer acceso e il cursore main al minimo, accendi le casse. Alza il main piano piano.
 
 ::: 1
-1. [[MAIN MIX]] al minimo.
-2. Accendi il **mixer** (interruttore dietro).
-3. Ci sono panoramici? Premi **[[48V]] adesso**, poi conta fino a dieci.
-4. Accendi **le casse** (e le spie).
-5. Alza il main piano, solo quando serve.
+1. Porta il cursore [[MAIN MIX]] al minimo.
+2. Accendi il **mixer** (l'interruttore è dietro).
+3. Hai dei panoramici? Premi **[[48V]] adesso** e conta fino a dieci.
+4. Accendi **le casse** e le spie.
+5. Alza il [[MAIN MIX]] piano piano, solo quando serve.
 :::
 
 ::: 2-4
@@ -68,10 +68,10 @@ A quel punto alza il [[MAIN MIX]] **piano piano**, e comincia il soundcheck. I m
 > riassunto 2-4: Prima il main giù, poi le casse, poi il mixer, poi si toglie la corrente.
 
 ::: 1
-1. [[MAIN MIX]] giù.
+1. Abbassa il [[MAIN MIX]].
 2. Spegni **le casse** e le spie.
 3. Spegni il **mixer**.
-4. Stacca la corrente.
+4. Stacca la corrente, poi smonta i cavi.
 :::
 
 ::: 2-4
@@ -93,9 +93,9 @@ Ricorda: mai staccare un cavo con il canale aperto (prima il [[MUTE]], o meglio 
 ::: 2-4
 Le casse attive amplificano **qualsiasi cosa** arrivi sul cavo, anche una variazione elettrica che non è musica. Se il mixer è spento e le casse accese, o se il mixer si sta accendendo o spegnendo, sui cavi tra mixer e casse arrivano scariche e rumori. Le casse li ascoltano, li amplificano, e il risultato è un **boom** sgradevole (a volte solo un tonfo, a volte abbastanza forte da rovinare un altoparlante).
 
-Se invece il mixer è già acceso e stabile, i suoi circuiti tengono sotto controllo il segnale: niente rumori strani. E se le casse si spengono per prime, non ci sono casse in ascolto mentre il mixer si spegne.
+Se invece il mixer è già acceso e a regime, sulle uscite c'è solo il segnale che gli hai chiesto, cioè silenzio finché non alzi qualcosa. E se le casse si spengono per prime, non c'è nessuna cassa in ascolto mentre il mixer si spegne.
 
-In una frase: **il mixer è quello che fa i rumori, le casse non devono ascoltarlo quando li fa.**
+In una frase: **il mixer fa i suoi rumori quando si accende o si spegne, e le casse non devono essere in ascolto in quel momento.**
 :::
 
 ::: 3-4
@@ -105,11 +105,11 @@ Stessa logica per il tasto [[48V]]: premilo (o rilascialo) con le casse spente o
 :::
 
 ::: 4
-**Il caso dei cavi che si staccano.** Staccare un cavo dal mixer con il canale non in muto produce lo stesso tipo di rumore (un "pop" o un crepitio), perché il circuito resta in aria. Per questo la regola: prima [[MUTE]] sul canale, poi stacchi il cavo. Per i cavi tra il mixer e le casse, la regola è ancora più stretta: prima giù il main, poi le casse spente, e solo dopo si tocca il cavo.
+**Il caso dei cavi che si staccano.** Staccare un cavo dal mixer con il canale non in muto produce lo stesso tipo di rumore (un "pop" o un crepitio), perché l'ingresso, per un attimo, resta aperto e raccoglie qualsiasi cosa. Per questo la regola: prima [[MUTE]] sul canale, poi stacchi il cavo. Per i cavi tra il mixer e le casse la regola è ancora più stretta: prima giù il main, poi casse spente, e solo dopo si tocca il cavo.
 
-**E con le casse passive?** Con le casse passive e un amplificatore esterno, il discorso è lo stesso: l'amplificatore è quello che deve essere acceso per ultimo e spento per primo. Il mixer fa la parte del "primo e ultimo".
+**E con le casse passive?** Con le casse passive e un amplificatore esterno, il discorso è lo stesso: l'amplificatore si accende per ultimo e si spegne per primo. Il mixer è il primo a svegliarsi e l'ultimo ad andare a dormire.
 
-**E se qualcuno ha dimenticato?** Capita: le casse sono accese e il mixer no. Niente panico, ma **non** accendere il mixer così: spegni le casse, e riparti dall'ordine giusto (mixer con il main giù, poi casse). Se senti rumori strani da una cassa dopo un incidente del genere, fermati e controlla: un altoparlante rovinato spesso si sente come un ronzio o un suono "grattato".
+**E se qualcuno ha dimenticato?** Capita: le casse sono accese e il mixer no. Niente panico, ma **non** accendere il mixer così: spegni le casse, e riparti dall'ordine giusto (mixer con il main giù, poi casse). Se dopo un incidente del genere una cassa suona strana, fermati e controlla: un altoparlante rovinato si sente "grattato" o distorto anche a volume basso.
 :::
 
 ## Spegnere i fari caldi appena possibile {#spegnere-i-fari-caldi L2}
@@ -159,7 +159,7 @@ Un cavo steso male fa tre danni: fa inciampare le persone, si rompe se qualcuno 
 
 ::: fig cavi-stesi 2-4
 Didascalia: Come si stendono i cavi: lungo i bordi, con un po' di pancia, incroci a 90 gradi.
-Disegno: Pianta di un palco con tre percorsi di cavi. A sinistra i cavi elettrici (rosso), a destra i cavi audio (blu), che scendono dal palco ai lati. Un punto di incrocio a 90 gradi etichettato "incrocio a 90°, non in parallelo". Un passacavi giallo su un cavo che attraversa un passaggio con una persona che cammina e una scritta "passacavi". Un cavo teso in un angolo con una X rossa: "no, troppo teso". Un cavo con una curva morbida e un segno verde. In basso, legenda dei colori.
+Disegno: Pianta di un palco e di una sala. Cavo elettrico blu dalla presa in alto a sinistra al mixer, lungo il bordo; cavi audio rossi dal microfono sul palco e dal lato destro del palco al mixer. Punto di incrocio a 90 gradi con il segno dell'angolo retto ("incrocio a 90°, non in parallelo"). Un passacavi arancione su un cavo che attraversa un passaggio con una persona che cammina. In basso a destra due esempi: cavo teso con una croce rossa ("no, troppo teso") e cavo con una curva morbida e un segno di spunta verde ("sì, con la pancia"). In basso a sinistra la legenda dei due colori: cavo elettrico, cavo audio.
 :::
 
 ## Attenzione a dove passa la gente {#attenzione-a-dove-passa-la-gente L2}
@@ -264,8 +264,8 @@ Non esiste un palco "giusto" universale, ma esiste una disposizione che funziona
 3. **Voce principale / presentatore.** Al centro del palco, con un microfono gelato (a cavo, oppure radio).
 4. **Cori.** Ai lati della voce principale, con microfoni gelato, oppure raggruppati davanti a un **panoramico** su treppiede.
 5. **Panoramici.** Davanti al palco o sul bordo, su treppiede, un po' rialzati. Servono per i cori e i gruppi: non troppo vicini alle casse.
-6. **Spia 1.** Davanti alla voce principale, inclinata verso di lei. Mix [[MON 1]].
-7. **Spia 2.** Per la band, un po' più indietro o di lato, verso i musicisti. Mix [[MON 2]].
+6. **Spia 1.** Davanti alla voce principale, inclinata verso di lei. Mix [[MON]] 1.
+7. **Spia 2.** Per la band, un po' più indietro o di lato, verso i musicisti. Mix [[MON]] 2.
 8. **Tastiera.** A sinistra (dal pubblico) o a destra, vicina a una presa elettrica. Tre cavi: due jack audio (L e R, è stereo) e quello di alimentazione.
 9. **Chitarra acustica (amplificabile).** Dal jack della chitarra a una DI box, e dalla DI un cannon verso il mixer. Accanto, una presa per l'eventuale pedale.
 10. **Percussioni (cajón, bongo).** Dietro o in centro, con un microfono dedicato (cajón: dietro; bongo: vicino alla pelle).
@@ -300,7 +300,7 @@ Nelle feste piccole spesso una persona fa più ruoli, ma i ruoli esistono:
 
 ::: fig palco 3-4
 Didascalia: Il palco tipo per una piccola festa, visto dall'alto.
-Disegno: Pianta vista dall'alto, pubblico in basso. Palco rettangolare in alto. Elementi numerati con cerchietti come nella lista: 1 due casse ai lati del palco (davanti), 2 mixer in sala al centro (con icona di una persona seduta), 3 cantante/presentatore centrale con microfono gelato, 4 due coristi ai lati, 5 due panoramici su treppiede davanti al palco, 6 spia 1 davanti al cantante inclinata, 7 spia 2 per la band, 8 tastiera a sinistra, 9 chitarrista a destra con chitarra acustica, 10 cajón al centro dietro, 11 computer vicino al mixer. Una linea tratteggiata mostra "asse centrale". Piccole icone di persona per il fonico, l'aiuto palco (a lato del palco) e il responsabile. Colori: palco grigio, strumenti verdi, microfoni blu, casse arancioni. Legenda con i numeri.
+Disegno: Pianta vista dall'alto, pubblico in basso, con i numeri della lista nei cerchietti arancioni accanto a ogni oggetto: 1 due casse ai lati davanti al palco, 2 mixer in regia sull'asse centrale (con il fonico dietro), 3 voce principale al centro, 4 due coristi ai lati, 5 due panoramici su treppiede sul bordo, 6 spia 1 davanti alla voce, 7 spia 2 verso la band, 8 tastiera a sinistra, 9 chitarrista con chitarra acustica a destra, 10 cajón al centro dietro, 11 computer accanto al mixer. Linea tratteggiata per l'asse centrale; aiuto palco a lato del palco, responsabile e pubblico in sala. Legenda con i numeri in basso.
 :::
 
 ## Il palco con i cavi elettrici {#il-palco-con-i-cavi-elettrici L3}
@@ -343,12 +343,12 @@ Se il posto ha un **quadro elettrico mobile** (quella scatola con tante prese in
 - **Non togliere mai** la spina tirando dal cavo: afferra la spina.
 - **Se qualcosa sa di bruciato, fuma o scalda troppo:** **spegni dal quadro**, stacca, chiama aiuto. Non cercare il responsabile del guasto con il dito.
 
-**Carico.** Non c'è bisogno di fare calcoli precisi per una piccola festa, ma tieni a mente che casse, luci e prolunghe hanno dei limiti. Se l'interruttore salta, **non** richiuderlo subito di nuovo: capisci perché è saltato (troppo carico? un cavo difettoso?) prima di riprovare. I dettagli sono nel capitolo 2, *Corrente e sicurezza elettrica*, in *Watt e ampere: quanta roba ci sta su una linea* e *Differenziale e magnetotermico: chi salta e perché*.
+**Carico.** Non c'è bisogno di fare calcoli precisi per una piccola festa, ma tieni a mente che casse, luci e prolunghe hanno dei limiti. Se l'interruttore salta, **non** richiuderlo subito di nuovo: capisci perché è saltato (troppo carico? un cavo difettoso?) prima di riprovare. I dettagli sono nel capitolo 2, *Corrente*, in *Watt e ampere: quanta roba ci sta su una linea* e *Differenziale e magnetotermico: chi salta e perché*.
 :::
 
 ::: fig palco-elettrico 3-4
 Didascalia: Il palco con i cavi elettrici: una linea per l'audio, una per le luci.
-Disegno: La stessa pianta del palco della figura "palco", ma in versione semplificata (silhouette grigie chiare). In sovraimpressione, solo i cavi elettrici in rosso. A sinistra il "quadro / presa di partenza" con due uscite: linea AUDIO (rossa, spessa) e linea LUCI (gialla). La linea audio parte e arriva a: multipla regia (mixer, computer, stazione radio), cavo diretto verso la cassa sinistra, cavo diretto verso la cassa destra, multipla palco (tastiera, alimentatore, spia 1, spia 2). La linea luci va ai fari a lato e in alto. Nessuna multipla in cascata. Un'icona di "attenzione" dove i cavi elettrici incrociano un cavo audio a 90°.
+Disegno: Lo stesso palco in silhouette chiara, con solo i cavi elettrici in blu. Il quadro a sinistra ha due linee: la linea luci tratteggiata, separata, che porta a tre fari sopra il palco, e la linea audio, con tre cavi diretti separati (cassa sinistra, cassa destra, multipla in regia) e un cavo verso la multipla sul palco. La multipla sul palco alimenta tastiera, spia 1 e spia 2; la multipla in regia alimenta mixer, computer e stazione radio. Nessuna multipla in cascata.
 :::
 
 ## Il palco con i cavi audio {#il-palco-con-i-cavi-audio L3}
@@ -393,8 +393,8 @@ Un esempio di assegnazione dei canali: panoramici su 1 e 2, cajón su 3, chitarr
 :::
 
 ::: fig palco-audio 3-4
-Didascalia: Il palco con i cavi audio: ingressi in blu, uscite in verde.
-Disegno: La stessa pianta del palco semplificata, con solo i cavi audio. Blu: dai microfoni (voce principale, 2 cori, presentatore radio con stazione, due panoramici, cajón) e dagli strumenti (chitarra, tastiera con due jack L e R) verso il mixer in regia. Ogni cavo ha un'etichetta con il numero del canale (es. "CH 11 voce", "CH 19/20 tastiera"). Verde: dal mixer, [[MAIN]] L e R verso le due casse; dal mixer, [[MON]] 1 verso spia 1 e [[MON]] 2 verso spia 2. Il computer in regia con il cavo 21/22. Cavi lunghi che attraversano il passaggio con un passacavi giallo. Ispirato allo schema "Typical Live Sound System" a pag. 5 del manuale del mixer.
+Didascalia: Il palco con i cavi audio: ingressi dalle sorgenti al mixer, uscite MAIN alle casse, uscite MON alle spie.
+Disegno: Lo stesso palco in silhouette chiara, con solo i cavi audio in rosso. Ogni sorgente ha un cavo con una freccia verso il mixer e il suo numero di canale in un cerchietto: panoramici 1 e 2, cajón 3, chitarra 4 (con una DI box sul cavo), voce 11, coristi 12 e 13, stazione radio del presentatore 14, tastiera 19/20, computer 21/22. Dal mixer, MAIN L e MAIN R (tratto pieno) vanno alle due casse; MON 1 e MON 2 (tratteggiati) vanno a spia 1 e spia 2. Legenda in basso. Ispirato allo schema "Typical Live Sound System" del manuale del mixer.
 :::
 
 ## Il megafono {#il-megafono L3}
@@ -427,9 +427,9 @@ Un megafono non sostituisce un piano di emergenza, ma ti dà un'arma in più.
 Il soundcheck (o prova suoni) serve a regolare l'impianto **prima** che arrivi il pubblico, con chi suonerà davvero. Non è la prova generale del concerto (anche se i musicisti tenteranno di trasformarlo in quello): è una verifica tecnica. Ordine:
 
 1. **Accensione corretta** (mixer, [[48V]] se serve, poi casse). Main al minimo.
-2. **Gain di ogni canale con il [[PFL]]**: un canale alla volta, chiedi alla persona di parlare/cantare/suonare come farà durante la serata (non con la vocina timida da prova). Picchi intorno al led "0" del meter, mai in rosso.
+2. **Gain di ogni canale con il [[PFL]]**: un canale alla volta, chiedi alla persona di parlare/cantare/suonare come farà durante la serata (non con la vocina timida da prova). Picchi intorno al led "0" del meter sinistro, mai in rosso.
 3. **Cursori e main:** alza il cursore del canale a "U" (unity) e il [[MAIN MIX]] fino a un volume piacevole per la sala. Un canale alla volta, poi tutti insieme.
-4. **Spie:** parti da [[MON]] a metà. Chiedi ai musicisti cosa vogliono sentire e come: più voce, più chitarra, meno batteria. Aggiusta [[MON 1]] e [[MON 2]] sui canali.
+4. **Spie:** parti da [[MON]] a metà. Chiedi ai musicisti cosa vogliono sentire: più voce, più chitarra, meno batteria. Aggiusta le manopole [[MON]] 1 e 2 sui canali.
 5. **EQ:** se serve, tocchi poco. Ricorda: meglio togliere che aggiungere.
 6. **Effetti:** se li usi, parti da pochissimo.
 7. **Prova del [[BREAK]]**: assicurati che funzioni (e che tutti sappiano che esiste).
@@ -486,7 +486,7 @@ Serve a chi monta (sa dove mettere cosa), ai musicisti (sanno dove stare), e a c
 
 Una tabella con una riga per canale. Esempio per una piccola festa:
 
-| Canale | Sorgente | Microfono / collegamento | [[48V]] | [[LOW CUT]] | Compr. | [[MON 1]] | [[MON 2]] | Note |
+| Canale | Sorgente | Microfono / collegamento | [[48V]] | [[LOW CUT]] | Compr. | [[MON]] 1 | [[MON]] 2 | Note |
 |---|---|---|---|---|---|---|---|---|
 | 1 | Panoramico sinistra | condensatore, cannon | sì | sì | no | no | no | treppiede, davanti al palco |
 | 2 | Panoramico destra | condensatore, cannon | sì | sì | no | no | no | idem |
@@ -508,7 +508,7 @@ Una tabella con una riga per canale. Esempio per una piccola festa:
 
 ::: fig piantina 4
 Didascalia: Piantina del palco e lista dei canali, due fogli da tenere in regia.
-Disegno: Un foglio A4 diviso a metà. A sinistra la piantina del palco (stage plot) semplificata: simboli standard per musicisti (cerchi con nome), microfoni (croci con numero di canale), casse e spie (rettangoli), prese (quadratini). A destra la tabella (input list) con colonne canale, sorgente, microfono, 48V, low cut, compressore, mon 1, mon 2, note. Una freccia tratteggiata collega il numero di canale sulla piantina alla riga della tabella.
+Disegno: A sinistra la piantina del palco (stage plot) semplificata, con ogni sorgente segnata con il suo numero di canale in un cerchietto e il nome sotto: tastiera, cajón, chitarra con DI, due cori, voce, due panoramici, spie e casse. A destra la lista dei canali (input list) con colonne canale, sorgente, 48V, low cut, compressore, MON 1, MON 2 e dieci righe come nell'esempio del testo. La riga della voce principale (canale 11) è evidenziata e una freccia tratteggiata la collega alla voce sulla piantina.
 :::
 
 ## Multicavo e stagebox {#multicavo-e-stagebox L4}
@@ -543,7 +543,7 @@ Se hai tanti microfoni e il mixer è lontano dal palco (diciamo oltre una decina
 
 ::: fig multicavo 4
 Didascalia: Il multicavo: tanti segnali, un solo cavo.
-Disegno: Sinistra, sul palco: una stagebox rettangolare con 8 ingressi cannon femmina numerati 1-8 (con microfoni attaccati ai primi) e 2 uscite maschio (return) etichettate "R1" e "R2". Al centro, un cavo spesso con una curva lenta che attraversa la sala. A destra, in regia: il cavo si divide in un ventaglio di 8 cannon maschio numerati, collegati agli ingressi microfono del mixer. Dal mixer, un cavo [[MON]] verso R1 e uno verso R2, che tornano alla stagebox e da lì a due spie. Frecce di direzione del segnale: ingressi (blu), return (verde).
+Disegno: A sinistra, sul palco, una stagebox con 8 ingressi cannon femmina numerati 1-8 (tre microfoni attaccati ai primi tre) e due uscite maschio R1 e R2 in basso, da cui due cavi tratteggiati vanno a spia 1 e spia 2. Al centro un cavo grosso che attraversa la sala. A destra, in regia, il cavo si apre a ventaglio in 8 cannon maschio numerati che entrano nei 8 ingressi microfono del mixer; i due ritorni R1 e R2 del ventaglio ricevono i cavetti jack-cannon che arrivano dai jack MON 1 e MON 2 del mixer. Frecce nel verso del segnale, tratto pieno per gli ingressi e tratteggiato per i ritorni.
 :::
 
 ## Line check e soundcheck con i musicisti {#line-check-soundcheck-musicisti L4}
@@ -568,7 +568,7 @@ Controlli che ogni collegamento funzioni. Non serve sentire niente di bello: ser
 ### 2. Soundcheck con i musicisti
 
 1. Chiedi a ogni musicista di suonare **come farà in serata** (stessa forza, stessa posizione).
-2. Regola il [[GAIN]] con il [[PFL]] su quella voce o strumento: picchi intorno al led "0" del meter sinistro, qualche lampo sopra va bene, l'OL mai.
+2. Regola il [[GAIN]] con il [[PFL]] su quella voce o strumento: picchi intorno al led "0" del meter sinistro, qualche lampo sopra va bene, il led rosso OL mai.
 3. Costruisci il mix un pezzo alla volta: parti dalla base ritmica, aggiungi il resto, e finisci con le voci.
 4. Per le spie, **chiedi** a ognuno cosa sente e cosa vuole. Non esiste un mix giusto: esiste quello che serve a loro. Spesso chiedono di alzare la voce nelle spie: non farlo se non serve, rischi il fischio.
 5. Prova i punti dove si può camminare o spostare (cantante che scende tra il pubblico).

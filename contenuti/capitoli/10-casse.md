@@ -19,17 +19,17 @@ Fin qui il segnale ha viaggiato in silenzio, dentro cavi e circuiti. Le casse so
 
 ::: 1
 1. Prendi due cavi cannon.
-2. Maschio nell'uscita **[[MAIN]] L** del mixer, femmina nell'ingresso della cassa di sinistra.
-3. Stessa cosa per **[[MAIN]] R** e la cassa di destra.
+2. Infila il capo femmina del cavo nell'uscita **[[MAIN]] L** del mixer, e il capo maschio nell'ingresso della cassa di sinistra.
+3. Fai lo stesso con **[[MAIN]] R** e la cassa di destra.
 4. Se la cassa ha due ingressi o un selettore, scegli **LINE** (non MIC).
-5. Spie: un cavo da **[[MON 1]]** (e [[MON 2]], se hai la seconda) a ogni spia.
-6. Cursore [[MAIN MIX]] giù e volume delle casse a metà, prima di accendere qualsiasi cosa.
+5. Per le spie, collega un cavo da **[[MON 1]]** (e da [[MON 2]], se hai la seconda spia) a ogni spia.
+6. Porta il cursore [[MAIN MIX]] in basso e il volume delle casse a metà, prima di accendere qualsiasi cosa.
 :::
 
 ::: 2-4
 Sul mixer ci sono le uscite **[[MAIN]] L** e **[[MAIN]] R** (sinistra e destra, come sempre). Sono le uscite che portano il mix finale, quello che deve sentire il pubblico. Da lì partono due cavi: uno per la cassa di sinistra, uno per quella di destra.
 
-Sul mixer di riferimento le uscite principali sono due versioni dello stesso segnale: cannon (le più usate, maschio) e jack. Per le casse attive usa il cannon: è bilanciato, tiene meglio i disturbi, e il cavo si incastra e non cade. Ricorda la regola di sempre: il maschio dà il segnale, la femmina lo riceve. Quindi il maschio va sul mixer e la femmina va nella cassa.
+Sul mixer di riferimento le uscite principali sono due versioni dello stesso segnale: cannon (le più usate, maschio) e jack. Per le casse attive usa il cannon: è bilanciato, tiene meglio i disturbi, e il cavo si incastra e non cade. Ricorda la regola di sempre: il maschio dà il segnale, la femmina lo riceve. L'uscita del mixer è maschio (i piedini), l'ingresso della cassa è femmina (i buchi), e il cavo ha un capo di ogni tipo: la femmina va nel mixer, il maschio va nella cassa.
 
 Sulla cassa troverai un ingresso (spesso un buco "combo" che accetta cannon e jack) e di solito un selettore o una manopola per il livello. L'ingresso va impostato su **LINE**, perché dal mixer esce un segnale già bello robusto (livello di linea), non il filo di voce di un microfono. Se metti MIC, la cassa lo potenzia come se fosse un sussurro e ti ritrovi con un muro di distorsione. Il volume della cassa lo lasci a metà, o dove consiglia il costruttore (al livello 3 c'è il perché).
 
@@ -47,7 +47,7 @@ Nel manuale del mixer di riferimento (ProFX22v2) le uscite **Main Out L/R** sono
 |---|---|---|
 | Main Out L/R | XLR maschio | Il main, 6 dB più forte dei jack. Per casse attive o amplificatori. |
 | Main Out L/R | jack TRS 1/4" | Lo stesso main, più basso di 6 dB. Per amplificatori o processori con ingresso jack. |
-| Tape Out | RCA | Il main stereo, **non** influenzato dal cursore [[MAIN MIX]]. Si può usare come uscita aggiuntiva, per esempio per un'altra zona. |
+| Tape Out | RCA | Il main stereo, senza EQ grafico. Una sezione del manuale dice che non dipende dal cursore [[MAIN MIX]], un'altra dice di sì: **prova**. Si può usare come uscita aggiuntiva, per esempio per un'altra zona. |
 | CR Out L/R | jack | Control room: per un amplificatore di regia o per distribuire le cuffie. |
 | Sub Out 1-4 | jack | Uscite dei sottogruppi, per registrare o per mandare segnali a un'altra zona. |
 
@@ -58,7 +58,7 @@ Sul mixer di riferimento l'uscita Main XLR arriva fino a +28 dBu (le altre uscit
 
 ::: fig main-casse 1-4
 Didascalia: Dal main del mixer a ogni cassa: un cavo per lato.
-Disegno: Vista dall'alto del retro del mixer (come a pag. 17 del manuale, pannello posteriore con Main Out L/R) a sinistra, due casse a destra, una in alto (L) e una in basso (R). Due frecce spesse dal mixer: dall'uscita [[MAIN]] L (XLR maschio) alla cassa L, da [[MAIN]] R alla cassa R. Etichetta sul connettore: "maschio sul mixer, femmina sulla cassa". Evidenzia in colore la sicurezza: una piccola nota "LINE, non MIC" accanto all'ingresso della cassa.
+Disegno: retro del mixer in alto (come a pag. 17 del manuale) con le due uscite XLR maschio "MAIN L" e "MAIN R" (tre piedini pieni). Da ciascuna parte un cavo con la freccia del segnale che scende fino all'ingresso XLR femmina (tre buchi) della cassa sotto, "cassa L" a sinistra e "cassa R" a destra. Note: "uscite XLR: maschio (piedini), il cavo ha qui un capo femmina", "un cavo per lato: sinistra con sinistra", "ingresso della cassa: femmina", "selettore su LINE, non MIC".
 :::
 
 ## Le casse attive vogliono corrente {#le-casse-attive-vogliono-corrente L1}
@@ -67,10 +67,10 @@ Disegno: Vista dall'alto del retro del mixer (come a pag. 17 del manuale, pannel
 > riassunto 2-4: Una cassa attiva ha l'amplificatore dentro, quindi oltre al segnale vuole la corrente. Se la cassa ha la presa elettrica, è attiva.
 
 ::: 1
-1. Cerca la presa elettrica sulla cassa: un cavo di alimentazione per ogni cassa.
+1. Cerca la presa elettrica sulla cassa: serve un cavo di alimentazione per ogni cassa.
 2. Attacca il cavo alla cassa e a una presa dell'**impianto audio** (non quella delle luci).
-3. Interruttore della cassa su OFF.
-4. Accendi **dopo** il mixer, non prima.
+3. Metti l'interruttore della cassa su OFF.
+4. Accendi la cassa **dopo** il mixer, mai prima.
 :::
 
 ::: 2-4
@@ -97,11 +97,11 @@ Le alimentazioni più comuni sono la **C13** (quella dei computer da tavolo, il 
 > riassunto 2-4: Se le casse sono accese e il mixer no, senti un boom. Se il mixer è acceso, controlla lui e il boom non c'è. Più facile da ricordare: le casse sono le ultime a svegliarsi e le prime ad andare a dormire.
 
 ::: 1
-1. Cursore [[MAIN MIX]] **al minimo**.
+1. Porta il cursore [[MAIN MIX]] **al minimo**.
 2. Accendi **il mixer**.
 3. Accendi **le casse**.
 4. Alza il main piano piano.
-5. Per spegnere: main giù, **casse** off, poi **mixer** off.
+5. Per spegnere, abbassa il main, spegni **le casse** e solo dopo **il mixer**.
 :::
 
 ::: 2-4
@@ -149,7 +149,7 @@ La catena completa, per le passive, è: mixer, amplificatore, cavo per casse, ca
 
 ::: fig attive-passive 2-4
 Didascalia: Attiva: mixer, cassa. Passiva: mixer, amplificatore, cassa.
-Disegno: Due schemi affiancati. In alto: [Mixer] → (cavo cannon) → [Cassa attiva] con una presa di corrente evidenziata. In basso: [Mixer] → (cavo cannon) → [Amplificatore] → (cavo speakon) → [Cassa passiva]. L'amplificatore ha una presa di corrente evidenziata. Le casse passive non hanno la presa. Colori diversi per segnale (blu) e corrente (rosso). Si ispira allo schema "Typical Live Sound System" a pag. 5 del manuale.
+Disegno: due schemi uno sopra l'altro. In alto: mixer → cavo cannon → cassa attiva, con una presa di corrente collegata alla cassa (corrente in un colore diverso dal segnale, freccia dalla presa alla cassa). In basso: mixer → cavo cannon → amplificatore → cavo per casse (speakon) → cassa passiva, "niente presa"; la presa di corrente è collegata all'amplificatore. Si ispira allo schema "Typical Live Sound System" a pag. 5 del manuale.
 :::
 
 ## Le spie: casse per chi sta sul palco {#le-spie L2}
@@ -178,14 +178,14 @@ Si parte con tutte le manopole [[MON]] a **metà** (il segno centrale: il segnal
 
 **Due spie, due mix.** Con due mandate indipendenti puoi avere due mix diversi: per esempio spia 1 per i cantanti (voci alte, strumenti bassi) e spia 2 per i musicisti (strumenti alti, voci medie). Con più di due mix serve un mixer con più mandate, o un secondo mixer solo per i monitor.
 
-**Effetti nelle spie.** Anche l'effetto interno può finire nelle spie, con le manopole **FX to Mon** del master. Personalmente lo evito: il riverbero nelle spie impasta tutto e rende il fischio più probabile. Se il cantante proprio lo vuole ("mi sento secco!"), aggiungilo pianissimo.
+**Effetti nelle spie.** Anche l'effetto interno può finire nelle spie, con le manopole **FX to Mon** del master. Personalmente lo evito: il riverbero nelle spie impasta tutto e rende il fischio più probabile. Se il cantante proprio lo vuole ("mi sento secco!"), aggiungilo pianissimo (ne parliamo nel capitolo 8, *L'effetto anche nelle spie?*).
 
 **Quante spie servono?** Dipende. Per un cantante con chitarra, una spia sola davanti basta. Per una band con più cantanti, indicativamente una spia ogni due o tre persone, distribuite sul fronte del palco. Ogni spia in più è un'altra cassa che può far fischiare: meno ne hai, meglio dormi.
 :::
 
 ::: fig spie 2-4
 Didascalia: Le spie prendono un mix diverso dal main, e lo mandano verso chi sta sul palco.
-Disegno: Schema a blocchi: tre canali (voce, chitarra, tastiera) a sinistra. Da ogni canale partono tre frecce: una verso [[MAIN MIX]] (blu), una verso [[MON 1]] (verde), una verso [[MON 2]] (arancione). Il main va a due casse davanti al palco; [[MON 1]] va a una spia (cantante), [[MON 2]] a un'altra spia (band). Nel disegno le manopole [[MON]] di ogni canale sono evidenziate. Ispirato alla sezione Aux del canale a pag. 11 del manuale.
+Disegno: tre canali (voce, chitarra, tastiera) in alto, con una linea verticale ciascuno. Tre linee orizzontali (bus): MAIN MIX verso le due casse del pubblico, MON 1 verso la spia del cantante, MON 2 verso la spia della band. All'incrocio con MAIN MIX un punto, all'incrocio con MON 1 e MON 2 un cerchio arancione: è la manopola MON di quel canale. Nota in basso: i cerchi sono le manopole MON, ognuna decide quanto di quel canale va in quella spia. Ispirato alla sezione Aux del canale a pag. 11 del manuale.
 :::
 
 ## Davanti al microfono, mai dietro {#davanti-al-microfono L2}
@@ -204,12 +204,12 @@ Se fischia, **non** alzare il volume per coprirlo (sì, qualcuno ci prova): abba
 :::
 
 ::: 3-4
-**Perché funziona.** Un microfono non sente allo stesso modo da tutte le direzioni. Molti microfoni a mano (i "gelati") sentono bene da davanti e male da dietro: si chiamano cardioidi, perché il loro "campo d'ascolto" disegnato su carta ha la forma di un cuore (al livello 4 trovi i dettagli nel capitolo 4). Attenzione ai supercardioidi: il punto più sordo non è proprio dietro ma un po' di lato, e lì va la spia. Per questo la spia si mette **di fronte** al cantante, ma il microfono è girato verso la bocca di chi canta: così la spia sta sul lato dove il microfono sente meno.
+**Perché funziona.** Un microfono non sente allo stesso modo da tutte le direzioni. Molti microfoni a mano (i "gelati") sentono bene da davanti e male da dietro: si chiamano cardioidi, perché il loro "campo d'ascolto" disegnato su carta ha la forma di un cuore (al livello 4 trovi i dettagli nel capitolo 4). Per questo la spia si mette **di fronte** al cantante, a terra, e il microfono è girato verso la bocca di chi canta: così la spia sta sul lato dove il microfono sente meno. Attenzione ai supercardioidi: il punto più sordo non è proprio dietro ma un po' di lato (verso i 125 gradi), quindi con quei microfoni la spia va messa leggermente spostata, non dritta in asse.
 :::
 
 ::: fig davanti 2-4
 Didascalia: Casse davanti ai microfoni, spie di fronte a chi canta.
-Disegno: Pianta del palco vista dall'alto. Il pubblico in basso. Le casse (due rettangoli) in basso a sinistra e a destra, con coni di suono che puntano verso il basso (pubblico). Il cantante a metà palco con il microfono gelato; il suo cono di sensibilità (cardioide, a forma di cuore) rivolto verso la sua bocca e quindi verso il fondo. Una spia accanto ai piedi del cantante, rivolta verso di lui, nel "lato morto" del cardioide. Segna con X rossa le posizioni sbagliate: cassa dietro il cantante, spia puntata dritta nel microfono.
+Disegno: pianta del palco vista dall'alto, pubblico in basso. Le due casse del pubblico stanno sul bordo anteriore del palco e puntano verso la sala (linee tratteggiate). Il cantante in mezzo, con una linea tonda che mostra dove il microfono sente (davanti alla bocca). La spia, a terra davanti a lui, puntata verso di lui con una freccia: sta nella zona dove il microfono sente meno. Due errori in arancione, tratteggiati e barrati: una cassa dietro al cantante e una spia di lato puntata nel microfono.
 :::
 
 ## Il volume sulla cassa e il volume sul mixer {#volume-cassa-mixer L3}
@@ -226,7 +226,7 @@ Entrambi, ma ognuno ha un compito:
 
 **Perché non tutto sulla cassa?** Perché se tieni il volume della cassa troppo basso, devi alzare tanto il mixer per ottenere lo stesso volume, e il mixer comincia a distorcere (lucine rosse sul main). Se invece tieni la cassa troppo alta e il mixer basso, ogni piccolo rumore sul mixer (il fruscio, un tocco al cavo) viene amplificato. La via di mezzo è quella giusta: cassa a metà (o dove indicato), mixer vicino al "U" (unity) sul cursore main.
 
-Una regola semplice: **se per avere volume devi mettere il cursore main tutto su, alza la manopola della cassa; se senti un fruscio quando il main è al minimo, abbassa la manopola della cassa.**
+Una regola semplice: **se per avere volume devi mettere il cursore main tutto su, alza la manopola della cassa; se senti un fruscio con i canali muti e il main a "U", abbassa la manopola della cassa.**
 :::
 
 ::: 4
@@ -263,7 +263,7 @@ Le **spie**: puntate verso le orecchie (non verso le ginocchia) di chi suona, a 
 
 ::: fig altezza 3-4
 Didascalia: Altezza e inclinazione delle casse: orecchie del pubblico, non pavimento.
-Disegno: Vista laterale di una sala. A sinistra il palco con una cassa su treppiede, a circa 1,8 m da terra, inclinata leggermente verso il basso. Una linea tratteggiata (asse) dalla cassa verso la fila di spettatori: prima fila (a sinistra), metà sala, fondo (a destra). Un cono di dispersione (come un ventaglio) che copre tutto il pubblico. Per confronto, una seconda cassa a terra con la linea dell'asse che punta il soffitto o i primi spettatori: etichetta rossa "sbagliato". Una scala dei livelli accanto: -6 dB ogni raddoppio di distanza.
+Disegno: vista laterale di una sala. A sinistra il palco con una cassa su treppiede, sopra le teste, inclinata un po' verso il basso: una freccia tratteggiata dall'asse della cassa arriva alle orecchie dell'ultima persona in fondo. Accanto, una cassa appoggiata sul palco, barrata e segnata "a terra: sbagliato". Tre persone: prima fila (0 dB), metà sala (-6 dB), fondo (-12 dB), a distanze 1, 2 e 4 volte: a ogni raddoppio della distanza il livello cala di 6 dB.
 :::
 
 ## Amplificatori: potenza e canali {#amplificatori L4}
@@ -341,7 +341,7 @@ Alcune casse economiche hanno ancora ingressi jack. Fai molta attenzione: un cav
 > riassunto 4: Il subwoofer riproduce solo i bassi. Il crossover (filtro) divide le frequenze tra sub e casse normali. Taglio tipico: sotto circa 80-120 Hz al sub, sopra alle casse.
 
 ::: 4
-Una cassa normale a due vie (woofer più tweeter) riproduce bene da circa 60-80 Hz in su. Per i bassi più profondi (grancassa, basso, musica da ballo) serve un **subwoofer**: una cassa grossa dedicata solo alle frequenze più basse (di solito sotto i 100-120 Hz).
+Una cassa normale a due vie (woofer più tweeter) riproduce bene da circa 60-80 Hz in su (le più piccole anche da più in alto). Per i bassi più profondi (grancassa, basso, musica da ballo) serve un **subwoofer**: una cassa grossa dedicata solo alle frequenze più basse (di solito sotto i 100-120 Hz).
 
 ### Il crossover
 
@@ -372,7 +372,7 @@ Il [[LOW CUT]] sui microfoni (a 100 Hz sul mixer di riferimento) è l'altra facc
 
 ::: fig sub 4
 Didascalia: Un subwoofer con crossover: i bassi al sub, il resto alle casse.
-Disegno: Schema a blocchi. Mixer → [Subwoofer attivo con filtro crossover a 100 Hz]. Dal sub escono due frecce verso [Cassa L] e [Cassa R], etichettate "alti (sopra 100 Hz)". Sotto il sub, una freccia verso il pavimento etichettata "bassi (sotto 100 Hz)". Grafico accanto: asse frequenza (20 Hz a 20 kHz in scala logaritmica), due curve incrociate al punto 100 Hz (una scende: sub; una sale: casse).
+Disegno: in alto uno schema: mixer → subwoofer attivo (con un grande woofer) → dall'uscita HIGH / THRU le casse. Etichette: "tutto il segnale" all'ingresso del sub, "solo gli alti" verso le casse, "il sub suona i bassi sotto circa 100 Hz", "le casse suonano sopra 100 Hz". In basso il grafico del crossover: asse delle frequenze logaritmico (20, 100, 1k, 10k, 20k), la curva del sub scende e quella delle casse sale, si incrociano a 100 Hz (linea tratteggiata "frequenza di taglio").
 :::
 
 ## Copertura e dispersione {#copertura-e-dispersione L4}
@@ -403,7 +403,7 @@ Più sei vicino alla cassa, più forte senti. All'aperto, chi sta a un metro sen
 
 ::: fig copertura 4
 Didascalia: L'angolo di copertura delle casse in una sala.
-Disegno: Pianta di una sala rettangolare con palco in alto. Due casse ai lati del palco, ciascuna con un cono (angolo di 90 gradi) che si apre verso il pubblico. Zone colorate: verde dove i coni coprono bene, giallo nella zona di sovrapposizione al centro, grigio ai bordi laterali e agli angoli del fondo (poco coperti). Una linea con tre cerchi (prima fila, centro, fondo) con le etichette dei livelli relativi (0 dB, -6 dB, -12 dB).
+Disegno: pianta di una sala con il palco in alto e due casse ai lati del palco. Ogni cassa ha un cono di 90 gradi (area colorata con bordo tratteggiato) che si apre verso il pubblico; dove i due coni si sommano, più scuro, "sovrapposizione". Etichette: "coperto da una cassa" ai lati, "poco coperto" negli angoli vicini al palco e nel buco davanti, in mezzo tra le due casse.
 :::
 
 ## Ritardi per le casse lontane {#ritardi-casse-lontane L4}

@@ -34,7 +34,7 @@ Le cose grosse (casse attive, amplificatori, fari) quando si accendono assorbono
 :::
 
 ::: avviso 1-4
-**Regola d'oro.** Mani bagnate, piedi nell'acqua o cavi con la guaina rotta: niente. Non si tocca, si toglie corrente dall'interruttore e si avvisa chi è responsabile.
+**Regola d'oro.** Se hai le mani bagnate, i piedi nell'acqua o un cavo con la guaina rotta, non toccare niente: togli corrente dall'interruttore e avvisa chi è responsabile.
 :::
 
 ## Una linea per l'audio, le altre per le luci {#una-linea-per-laudio L1}
@@ -64,7 +64,7 @@ C'è un secondo vantaggio, meno ovvio: le **luci disturbano l'audio**. I fari, s
 
 ::: fig linee 1-4
 Didascalia: Una linea per l'audio, le altre per le luci.
-Disegno: un rettangolo grande (quadro elettrico) con tre interruttori in fila, etichettati "Linea 1: audio", "Linea 2: luci sinistra", "Linea 3: luci destra". Da ogni interruttore parte una linea. La linea 1 va a un gruppo di icone (mixer, due casse, computer) con una ciabatta. Le linee 2 e 3 vanno a gruppi di fari a sinistra e a destra di un palco stilizzato. Interruttore della linea 2 evidenziato in "spento" con i fari a sinistra spenti.
+Disegno: un quadro con tre interruttori in fila: linea 1 audio, linea 2 luci sinistra, linea 3 luci destra. Da ogni interruttore parte un cavo blu. La linea 1 va a una ciabatta con mixer, computer e due casse. Le linee 2 e 3 vanno ai fari di sinistra e di destra sopra un palco. L'interruttore della linea 2 è evidenziato e abbassato (spento), con i fari di sinistra spenti.
 :::
 
 ## Dentro il cavo: fase, neutro e terra {#dentro-il-cavo L2}
@@ -78,7 +78,7 @@ Se apri un cavo o una presa elettrica trovi, di norma, **tre fili**:
 - il filo del **neutro** è blu;
 - il filo di **terra** è giallo e verde.
 
-Fase e neutro portano la corrente. La corrente della presa di casa è **alternata**: cambia verso avanti e indietro, 50 volte al secondo (50 Hz). Per questo non ha un vero "positivo" e un vero "negativo" come una pila, e si parla di fase e neutro (se qualcuno ti dice "positivo e negativo", intende questi due: capisci lo stesso, ma adesso sai il nome giusto).
+Fase e neutro portano la corrente. La corrente della presa di casa è **alternata**: cambia verso avanti e indietro, 50 cicli al secondo (50 Hz). Per questo non ha un vero "positivo" e un vero "negativo" come una pila, e si parla di fase e neutro (se qualcuno ti dice "positivo e negativo", intende questi due: capisci lo stesso, ma adesso sai il nome giusto).
 
 La **terra** è un terzo filo di sicurezza. Non porta corrente nel funzionamento normale: lavora solo se qualcosa va storto (lo vedi in *La messa a terra, e perché ti salva*).
 :::
@@ -95,7 +95,7 @@ Altri colori che puoi incontrare: la fase può essere anche **grigia** (e negli 
 
 ::: fig cavo-elettrico 2-4
 Didascalia: I fili dentro un cavo elettrico.
-Disegno: sezione di un cavo con guaina esterna aperta a mostrare tre fili isolati. Fili colorati: marrone (etichetta "fase"), blu ("neutro"), giallo-verde a strisce ("terra, sicurezza"). Accanto, una piccola spina italiana con i tre spinotti collegati ai tre fili con linee sottili. Il filo di terra è evidenziato con un bordo spesso.
+Disegno: un cavo con la guaina esterna aperta a mostrare tre fili: fase (scuro, "marrone o nero"), terra (giallo-verde a strisce, evidenziato) e neutro (blu). Sotto, una spina italiana vista di fronte, con i tre fili collegati ai tre spinotti da linee sottili e la terra al centro.
 :::
 
 ## La messa a terra, e perché ti salva {#messa-a-terra L2}
@@ -163,7 +163,7 @@ Le ghiere si stringono a mano e non con le pinze. Una ghiera storta o non avvita
 
 ::: fig industriale 2-4
 Didascalia: Connettore industriale, maschio e femmina: la monofase blu e la trifase rossa.
-Disegno: due coppie affiancate di connettori. A sinistra una coppia blu (maschio e femmina) con tre contatti e la ghiera di avvitamento, etichetta "monofase, blu". A destra una coppia rossa più grossa (cinque contatti) con etichetta "trifase, rossa". Frecce che mostrano la sequenza: sollevare il coperchio della femmina, inserire il maschio, avvitare la ghiera.
+Disegno: due coppie di connettori visti di fronte (maschio e femmina). A sinistra la coppia blu, con tre contatti: "monofase, blu". A destra la coppia rossa, più grossa, con cinque contatti: "trifase, rossa". In basso la sequenza in tre passi: solleva il coperchio della femmina, inserisci il maschio, avvita la ghiera.
 :::
 
 ## Se non entra, non è quello giusto {#se-non-entra L2}
@@ -208,7 +208,7 @@ Per l'audio scegli ciabatte con la terra, con **interruttore generale** e, se pu
 
 ::: fig prolunghe 2-4
 Didascalia: Prolunga, ciabatta e multipla.
-Disegno: tre oggetti in fila con etichette. A sinistra una prolunga avvolta su un avvolgicavo ("prolunga"), al centro una ciabatta a sei prese con interruttore luminoso ("ciabatta"), a destra un blocchetto multiplo da infilare in una presa a muro ("multipla"). Sotto ciascuno un piccolo riquadro con la dicitura "limite di corrente: leggi la targhetta".
+Disegno: tre oggetti in fila con etichette: una prolunga su avvolgicavo ("prolunga"), una ciabatta a sei prese con interruttore luminoso ("ciabatta"), un blocchetto multiplo da infilare in una presa a muro ("multipla"). In basso, una sola nota: "Ognuna ha un limite di corrente: leggilo sulla targhetta".
 :::
 
 ## Il quadro elettrico, fisso e mobile {#il-quadro-elettrico L2}
@@ -232,7 +232,7 @@ Il quadro mobile è anche chiamato, erroneamente, *cassa di derivazione* (che in
 
 ::: fig quadro 2-4
 Didascalia: Quadro elettrico fisso (a sinistra) e mobile (a destra).
-Disegno: due immagini affiancate. A sinistra un quadro da casa: pannello con una fila di piccole levette (interruttori magnetotermici) e un interruttore differenziale con il pulsante di test. A destra un quadro mobile: cassetta robusta con maniglie, un cavo con spina industriale in ingresso e sul pannello una fila di prese italiane, ognuna con un interruttore sopra. Etichette "fisso (casa)" e "mobile (spettacoli)".
+Disegno: due quadri affiancati. A sinistra un quadro da casa: un differenziale con il pulsante di test e una fila di levette (magnetotermici). A destra un quadro mobile: cassetta robusta con maniglie, un cavo con spina industriale blu in ingresso e sul pannello due file di prese italiane, ognuna con il suo interruttore. Etichette "fisso (casa)" e "mobile (spettacoli)".
 :::
 
 ## Arrotolare la prolunga lunga: stai largo {#arrotolare-prolunga L2}
@@ -259,14 +259,14 @@ I connettori a muro, cioè gli attacchi per i cavi, sono detti **prese**. I conn
 Nel mondo esistono moltissimi tipi di connettori elettrici domestici, tanto che quando si viaggia occorre prevedere di trovare prese compatibili. Noi ne incontriamo pochi, e in particolare questi:
 
 - **tipo L**, la presa italiana;
-- **tipo F ed E**, le *schuko* (la F è la tedesca, la E la francese, ma nel parlato si chiamano schuko tutte e due);
+- **tipo F ed E**, le *schuko* (la F è la tedesca, la E la francese, ma nel parlato si chiamano schuko tutte e due, e le spine in commercio vanno bene per entrambe);
 - **industriale**, per il quadro mobile;
 - i connettori **C13, C5 e C7**, sui dispositivi.
 :::
 
 ::: fig elemondo 3-4
 Didascalia: Alcuni connettori elettrici domestici nel mondo.
-Disegno: griglia di sei o otto spine/prese domestiche con le lettere dei tipi (A, B, C, E, F, G, I, L), ognuna con piccola etichetta e, sotto, un breve elenco di paesi dove è comune (per esempio "L: Italia", "F: Germania"). Evidenziare con un bordo arancione i tipi L, F ed E.
+Disegno: griglia di otto prese viste di fronte, con la lettera del tipo (A, B, C, E, F, G, I, L) e sotto uno o due paesi dove è comune. I tipi L, F ed E hanno il bordo arancione.
 :::
 
 ## Tipo L, l'italiana {#tipo-l L3}
@@ -283,7 +283,7 @@ Le spine a due spinotti senza terra entrano anch'esse, ma, come abbiamo detto, s
 
 ::: fig tipo-l 3-4
 Didascalia: Connettore di tipo L, maschio e femmina.
-Disegno: due viste affiancate. A sinistra la spina con tre spinotti in fila, quello centrale evidenziato in verde-giallo con etichetta "terra". A destra la presa con tre fori in fila, anche qui il centrale evidenziato. Etichette "maschio (spina)" e "femmina (presa)".
+Disegno: due viste una sopra l'altra. In alto la spina con tre spinotti tondi in fila, quello centrale evidenziato ("terra"). Sotto la presa con tre fori in fila, anche qui il centrale evidenziato. Etichette "maschio (spina)" e "femmina (presa)" e, sotto, "al centro: la terra; ai lati: fase e neutro; 10 A: spinotti sottili, 16 A: più grossi".
 :::
 
 ## Tipo F ed E, le schuko {#tipo-f-ed-e L3}
@@ -291,16 +291,16 @@ Disegno: due viste affiancate. A sinistra la spina con tre spinotti in fila, que
 > riassunto 3-4: Le schuko (F ed E) hanno due spinotti tondi e la terra sui lati: scanalature (F) o un perno (E).
 
 ::: 3-4
-Nei connettori di **tipo F** (o *schuko*, tedesca) la messa a terra è composta dalle **scanalature laterali** del maschio e dai **morsetti visibili** della femmina.
+Nei connettori di **tipo F** (o *schuko*, tedesca) la messa a terra è fatta di due **contatti sul bordo** della spina, che si appoggiano alle **clip metalliche** della presa.
 
-I connettori di **tipo E** (la presa francese) hanno lo stesso maschio della F, ma la femmina ha un **pistolino che esce**, che è un'ulteriore parte della messa a terra.
+I connettori di **tipo E** (la presa francese) hanno invece un **perno che esce** dalla presa, e la spina ha un foro per riceverlo: anche quello è la messa a terra.
 
-Le due spine sono generalmente compatibili tra loro (la maggior parte delle spine schuko in commercio va bene in entrambe), e un sacco di dispositivi hanno proprio la schuko. Per attaccarla a una presa italiana che non sia universale serve un **adattatore con la terra**.
+Le due famiglie sono compatibili tra loro: la spina schuko "universale" che trovi in commercio ha sia i contatti sul bordo sia il foro per il perno, e va bene in entrambe. Un sacco di dispositivi hanno proprio la schuko. Per attaccarla a una presa italiana che non sia universale serve un **adattatore con la terra**.
 :::
 
 ::: fig tipo-f 3-4
 Didascalia: Connettore di tipo F (schuko), maschio e femmina.
-Disegno: a sinistra una spina schuko con due spinotti tondi e due scanalature laterali evidenziate con etichetta "terra (contatti sui lati)". A destra la presa con due fori tondi e due clip metalliche laterali evidenziate. Sotto, una piccola versione del tipo E con il perno che esce dalla presa, etichettato "tipo E: perno di terra".
+Disegno: tre dischi uno sotto l'altro, ognuno con la sua etichetta a destra. Spina F (schuko): due spinotti tondi e due contatti di terra evidenziati sul bordo. Presa F: due fori tondi e due clip di terra evidenziate sul bordo. Presa E: due fori tondi e il perno di terra che sporge, evidenziato.
 :::
 
 ## C13, C5 e C7: le alimentazioni {#c13-c5-c7 L3}
@@ -340,7 +340,7 @@ Il quadro si attacca alla corrente con **una prolunga lunga con spina industrial
 
 ::: fig quadro-mobile 3-4
 Didascalia: Il quadro elettrico mobile con le sue linee.
-Disegno: pannello frontale di un quadro mobile. In ingresso un cavo con spina industriale (a sinistra). Sul pannello tre gruppi di prese italiane in file, ognuno con un interruttore, colorati e etichettati "linea audio", "luci sinistra" e "luci destra". Sopra al quadro un adattatore industriale-italiana disegnato come pezzo separato con le due estremità etichettate.
+Disegno: pannello frontale di un quadro mobile con tre file, ognuna con il suo interruttore e le sue prese italiane: "linea audio" (evidenziata), "luci sinistra" e "luci destra". Sotto il quadro, la catena della corrente con frecce blu verso l'alto: presa a muro, adattatore industriale-italiana, spina industriale del quadro.
 :::
 
 ## Pioggia, prato e prese per terra {#pioggia-prato L3}

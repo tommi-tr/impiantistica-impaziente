@@ -14,7 +14,7 @@ Prima di toccare un cavo, due paroline su come funziona questa guida, chi l'ha s
 
 ## Come si usa il cursore dell'impazienza {#cursore-impazienza L1}
 
-> riassunto 1: Ricorda: il cursore decide quanto leggere. Livello 1 = solo i passi, livello 4 = tutto.
+> riassunto 1: Ricorda: con il cursore scegli quanto leggere. Al livello 1 trovi solo i passi, al livello 4 trovi tutto.
 > riassunto 2-4: Il cursore regola quanta guida vedi. Alzalo quando hai più tempo o più curiosità, abbassalo quando hai fretta.
 
 ::: 1
@@ -32,7 +32,7 @@ I livelli sono questi:
 1. **Mi serve adesso.** All'osso. Cosa attaccare, cosa premere, in che ordine. Niente teoria e niente perché.
 2. **Mi serve adesso, ma voglio capirci qualcosa.** Come il livello 1, ma ti spiego cosa stai facendo e perché. Senza teoria pesante.
 3. **La teoria che serve.** Le basi, ma solo quelle che usi spesso. Sulle cose rare ti dico cosa premere e che "il perché non ti interessa".
-4. **Tutto il mixer.** Completo e approfondito: numeri, valori, schemi, casi particolari, ricette. Per chi ha un mixer davanti e vuole sapere davvero tutto.
+4. **Mastro mixer.** Completo e approfondito: numeri, valori, schemi, casi particolari, ricette. Per chi ha un mixer davanti e vuole sapere davvero tutto.
 
 Puoi cambiare livello quando vuoi, anche a metà capitolo. Anzi, è il modo migliore di usarla: parti basso, e quando una cosa ti incuriosisce (o ti frega) alzi il cursore e leggi di più.
 :::
@@ -147,7 +147,7 @@ Dove serve, indico il numero del comando secondo il manuale ufficiale (per esemp
 
 Le **figure** sono schemi semplificati, non foto fedeli: mostrano solo ciò che serve per capire. Alcune convenzioni:
 
-- le **frecce** seguono il verso del segnale, da dove nasce a dove arriva;
+- le **frecce rosse** seguono il verso del segnale audio, da dove nasce a dove arriva; le linee **blu** (tratteggiate nella legenda) sono la corrente elettrica;
 - gli elementi **evidenziati** sono quelli di cui si parla nel paragrafo;
 - le figure ispirate ai pannelli del manuale ufficiale lo dicono nella didascalia.
 
@@ -156,5 +156,5 @@ Le parole in **grassetto** sono termini nuovi, o cose importanti. I riquadri di 
 
 ::: fig convenzioni 4
 Didascalia: Come leggere i disegni di questa guida.
-Disegno: legenda orizzontale con quattro esempi in fila. 1) Una freccia nera spessa con etichetta "segnale audio". 2) Una freccia tratteggiata con etichetta "corrente elettrica". 3) Un rettangolo con bordo arancione evidenziato con etichetta "il pezzo di cui si parla". 4) Un'icona di tasto grigio con la scritta [GAIN] e accanto il commento "stessa scritta del mixer". Stile vettoriale semplice, linee spesse, pochi colori.
+Disegno: legenda verticale con quattro esempi uno sotto l'altro, ognuno con la sua etichetta a destra. 1) Una freccia rossa piena: "segnale audio". 2) Una freccia blu tratteggiata: "corrente elettrica". 3) Un rettangolo con bordo arancione: "il pezzo di cui si parla". 4) Un tasto con la scritta GAIN: "stessa scritta del mixer".
 :::

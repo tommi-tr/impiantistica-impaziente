@@ -18,10 +18,10 @@ Prima o poi qualcosa va storto. Il microfono non si sente, il computer tace, tut
 > riassunto 2-4: Il mixer spento, le casse spente o un cavo di alimentazione allentato: una quantità imbarazzante di "non va" finisce qui.
 
 ::: 1
-1. Il mixer ha la **spia di accensione** accesa? Se no, guarda il cavo dietro e l'interruttore.
-2. Le casse (se attive) hanno la spia accesa?
-3. La ciabatta ha l'interruttore acceso? La spina è dentro fino in fondo?
-4. Se salta tutto: non riaccendere a caso. Chiama chi si occupa del quadro.
+1. Controlla che la **spia di accensione** del mixer sia accesa. Se non lo è, guarda il cavo dietro e l'interruttore.
+2. Controlla che le casse attive abbiano la spia accesa.
+3. Verifica che la ciabatta sia accesa e che la spina sia dentro fino in fondo.
+4. Se è saltato tutto, non riaccendere a caso: chiama chi si occupa del quadro.
 :::
 
 ::: 2-4
@@ -47,9 +47,9 @@ Se la corrente c'è ma a un certo punto salta tutto "da solo", di solito c'è un
 
 ::: 1
 1. Metti il canale in **[[MUTE]]**.
-2. Cambia il cavo con uno uguale.
-3. Funziona? Il vecchio è rotto: **segnalo** (nastro, etichetta) e mettilo da parte.
-4. Non funziona? Prova un altro canale, poi un'altra sorgente.
+2. Sostituisci il cavo con uno uguale.
+3. Se adesso funziona, il vecchio è rotto: **segnalalo** con un pezzo di nastro e mettilo da parte.
+4. Se non funziona, prova la sorgente su un altro canale, poi prova un'altra sorgente.
 :::
 
 ::: 2-4
@@ -66,14 +66,14 @@ Un cavo dà problemi anche per motivi meno ovvi: un connettore che si è svitato
 
 ## Gracchia tutto? Volumi {#gracchia-tutto-volumi L1}
 
-> riassunto 1: Ricorda: gracchia = segnale troppo forte da qualche parte. Abbassa i volumi.
+> riassunto 1: Ricorda: se gracchia, c'è un segnale troppo forte da qualche parte, quindi abbassa i volumi.
 > riassunto 2-4: Distorsione e gracchiare quasi sempre vengono da un livello troppo alto in un punto della catena.
 
 ::: 1
 1. Abbassa il cursore **[[MAIN MIX]]**.
-2. Guarda le lucine: rosse? Troppo forte.
-3. Controlla il volume del computer (non al massimo) e le manopole [[GAIN]].
-4. Alza piano il [[MAIN MIX]] finché suona pulito.
+2. Guarda le lucine: se arrivano al rosso, il segnale è troppo forte.
+3. Abbassa il volume del computer (non deve stare al massimo) e le manopole [[GAIN]] dei canali che arrivano al rosso.
+4. Alza il [[MAIN MIX]] piano piano, finché il suono è pulito.
 :::
 
 ::: 2-4
@@ -90,16 +90,16 @@ Ricorda che i livelli si moltiplicano lungo la catena: un computer al massimo ch
 
 ## Fischia? Gain {#fischia-gain L1}
 
-> riassunto 1: Ricorda: fischia = abbassa subito il [[MAIN MIX]], trova il canale, rifai il gain.
+> riassunto 1: Ricorda: se fischia, abbassa subito il [[MAIN MIX]], trova il canale e rifai il gain.
 > riassunto 2-4: Il fischio nasce quasi sempre da un gain troppo alto sul microfono. Si rifà il gain con il PFL.
 
 ::: 1
 1. Abbassa il **[[MAIN MIX]]**.
-2. Premi **[[BREAK]]**: il fischio sparisce? Allora è un canale.
-3. [[MUTE]] su tutti, togli il [[BREAK]], poi togli i [[MUTE]] uno alla volta. Quello che fischia è il colpevole.
-4. Premi il suo **[[PFL]]** e abbassa il **[[GAIN]]**: lucine fino al led **0**, mai rosse.
-5. Il microfono è lontano dalle casse? Il gelato è attaccato alla bocca?
-6. Fischia solo la spia? Abbassa il [[MON]] di quel canale (il [[BREAK]] lì non serve).
+2. Premi **[[BREAK]]**: se il fischio sparisce, il colpevole è un canale.
+3. Metti [[MUTE]] su tutti i canali e togli il [[BREAK]]. Poi togli i [[MUTE]] uno alla volta: il canale che fa ripartire il fischio è il colpevole.
+4. Premi il [[PFL]] di quel canale e abbassa il **[[GAIN]]** fino al led **0**, mai rosso.
+5. Allontana il microfono dalle casse e tieni il gelato attaccato alla bocca.
+6. Se fischia solo la spia, abbassa la manopola [[MON]] di quel canale (il [[BREAK]] qui non serve).
 :::
 
 ::: 2-4
@@ -112,14 +112,14 @@ Se fischia ancora, è fisica: microfono troppo vicino a una cassa, o cassa punta
 
 ## Il microfono si sente poco? Batterie {#microfono-poco-batterie L1}
 
-> riassunto 1: Ricorda: microfono aereo che si sente poco o va e viene = cambia le batterie.
+> riassunto 1: Ricorda: se un microfono aereo si sente poco o va e viene, cambia le batterie.
 > riassunto 2-4: Prima delle batterie, controlla distanza, mute sul microfono e antenne.
 
 ::: 1
-1. Microfono aereo? **Cambia le batterie** (anche se "dovrebbero essere buone").
-2. Il microfono è acceso? C'è il **mute sul corpo del microfono**?
-3. È **attaccato** alla bocca (se gelato)?
-4. A cavo: se il 48V serve (panoramico), il tasto **[[48V]]** è premuto?
+1. Se il microfono è aereo, **cambia le batterie** (anche se "dovrebbero essere buone").
+2. Controlla che il microfono sia acceso e che non sia premuto il **mute sul suo corpo**.
+3. Tieni il gelato **attaccato** alla bocca.
+4. Se è un panoramico a cavo, controlla che il tasto **[[48V]]** sia premuto.
 :::
 
 ::: 2-4
@@ -218,7 +218,7 @@ Il suono esce da una cassa sola, o a metà. Cause, dalla più semplice:
 3. **PAN.** Una manopola [[PAN]] girata tutta da un lato manda quel canale solo a una cassa. Tutte al centro (quando non serve diversamente).
 4. **Sorgente stereo con un solo jack.** Il cavo del computer ha due jack grandi, uno per lato: se ne hai attaccato uno solo, senti solo quel lato. Se invece hai una sorgente mono (un solo cavo) in un canale doppio, usa l'ingresso sinistro, quello con scritto L/MONO: così il segnale va da tutte e due le parti.
 5. **Il [[BAL]] sui canali stereo** non è al centro.
-6. **Assegnazioni.** Il canale va a un sub che è assegnato solo a un lato del main (vedi *Subcanali: cosa cliccare, palesemente*).
+6. **Assegnazioni.** Il canale va a un sub che è assegnato solo a un lato del main (capitolo 7, *Subcanali: cosa cliccare, palesemente*).
 7. **Il brano.** Certe vecchie registrazioni hanno degli strumenti solo da un lato (i Beatles ne sapevano qualcosa): prova un'altra canzone prima di smontare mezzo impianto.
 :::
 
@@ -258,7 +258,7 @@ Ogni soluzione è un modo di rompere una delle due condizioni: **meno amplificaz
 
 ::: fig larsen 4
 Didascalia: L'anello del larsen: il suono fa il giro e ogni volta torna più forte.
-Disegno: schema ad anello orizzontale. Da sinistra: microfono (con un cantante stilizzato), freccia verso un blocco "mixer" (canale, main), freccia verso un blocco "amplificatore + cassa", freccia curva tratteggiata "aria" che torna dalla cassa al microfono, chiudendo l'anello. Sopra ogni freccia un'etichetta con il guadagno (>1 evidenziato in rosso sulla freccia di ritorno). Piccola onda sinusoidale che cresce di ampiezza passando in giro. Zone in grigio chiaro: "tu controlli" (gain, EQ, posizioni) e "fisica" (aria, distanza).
+Disegno: Schema ad anello. Da sinistra: la voce con il microfono, freccia verso il mixer, freccia verso l'amplificatore, freccia verso la cassa. Dalla cassa una grande freccia tratteggiata torna al microfono con la scritta "l'aria riporta il suono al microfono", chiudendo l'anello. Sotto, un'onda che cresce di ampiezza con le scritte "a ogni giro il suono rientra un po' più forte" e "dopo pochi giri diventa il fischio". In alto la nota: se il giro amplifica più di 1, il suono si alimenta da solo.
 :::
 
 ::: 4
@@ -318,7 +318,7 @@ Il ronzio da massa è il problema più antipatico dell'audio: senza motivo appar
 
 ::: fig loop-terra 4
 Didascalia: Il loop di terra: la terra passa dal cavo audio.
-Disegno: due apparecchi (computer portatile con alimentatore e mixer) collegati a due prese diverse, ognuno con il filo di terra tratteggiato verde-giallo che va al quadro. In mezzo un cavo audio con la calza evidenziata. Una freccia rossa mostra la corrente di disturbo che percorre il cammino chiuso: terra del PC, calza del cavo, terra del mixer, quadro, terra del PC. Etichetta "differenza di tensione tra le due terre" e un simbolo di onda a 50 Hz che entra nel segnale audio.
+Disegno: In alto il portatile con alimentatore a sinistra e il mixer a destra, collegati da un cavo audio rosso (la calza collega le due masse). Dai due apparecchi scendono due fili di terra tratteggiati blu verso la barra "terra dell'impianto". Un anello arancione con frecce corre lungo la calza, giù nel filo di terra del mixer, lungo la barra di terra e su nel filo di terra del portatile: "la corrente di disturbo gira in tondo e passa nella calza". Sotto il cavo un'onda con "ronzio a 50 Hz nel segnale"; in basso la nota "tra le due prese c'è una piccola differenza di tensione".
 :::
 
 ::: 4
@@ -373,8 +373,8 @@ I punti di controllo, in ordine:
 6. **EQ e low cut**: manopole centrali? Low cut attivo toglie i bassi (dai 100 Hz in giù).
 7. **[[MUTE]]**: spento? E il cursore del canale?
 8. **[[PAN]] e assegnazioni**: il canale è assegnato al main? Se usi sub, il sub è assegnato al main?
-9. **Meter del main**: le lucine si muovono quando suona? Se sì, il segnale è nel main.
-10. **[[BREAK]]**: spento?
+9. **[[BREAK]]**: spento?
+10. **Meter del main**: le lucine si muovono quando suona? Se sì, il segnale è nel main.
 11. **Cursore [[MAIN MIX]]**: alzato? E l'EQ grafico: in bypass, non a livelli assurdi?
 12. **Uscite [[MAIN]] e cavi verso le casse**: connessioni, tipo di cavo, polarità.
 13. **Casse**: corrente, volume sulla cassa, accese per ultime.
@@ -386,7 +386,7 @@ Altro trucco: **il test con una sorgente diversa** e **lo scambio di cavi e cana
 
 ::: fig stadio-per-stadio 4
 Didascalia: La catena del segnale, con i punti dove controllare.
-Disegno: catena orizzontale di blocchi con frecce: sorgente → cavo → ingresso canale → GAIN (con PFL) → EQ/compressore → MUTE → cursore → PAN/assegnazioni → MAIN MIX (meter) → uscite MAIN → cavo → cassa. Sotto ogni blocco un numero (1-13, in ordine come nel testo) e una domanda breve ("c'è corrente?", "lucine?"). Il blocco GAIN e il blocco meter evidenziati con un'icona di lucine. Una freccia tratteggiata dal PFL verso un'icona "cuffie" per mostrare l'ascolto di controllo. Scala orizzontale con "dividi a metà" e una parentesi sul punto centrale.
+Disegno: Catena di 13 blocchi su due righe, con frecce nel verso del segnale e un numero in ogni blocco: sorgente, cavo, ingresso canale, GAIN (con le lucine), insert/compressore, EQ/low cut, MUTE e cursore; poi PAN/assegnazioni, BREAK, MAIN MIX meter (con le lucine), cursore MAIN MIX, uscite MAIN + cavo, cassa. Sotto ogni blocco una domanda breve. Dal punto tra EQ e cursore una freccia tratteggiata sale a un'icona di cuffie ("PFL: ascolti in cuffia prima del cursore"). In basso una scala da sorgente a cassa con un triangolo sul punto di mezzo: "dividi a metà".
 :::
 
 ## La tabella dei sintomi {#tabella-dei-sintomi L4}

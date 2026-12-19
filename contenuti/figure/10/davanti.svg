@@ -1,33 +1,41 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 470" data-wide="1" role="img" aria-label="Pianta del palco vista dall'alto, pubblico in basso: le casse stanno davanti al cantante e puntano verso il pubblico; il microfono cardioide ha il lato morto verso la spia. Sbagliato: una cassa dietro il cantante e una spia puntata dritta nel microfono." fill="none" stroke="var(--ink)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" font-family="inherit" font-size="12">
-<defs><marker id="davanti-a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M1 1L9 5L1 9z" fill="var(--sig)" stroke="none"/></marker><marker id="davanti-r" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M1 1L9 5L1 9z" fill="var(--r)" stroke="none"/></marker></defs>
-<rect x="120" y="20" width="480" height="290" rx="6" fill="var(--card)"/>
-<!-- casse davanti -->
-<rect x="130" y="262" width="56" height="40" rx="4" fill="var(--bg)"/><circle cx="158" cy="284" r="11"/>
-<rect x="534" y="262" width="56" height="40" rx="4" fill="var(--bg)"/><circle cx="562" cy="284" r="11"/>
-<path d="M135 304L90 400M182 304L215 400M538 304L505 400M585 304L630 400" stroke="var(--rule)" stroke-dasharray="5 5"/>
-<!-- cantante -->
-<circle cx="360" cy="140" r="10" fill="var(--bg)"/><path d="M342 176q18-30 36 0" fill="var(--bg)"/>
-<path d="M360 196C320 196 316 140 350 126C356 123 364 123 370 126C404 140 400 196 360 196Z" fill="var(--bg)" stroke="var(--sig)" stroke-width="2"/>
-<circle cx="360" cy="196" r="5" fill="var(--bg)"/>
-<path d="M360 201V214" stroke="var(--sig)" stroke-width="2" stroke-dasharray="3 4"/>
-<!-- spia giusta -->
-<path d="M335 262L342 232H378L385 262Z" fill="var(--bg)"/><circle cx="360" cy="250" r="7"/>
-<path d="M360 226V206" stroke="var(--sig)" stroke-width="2" marker-end="url(#davanti-a)"/>
-<!-- sbagliato -->
-<rect x="332" y="38" width="56" height="34" rx="4" fill="var(--bg)" stroke-dasharray="5 4"/><circle cx="360" cy="55" r="9" stroke-dasharray="3 3"/>
-<g stroke="var(--r)" stroke-width="3"><path d="M338 42L382 68M382 42L338 68"/>
-<path d="M216 168L236 188M236 168L216 188"/></g>
-<path d="M150 188L196 170L204 188L158 206Z" fill="var(--bg)" stroke-dasharray="5 4"/>
-<path d="M200 188H318" stroke="var(--r)" stroke-width="2" marker-end="url(#davanti-r)"/>
-<!-- pubblico -->
-<g stroke="var(--soft)"><circle cx="190" cy="424" r="7"/><path d="M178 450q12-18 24 0"/><circle cx="270" cy="424" r="7"/><path d="M258 450q12-18 24 0"/><circle cx="360" cy="424" r="7"/><path d="M348 450q12-18 24 0"/><circle cx="450" cy="424" r="7"/><path d="M438 450q12-18 24 0"/><circle cx="530" cy="424" r="7"/><path d="M518 450q12-18 24 0"/></g>
-<g fill="var(--ink)" stroke="none">
-<text x="158" y="256" text-anchor="middle">cassa L</text><text x="562" y="256" text-anchor="middle">cassa R</text>
-<text x="414" y="170">microfono cardioide</text><text x="414" y="186" font-size="11" fill="var(--soft)">sente davanti alla bocca</text>
-<text x="372" y="222" font-size="11">lato morto</text>
-<text x="396" y="252">spia: nel lato morto</text>
-<text x="414" y="140">cantante</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 425" data-wide="1" role="img" aria-label="Pianta del palco vista dall'alto, pubblico in basso. Le due casse del pubblico stanno sul bordo anteriore del palco, davanti ai microfoni, e puntano verso la sala. Il cantante sta in mezzo e il microfono sente davanti alla bocca e poco dietro. La spia sta davanti al cantante, puntata verso di lui, dove il microfono sente meno. Posizioni sbagliate: una cassa dietro al cantante e una spia di lato puntata nel microfono." font-family="inherit" font-size="13" fill="none" stroke="none" stroke-linecap="round" stroke-linejoin="round">
+<defs><marker id="davanti-a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M1 1L9 5L1 9z" fill="var(--sig)" stroke="none"/></marker>
+<marker id="davanti-b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M1 1L9 5L1 9z" fill="var(--acc)" stroke="none"/></marker></defs>
+<rect x="60" y="14" width="600" height="262" rx="8" fill="var(--card)" stroke="var(--ink)" stroke-width="1.6"/>
+<text x="76" y="36" fill="var(--soft)" font-size="12">palco (visto dall'alto)</text>
+<g stroke="var(--rule)" stroke-width="1.6" stroke-dasharray="6 5"><path d="M110 276L50 352M200 276L215 352M520 276L505 352M610 276L670 352"/></g>
+<g stroke="var(--ink)" stroke-width="1.6" fill="var(--bg)">
+<rect x="110" y="244" width="90" height="32" rx="4"/><rect x="520" y="244" width="90" height="32" rx="4"/>
+<circle cx="155" cy="260" r="9"/><circle cx="565" cy="260" r="9"/>
 </g>
-<g fill="var(--r)" stroke="none"><text x="396" y="60">sbagliato: cassa dietro</text><text x="130" y="140">sbagliato: spia</text><text x="130" y="156">puntata nel microfono</text></g>
-<g fill="var(--soft)" stroke="none"><text x="360" y="12" text-anchor="middle">palco</text><text x="360" y="468" text-anchor="middle">pubblico</text></g>
+<path d="M360 150C324 156 296 106 322 80C340 60 380 60 398 80C424 106 396 156 360 150Z" fill="none" stroke="var(--soft)" stroke-width="1.6"/>
+<g stroke="var(--ink)" stroke-width="1.6">
+<circle cx="360" cy="104" r="14" fill="var(--card)"/>
+<circle cx="360" cy="146" r="5" fill="var(--ink)"/>
+<path d="M334 184h52l-8 28h-36z" fill="var(--card)"/>
+<circle cx="360" cy="198" r="7" fill="var(--bg)"/>
+</g>
+<g fill="var(--ink)" text-anchor="middle"><text x="155" y="304">cassa L</text><text x="565" y="304">cassa R</text></g>
+<g fill="var(--ink)">
+<text x="420" y="90" font-weight="bold">cantante con il microfono</text>
+<text x="420" y="108" fill="var(--soft)" font-size="12">il microfono sente dentro la linea</text>
+<text x="420" y="124" fill="var(--soft)" font-size="12">tonda, davanti alla bocca</text>
+<text x="420" y="198" font-weight="bold">spia: davanti al cantante</text>
+<text x="420" y="216" fill="var(--soft)" font-size="12">dove il microfono sente meno</text>
+</g>
+<path d="M360 182V160" stroke="var(--sig)" stroke-width="2" fill="none" marker-end="url(#davanti-a)"/>
+<g stroke="var(--acc)" stroke-width="2" fill="none">
+<rect x="120" y="126" width="56" height="28" rx="4" stroke-dasharray="5 4" fill="var(--bg)"/>
+<path d="M180 140H312" marker-end="url(#davanti-b)" stroke-dasharray="5 4"/>
+<path d="M236 128l18 24M254 128l-18 24"/>
+<rect x="330" y="20" width="60" height="26" rx="4" stroke-dasharray="5 4" fill="var(--bg)"/>
+<path d="M360 50V66" marker-end="url(#davanti-b)" stroke-dasharray="5 4"/>
+<path d="M345 24l30 18M375 24l-30 18"/>
+</g>
+<g fill="var(--acc)" font-size="12" font-weight="bold">
+<text x="76" y="178">sbagliato: spia di lato,</text><text x="76" y="194">puntata nel microfono</text>
+<text x="402" y="38">sbagliato: cassa dietro al cantante</text>
+</g>
+<g stroke="var(--soft)" stroke-width="1.6"><circle cx="120" cy="378" r="8"/><path d="M106 402a14 12 0 0 1 28 0"/><circle cx="220" cy="378" r="8"/><path d="M206 402a14 12 0 0 1 28 0"/><circle cx="320" cy="378" r="8"/><path d="M306 402a14 12 0 0 1 28 0"/><circle cx="420" cy="378" r="8"/><path d="M406 402a14 12 0 0 1 28 0"/><circle cx="520" cy="378" r="8"/><path d="M506 402a14 12 0 0 1 28 0"/><circle cx="620" cy="378" r="8"/><path d="M606 402a14 12 0 0 1 28 0"/></g>
+<text x="360" y="420" text-anchor="middle" fill="var(--soft)">pubblico</text>
 </svg>

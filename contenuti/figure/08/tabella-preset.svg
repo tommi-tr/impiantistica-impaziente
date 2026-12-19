@@ -92,10 +92,10 @@
 <text x="24" y="324">Chorus</text><text x="201" y="324">Chorus + Reverb</text><text x="378" y="324">Doubler</text><text x="555" y="324">Echo</text>
 <text x="24" y="456">DLY 1 Fast</text><text x="201" y="456">DLY 2 Med</text><text x="378" y="456">DLY 3 Slow</text><text x="555" y="456">Pan Delay</text>
 </g>
-<g fill="var(--soft)" font-size="11">
-<text x="168" y="124" text-anchor="end">riverbero</text><text x="345" y="124" text-anchor="end">riverbero</text><text x="522" y="124" text-anchor="end">riverbero</text><text x="699" y="124" text-anchor="end">riverbero</text>
-<text x="168" y="256" text-anchor="end">riverbero</text><text x="345" y="256" text-anchor="end">riverbero</text><text x="522" y="256" text-anchor="end">riverbero</text><text x="699" y="256" text-anchor="end">riverbero</text>
-<text x="168" y="388" text-anchor="end">chorus</text><text x="345" y="388" text-anchor="end">chorus</text><text x="522" y="388" text-anchor="end">doubler</text><text x="699" y="388" text-anchor="end">echo</text>
-<text x="168" y="520" text-anchor="end">delay</text><text x="345" y="520" text-anchor="end">delay</text><text x="522" y="520" text-anchor="end">delay</text><text x="699" y="520" text-anchor="end">delay</text>
+<g fill="var(--soft)" font-size="12">
+<text x="168" y="40" text-anchor="end">riverbero</text><text x="345" y="40" text-anchor="end">riverbero</text><text x="522" y="40" text-anchor="end">riverbero</text><text x="699" y="40" text-anchor="end">riverbero</text>
+<text x="168" y="172" text-anchor="end">riverbero</text><text x="345" y="172" text-anchor="end">riverbero</text><text x="522" y="172" text-anchor="end">riverbero</text><text x="699" y="172" text-anchor="end">riverbero</text>
+<text x="168" y="304" text-anchor="end">chorus</text><text x="345" y="304" text-anchor="end">chorus</text><text x="522" y="304" text-anchor="end">doubler</text><text x="699" y="304" text-anchor="end">echo</text>
+<text x="168" y="436" text-anchor="end">delay</text><text x="345" y="436" text-anchor="end">delay</text><text x="522" y="436" text-anchor="end">delay</text><text x="699" y="436" text-anchor="end">delay</text>
 </g>
 </svg>

@@ -26,12 +26,12 @@ Il segnale fa sempre questo viaggio:
 :::
 
 ::: 2-4
-Il mixer è il nucleo di un impianto audio e probabilmente il pezzo più difficile da capire. In questa mappa vediamo giusto le cose da toccare per far funzionare tutto in fretta. In generale, la base è:
+Il mixer è il nucleo di un impianto audio e probabilmente il pezzo più difficile da capire. In questa mappa vediamo giusto le cose da toccare per far funzionare tutto in fretta. In generale, la base è questa:
 
-1. Ogni segnale audio entra in un **canale** del mixer (capitolo 6, *Il canale*);
-2. I segnali vengono **modificati** (gain, EQ, volume: ci giochiamo un po');
-3. Tutti i segnali vengono uniti nel **main** (capitolo 7, *La sezione master*);
-4. Il main esce dal mixer e va alle **casse** (capitolo 10, *Casse e spie*).
+1. ogni segnale audio entra in un **canale** del mixer (capitolo 6, *Il canale*);
+2. i segnali vengono **modificati** (gain, EQ, volume: ci giochiamo un po');
+3. tutti i segnali vengono uniti nel **main** (capitolo 7, *La sezione master*);
+4. il main esce dal mixer e va alle **casse** (capitolo 10, *Casse e spie*).
 
 Quattro passi, sempre gli stessi, che il mixer sia piccolo o grande, analogico o digitale. Se ti perdi, torna qui e chiediti: "In quale dei quattro passi sono?".
 :::
@@ -42,7 +42,7 @@ Questi quattro passi sono la versione "mixer" del viaggio sorgente, mixer, casse
 
 ::: fig quattro-passi 1-4
 Didascalia: I quattro passi: canale, modifiche, main, casse.
-Disegno: schema orizzontale a quattro blocchi collegati da frecce che indicano il verso del segnale. Blocco 1 "CANALE" (con tre piccole frecce in ingresso dall'alto, etichettate "microfono", "strumento", "computer"). Blocco 2 "MODIFICHE" (icona di una manopola, sotto la scritta "gain, EQ, volume"). Blocco 3 "MAIN" (le frecce di tutti i canali convergono qui, etichetta "tutto insieme"). Blocco 4 "CASSE" (icona di cassa). Numeri 1-4 cerchiati sopra i blocchi. Stile pulito, linee spesse, un solo colore per le frecce del segnale.
+Disegno: schema orizzontale a quattro blocchi collegati da frecce che indicano il verso del segnale. Blocco 1 "CANALE" ("uno per sorgente", con tre frecce in ingresso dall'alto, etichettate "microfono", "strumento", "computer"). Blocco 2 "MODIFICHE" (icona di una manopola, sotto la scritta "gain, EQ, volume"). Blocco 3 "MAIN" ("tutto insieme", con le frecce di tutti i canali che arrivano dall'alto: "tutti i canali"). Blocco 4 "CASSE" (icona di due casse). Numeri 1-4 cerchiati sotto i blocchi.
 :::
 
 ## Canali a sinistra, master a destra {#canali-sinistra-master-destra L1}
@@ -51,8 +51,8 @@ Disegno: schema orizzontale a quattro blocchi collegati da frecce che indicano i
 > riassunto 2-4: Il mixer ha due grandi zone: i canali a sinistra, dove modifichi gli ingressi, e la sezione master a destra, dove controlli ciò che esce.
 
 ::: 1
-- **Sinistra:** le strisce dei canali. Una striscia per sorgente.
-- **Destra:** la sezione master. Il volume generale, il tasto [[BREAK]], le spie.
+- A **sinistra** trovi le strisce dei canali: una striscia per ogni sorgente.
+- A **destra** trovi la sezione master: il volume generale, il tasto [[BREAK]], le spie.
 :::
 
 ::: 2-4
@@ -77,7 +77,7 @@ La mappa completa, zona per zona (i numeri del manuale sono nella tabella di *Il
 
 ::: fig mappa-mixer 1-4
 Didascalia: Le due metà del mixer: canali a sinistra, master a destra.
-Disegno: vista dall'alto del mixer da 22 canali, semplificata (non una foto). Il pannello è diviso da una linea tratteggiata verticale. Zona sinistra colorata di azzurro e titolata "CANALI (1-22)", con le strisce disegnate come rettangoli verticali stretti, i numeri 1-22 in cima e in fondo. Zona destra colorata di arancione e titolata "MASTER", con dentro i blocchi: equalizzatore grafico, meter, effetti, [[BREAK]], cursore MAIN MIX. Frecce sottili: "il segnale va da sinistra a destra". Si ispira al pannello superiore a pag. 9 del manuale ufficiale.
+Disegno: vista dall'alto del mixer da 22 canali, semplificata (non una foto). Il pannello è diviso da una linea tratteggiata verticale. Zona sinistra titolata "CANALI (1-22)", con le strisce disegnate come rettangoli verticali stretti (14 mono e 4 doppie), i numeri in cima e in fondo. Zona destra titolata "MASTER", con dentro i blocchi: equalizzatore grafico, meter, effetti, BREAK, cursore MAIN MIX. Sotto una freccia: "ogni canale scende lungo la sua striscia, poi tutti confluiscono nel master". Si ispira al pannello superiore a pag. 9 del manuale ufficiale.
 :::
 
 ## Corrente e accensione: dietro {#corrente-accensione L1}
@@ -86,9 +86,9 @@ Disegno: vista dall'alto del mixer da 22 canali, semplificata (non una foto). Il
 > riassunto 2-4: La presa della corrente e l'interruttore di accensione sono sul retro. Ricordati l'ordine: prima accendi il mixer, poi le casse.
 
 ::: 1
-1. Cavo di alimentazione **dietro**, nella presa del mixer.
-2. Interruttore **dietro**: accendi.
-3. Prima il mixer, poi le casse.
+1. Infila il cavo di alimentazione **dietro**, nella presa del mixer.
+2. Accendi con l'interruttore **dietro**.
+3. Accendi prima il mixer, poi le casse.
 :::
 
 ::: 2-4
@@ -112,12 +112,12 @@ Non togliere mai il polo di terra dalla spina (niente adattatori che lo saltano)
 
 ::: 1
 Prima di accendere, su ogni canale:
-1. Manopole [[EQ]] (alti, medi, bassi): **a metà**.
-2. [[PAN]]: **al centro**.
-3. [[FX]]: **al minimo**.
-4. [[MON]]: **a metà** (segno centrale).
-5. Tutti i cursori: **in basso**.
-6. Tutti i tasti: **non premuti** (il tasto [[L-R]] lo premi dopo, sui canali che usi).
+1. Porta le manopole [[EQ]] (alti, medi, bassi) **a metà**.
+2. Porta il [[PAN]] **al centro**.
+3. Porta la manopola [[FX]] **al minimo**.
+4. Porta le manopole [[MON]] **a metà** (sul segno centrale).
+5. Abbassa **tutti i cursori**.
+6. Lascia **tutti i tasti non premuti** (il tasto [[MAIN MIX]] lo premi dopo, sui canali che usi).
 :::
 
 ::: 2-4
@@ -126,7 +126,7 @@ Per fare le cose minime essenziali bene:
 - lascia **al minimo** la manopola [[FX]] (tutta a sinistra);
 - lascia **a metà** le manopole [[MON]], cioè sul segno centrale: è la posizione "né più né meno", il guadagno unitario;
 - lascia **a metà** la manopola [[PAN]] (anche qui, lo scatto al centro);
-- tutti i cursori **in basso** e i tasti non premuti (il tasto [[L-R]] accanto al cursore lo premi poi sui canali che usi, se no quel canale non arriva alle casse).
+- tutti i cursori **in basso** e i tasti non premuti (il tasto [[MAIN MIX]] accanto al cursore lo premi poi sui canali che usi, se no quel canale non arriva alle casse).
 
 Perché in basso? Perché mentre colleghi cavi e accendi cose non vuoi che parta un rumore improvviso nelle casse. Si alza tutto dopo, con calma, un canale alla volta.
 
@@ -194,7 +194,7 @@ Sulle strisce stereo non c'è l'insert né il compressore; il pan si chiama **BA
 
 ::: fig canali-doppi 2-4
 Didascalia: Canali singoli e canali doppi.
-Disegno: a sinistra una striscia mono (canale 5) con due buchi in alto (cannon e jack) e un singolo cursore; a destra la striscia doppia 21/22 con in alto due jack affiancati etichettati "21 (L)" e "22 (R)", un solo cursore. Sotto, un cavo dal computer con jack piccolo da un lato e due jack grandi (rosso e bianco) verso le due prese della striscia. Evidenziare con un cerchio: "due canali, una striscia".
+Disegno: a sinistra una striscia mono (canale 5) con cannon, jack e un singolo cursore; a destra la striscia doppia 21/22 con in alto due jack affiancati etichettati "21 (L/mono)" e "22 (R)" e un solo cursore. Sopra, un computer con un cavo che da un jack piccolo si divide in due jack grandi (L e R), con frecce verso le due prese della striscia. Evidenziare con un riquadro tratteggiato: "due canali, una striscia".
 :::
 
 ## Le prese sopra e dietro {#prese-sopra-dietro L3}
@@ -229,8 +229,8 @@ Occhio se consulti il manuale: descrive cinque modelli insieme, e alcune prese c
 :::
 
 ::: fig prese 3-4
-Didascalia: Dove stanno le prese: sopra i canali, sul master, dietro.
-Disegno: tre viste affiancate del mixer. (1) Vista frontale in alto con le strisce dei canali e un cerchio rosso sulle prese in cima ("ingressi: cannon, jack, insert"). (2) Vista dall'alto della zona master con cerchi su MAIN L/R (cannon), 48V, cuffie. (3) Vista dal retro con cerchi su alimentazione, interruttore, USB, Tape RCA, FX Send, Mon Send, Sub Out. Numeri e leggenda. Si ispira ai disegni "Rear Panel Features" e "Front Panel Features" (pag. 6-9 del manuale).
+Didascalia: Dove stanno le prese: sopra i canali, sopra nel master, dietro.
+Disegno: tre zone del mixer. (1) In alto a sinistra: sette strisce canale viste dall'alto, con evidenziate le prese in cima ("cannon, jack, insert"). (2) La zona master in alto a destra, con tutte le sue prese etichettate: MAIN L/R (cannon maschio), 48V, cuffie, CR OUT, MON SEND 1/2, FX SEND, pedale FX, STEREO RETURN, SUB OUT 1-4, TAPE (RCA, IN e OUT). (3) Il retro, con solo alimentazione, interruttore e USB. Si ispira ai disegni "Rear Panel Features" e "Front Panel Features" (pag. 6-9 del manuale).
 :::
 
 ## Il manuale ufficiale e come leggerlo {#manuale-ufficiale L3}
@@ -257,11 +257,12 @@ I numeri del manuale che usiamo più spesso (per il ProFX22v2):
 |---|---|---|
 | 1-2 | Alimentazione e interruttore | dietro |
 | 3 | USB in/out | dietro |
-| 4 | Main L/R XLR | pannello, a destra |
+| 4 | Main L/R XLR (sul 22 è il 32, vedi sotto) | dietro, solo modelli 8 e 12 |
 | 5 | Ingressi microfono | canale |
 | 7-8 | Ingressi linea mono e stereo | canale |
 | 9 | Insert | canale (1-10) |
 | 10 | Gain | canale |
+| 6, 11 | Line / Hi-Z e led Level Set | solo modelli 8 e 12, sul 22 non ci sono |
 | 12 | Low cut | canale |
 | 13-17 | EQ | canale |
 | 18-19 | Aux Mon e Aux FX | canale |
@@ -269,11 +270,11 @@ I numeri del manuale che usiamo più spesso (per il ProFX22v2):
 | 22-25 | Mute, assign, PFL, cursore | canale |
 | 26 | Compressore | canali 11-14 |
 | 27 | Switch USB | canale 21/22 |
-| 28-36 | Mon Send, FX Send, pedale, Stereo Return, Main Out jack, CR Out, Sub Out, cuffie, Tape | prese del master |
+| 28-36 | Mon Send, FX Send, pedale, Stereo Return, Main Out L/R (XLR e jack), CR Out, Sub Out, cuffie, Tape | prese del master |
 | 37-43 | 48V, EQ grafico, meter, Rude Solo | master |
 | 44-50 | Aux master, return e effetti interni | master |
-| 51-52 | Mute e OL dei return stereo, livello USB | master |
-| 54-62 | USB Out, 2-track return, Break, CR/Phones, assegnazioni e cursori sub, Main Mix | master |
+| 51-53 | Mute e OL dei return stereo, livello USB, USB Thru | solo modelli 8 e 12, sul 22 non ci sono |
+| 54-62 | USB Out, 2-track return, Break, CR/Phones, assegnazioni e cursori sub, Main Mix (il 57 è dei modelli 8 e 12) | master |
 
 Il manuale è in inglese: ogni parola che trovi in questa guida scritta come tasto (per esempio [[MUTE]], [[GAIN]], [[PFL]]) è la scritta che trovi anche sul mixer.
 :::
@@ -302,7 +303,7 @@ Prendiamo un canale mono (1-14) e seguiamo un segnale microfonico:
 9. **Cursore del canale.** Ultimo controllo di volume.
 10. **Derivazione per gli effetti ([[FX]]).** Le mandate effetti sono "post-fader": prelevate **dopo** il cursore.
 11. **[[PAN]].** Distribuisce il segnale tra sinistra e destra.
-12. **Assegnazioni** ([[L-R]], 1-2, 3-4). Interruttori che decidono dove va il canale: main o sub.
+12. **Assegnazioni** ([[MAIN MIX]], 1-2, 3-4). Interruttori che decidono dove va il canale: main o sub.
 13. **Somma (bus) L e R.** Tutti i canali assegnati si sommano su un'unica coppia di fili, sinistra e destra.
 14. **[[BREAK]], EQ grafico** (se assegnato al main), **cursore [[MAIN MIX]]**, **meter**.
 15. **Uscite:** main XLR e jack, uscite Tape, USB.
@@ -325,7 +326,7 @@ Ordine elettrico e ordine sul pannello non coincidono del tutto (sul pannello le
 
 ::: fig schema-blocchi 4
 Didascalia: Schema a blocchi semplificato di un canale mono e del master.
-Disegno: ridisegno semplificato, in orizzontale, dello schema a blocchi di pag. 33 del manuale ("ProFX16v2 and ProFX22v2 Block Diagram"). Catena principale: ingresso (XLR + jack) → preamp con GAIN → LOW CUT → INSERT/COMP → EQ 3 bande → [PUNTO PFL] → MUTE → CURSORE → PAN → ASSIGN → somma L/R → EQ GRAFICO → CURSORE MAIN → uscite. Derivazioni: dopo l'EQ ma prima del MUTE esce la mandata MON (etichetta "PRE-fader"), dopo il cursore esce la mandata FX ("POST-fader"); le due mandate vanno ai rispettivi bus e ai master. Mostrare il bus effetti interno che rientra nel main. Colori: catena principale in blu, mandate in verde. Un cerchio rosso nel punto "OL LED" e uno viola nel punto "PFL".
+Disegno: ridisegno semplificato, su due righe, dello schema a blocchi di pag. 33 del manuale ("ProFX16v2 and ProFX22v2 Block Diagram"). Catena principale: ingresso (XLR + jack) → GAIN → LOW CUT → INSERT/COMPRESSORE → EQ 3 bande → MUTE → CURSORE → PAN → ASSIGN (main, sub) → somma L/R → EQ GRAFICO → CURSORE MAIN → uscite. Derivazioni: dopo l'EQ ma prima del MUTE esce il PFL (verso cuffie e meter); dopo il MUTE ma prima del cursore esce la mandata MON ("pre-fader"); dopo il cursore esce la mandata FX ("post-fader"), che va al bus FX e agli effetti interni, i quali rientrano nella somma L/R. Il led OL sul blocco EQ. Il punto BREAK tra la somma L/R e l'EQ grafico. Il segnale in colore pieno, le mandate tratteggiate.
 :::
 
 ## Pre e post: prima o dopo il cursore {#pre-e-post L4}
@@ -350,7 +351,7 @@ Nel mixer di riferimento:
 Il cantante è nel canale 11. Il cursore è basso perché in sala si sente troppo, ma nella spia (MON 1) il cantante vuole sentirsi bene. Nessun problema: la spia è pre-fader, quindi il cursore basso non la tocca. Il riverbero sulla voce, invece, scende insieme al cursore (post-fader), ed è esattamente quello che vuoi: niente voce piccola piccola immersa in una cattedrale di riverbero.
 
 ### E il mute?
-Sul mixer a 22 canali il [[MUTE]] interviene **prima** delle mandate: se premi il mute su un canale, silenzi anche le sue mandate MON e FX (sia pre che post). Sui modelli piccoli (8 e 12) invece le mandate MON restano attive anche con il mute premuto. Il manuale qui si contraddice un po' (in un punto dice che il mute non tocca le spie, due righe dopo specifica che sui modelli grandi sì): fa fede la seconda. Il [[BREAK]], invece, le spie non le tocca mai.
+Sul mixer a 22 canali il [[MUTE]] interviene **prima** delle mandate: se premi il mute su un canale, silenzi anche le sue mandate MON e FX (sia pre che post). Sui modelli piccoli (8 e 12) invece le mandate MON restano attive anche con il mute premuto. Il manuale qui si contraddice un po': nella sezione delle mandate Aux Mon dice che il mute non tocca le spie, in quella del Mute specifica che sui modelli grandi silenzia tutte le mandate, pre e post. Fa fede la seconda. Il [[BREAK]], invece, le spie non le tocca mai.
 
 ### Trabocchetto con il PFL
 Il PFL è pre-fader: se hai abbassato molto un cursore, il PFL ti mostra comunque il livello "come se il cursore fosse a U". È proprio questo che serve per il gain, ma può creare sorprese: il canale sembra "forte" nelle cuffie e nei meter, ma in sala non si sente niente perché il cursore è basso.
@@ -358,7 +359,7 @@ Il PFL è pre-fader: se hai abbassato molto un cursore, il PFL ti mostra comunqu
 
 ::: fig pre-post 4
 Didascalia: Dove escono le mandate: prima o dopo il cursore.
-Disegno: striscia verticale di un canale ridotta ai soli stadi (GAIN, EQ, MUTE, CURSORE, PAN) in colonna, con frecce laterali. A sinistra, una freccia verde che parte dopo l'EQ (prima del cursore) etichettata "MON 1/2: PRE-fader → spie". A destra, una freccia arancione che parte dopo il cursore etichettata "FX: POST-fader → effetti". Un'altra freccia viola che parte prima del cursore, dopo l'EQ, etichettata "PFL: pre-fader → cuffie e meter". In basso la freccia principale verso il main.
+Disegno: striscia verticale di un canale ridotta ai soli stadi (GAIN, EQ, MUTE, CURSORE, PAN) in colonna, con frecce laterali. A destra, dopo l'EQ e prima del MUTE, una freccia tratteggiata "PFL, pre-fader, cuffie e meter". A sinistra, dopo il MUTE e prima del cursore, una freccia tratteggiata "MON 1/2, PRE-fader, spie". A destra, dopo il cursore, una freccia tratteggiata "FX, POST-fader, effetti". In basso la freccia principale verso il MAIN.
 :::
 
 ## Analogico e digitale: cosa cambia {#analogico-e-digitale L4}

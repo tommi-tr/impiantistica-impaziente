@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 250" data-wide="1" role="img" aria-label="Tre oggetti: prolunga su avvolgicavo, ciabatta a sei prese con interruttore luminoso, blocchetto multiplo da infilare in una presa a muro. Sotto ciascuno: limite di corrente, leggi la targhetta." font-family="inherit" font-size="13" stroke-linecap="round" stroke-linejoin="round">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 240" data-wide="1" role="img" aria-label="Tre oggetti: prolunga su avvolgicavo, ciabatta a sei prese con interruttore luminoso, blocchetto multiplo da infilare in una presa a muro. In basso una nota: ognuna ha un limite di corrente, da leggere sulla targhetta." font-family="inherit" font-size="13" stroke-linecap="round" stroke-linejoin="round">
 <g fill="var(--card)" stroke="var(--ink)" stroke-width="1.6"><circle cx="110" cy="92" r="48"/><circle cx="110" cy="92" r="38" fill="none"/><circle cx="110" cy="92" r="28" fill="none"/><circle cx="110" cy="92" r="12" fill="var(--bg)"/></g>
 <g fill="none" stroke="var(--ink)" stroke-width="1.6"><path d="M78 52Q110 14 142 52"/><path d="M70 142H150"/><path d="M110 80V104M98 92H122"/></g>
 <path d="M150 112Q184 120 196 142" fill="none" stroke="var(--pow)" stroke-width="2"/>
@@ -27,11 +27,6 @@
 <g fill="var(--bg)" stroke="var(--ink)" stroke-width="1.6"><rect x="592" y="60" width="22" height="24" rx="4"/><rect x="626" y="60" width="22" height="24" rx="4"/><rect x="609" y="96" width="22" height="24" rx="4"/></g>
 <g fill="var(--ink)" stroke="none"><circle cx="598" cy="72" r="2"/><circle cx="608" cy="72" r="2"/><circle cx="632" cy="72" r="2"/><circle cx="642" cy="72" r="2"/><circle cx="615" cy="108" r="2"/><circle cx="625" cy="108" r="2"/></g>
 <g fill="var(--ink)" stroke="none" text-anchor="middle" font-weight="bold"><text x="110" y="172">prolunga</text><text x="390" y="172">ciabatta</text><text x="620" y="172">multipla</text></g>
-<text x="620" y="190" fill="var(--soft)" font-size="11" text-anchor="middle">(sulla presa a muro)</text>
-<rect x="15" y="198" width="190" height="42" rx="6" fill="none" stroke="var(--soft)" stroke-width="1.6" stroke-dasharray="5 4"/>
-<g fill="var(--ink)" stroke="none" text-anchor="middle" font-size="12"><text x="110" y="215">limite di corrente:</text><text x="110" y="231">leggi la targhetta</text></g>
-<rect x="295" y="198" width="190" height="42" rx="6" fill="none" stroke="var(--soft)" stroke-width="1.6" stroke-dasharray="5 4"/>
-<g fill="var(--ink)" stroke="none" text-anchor="middle" font-size="12"><text x="390" y="215">limite di corrente:</text><text x="390" y="231">leggi la targhetta</text></g>
-<rect x="525" y="198" width="190" height="42" rx="6" fill="none" stroke="var(--soft)" stroke-width="1.6" stroke-dasharray="5 4"/>
-<g fill="var(--ink)" stroke="none" text-anchor="middle" font-size="12"><text x="620" y="215">limite di corrente:</text><text x="620" y="231">leggi la targhetta</text></g>
+<text x="620" y="190" fill="var(--soft)" font-size="12" text-anchor="middle">(si infila nella presa a muro)</text>
+<text x="360" y="226" fill="var(--ink)" font-size="13" text-anchor="middle">Ognuna ha un limite di corrente: leggilo sulla targhetta.</text>
 </svg>

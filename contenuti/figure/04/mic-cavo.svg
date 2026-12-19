@@ -1,33 +1,26 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 470" role="img" aria-label="Microfono a mano con base cannon maschio; il cavo cannon-cannon ha un capo femmina sul microfono e un capo maschio che entra nella presa cannon in alto del canale del mixer">
 <defs><marker id="mic-cavo-a" markerWidth="9" markerHeight="9" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L8,4 L0,8 Z" fill="var(--sig)" stroke="none"/></marker></defs>
 <g fill="none" stroke="var(--ink)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
-<circle cx="80" cy="38" r="17" fill="var(--bg)"/>
-<path d="M69 27 L91 49 M69 38 H91 M80 27 V49 M69 49 L91 27" stroke="var(--rule)" stroke-width="1"/>
-<path d="M66 52 L72 142 H88 L94 52" fill="var(--card)"/>
-<path d="M67 64 H93"/>
-<rect x="68" y="142" width="24" height="18" fill="var(--card)"/>
-<path d="M74 160 V170 M80 160 V170 M86 160 V170"/>
-<rect x="64" y="166" width="32" height="30" rx="4" fill="var(--card)" stroke="var(--acc)" stroke-width="2.4"/>
-<path d="M80 196 C80 270 55 335 100 335" stroke="var(--sig)" stroke-width="2" marker-end="url(#mic-cavo-a)"/>
-<rect x="100" y="326" width="38" height="18" rx="3" fill="var(--card)"/>
-<path d="M138 331 H146 M138 339 H146"/>
-<path d="M146 335 H157" stroke="var(--sig)" stroke-width="2" marker-end="url(#mic-cavo-a)"/>
-<rect x="40" y="290" width="240" height="170" rx="6" fill="var(--card)"/>
-<circle cx="182" cy="335" r="22" fill="var(--bg)" stroke="var(--acc)" stroke-width="3"/>
-<circle cx="182" cy="335" r="3"/><circle cx="173" cy="342" r="3"/><circle cx="191" cy="342" r="3"/>
-<circle cx="182" cy="385" r="12" fill="var(--bg)"/><circle cx="182" cy="385" r="4"/>
-<circle cx="182" cy="425" r="12" fill="var(--bg)"/><circle cx="182" cy="425" r="4"/>
-</g>
-<g font-family="inherit" font-size="12" fill="var(--ink)" stroke="none">
-<text x="108" y="45">microfono</text>
-<text x="108" y="64" font-size="11" fill="var(--soft)">dinamico</text>
-<text x="104" y="186" fill="var(--acc)">femmina</text>
-<text x="100" y="212" font-size="11" fill="var(--soft)">cavo cannon-cannon</text>
-<text x="119" y="318" text-anchor="middle" fill="var(--acc)">maschio</text>
-<text x="52" y="310" font-size="11" fill="var(--soft)">canale</text>
-<text x="212" y="332">cannon</text>
-<text x="212" y="347" font-size="11" fill="var(--soft)">(in alto)</text>
-<text x="204" y="389" font-size="11" fill="var(--soft)">jack</text>
-<text x="204" y="429" font-size="11" fill="var(--soft)">insert</text>
+<rect x="40" y="300" width="240" height="150" rx="6" fill="var(--card)"/>
+<circle cx="80" cy="37" r="17" fill="var(--bg)"/><path d="M69 26 L91 48 M69 48 L91 26 M63 37 H97 M80 20 V54" stroke="var(--rule)" stroke-width="1"/><path d="M66 52 L72 142 H88 L94 52" fill="var(--card)"/><path d="M67 64 H93"/>
+<rect x="68" y="146" width="24" height="16" fill="var(--card)"/>
+<path d="M74 162 V172 M80 162 V172 M86 162 V172" stroke-width="2"/>
+<rect x="64" y="170" width="32" height="30" rx="4" fill="var(--card)" stroke="var(--acc)" stroke-width="2.4"/>
+<path d="M80 200 C80 240 160 215 160 250" stroke="var(--sig)" stroke-width="2" marker-end="url(#mic-cavo-a)"/>
+<circle cx="160" cy="352" r="24" fill="var(--bg)" stroke="var(--acc)" stroke-width="3"/><circle cx="160" cy="343.273" r="3.27273"/><circle cx="151.273" cy="358.545" r="3.27273"/><circle cx="168.727" cy="358.545" r="3.27273"/>
+<rect x="146" y="256" width="28" height="42" rx="4" fill="var(--card)" stroke="var(--acc)" stroke-width="2.4"/>
+<path d="M154 298 V312 M160 298 V312 M166 298 V312" stroke-width="2"/>
+<circle cx="160" cy="395" r="12" fill="var(--bg)"/><circle cx="160" cy="395" r="4"/><circle cx="160" cy="432" r="12" fill="var(--bg)"/><circle cx="160" cy="432" r="4"/>
+<text x="108" y="76" font-family="inherit" font-size="12" fill="var(--ink)" stroke="none">microfono</text>
+<text x="108" y="92" font-family="inherit" font-size="11" fill="var(--soft)" stroke="none">dinamico</text>
+<text x="104" y="191" font-family="inherit" font-size="12" fill="var(--acc)" stroke="none">capo femmina</text>
+<text x="104" y="206" font-family="inherit" font-size="11" fill="var(--soft)" stroke="none">(sul microfono)</text>
+<text x="184" y="274" font-family="inherit" font-size="12" fill="var(--acc)" stroke="none">capo maschio</text>
+<text x="184" y="289" font-family="inherit" font-size="11" fill="var(--soft)" stroke="none">(nel mixer)</text>
+<text x="52" y="320" font-family="inherit" font-size="11" fill="var(--soft)" stroke="none">canale</text>
+<text x="196" y="348" font-family="inherit" font-size="12" fill="var(--ink)" stroke="none">cannon</text>
+<text x="196" y="363" font-family="inherit" font-size="11" fill="var(--soft)" stroke="none">(in alto)</text>
+<text x="184" y="399" font-family="inherit" font-size="11" fill="var(--soft)" stroke="none">jack</text>
+<text x="184" y="436" font-family="inherit" font-size="11" fill="var(--soft)" stroke="none">insert</text>
 </g>
 </svg>

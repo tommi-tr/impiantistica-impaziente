@@ -1,49 +1,43 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 400" data-wide="1" role="img" aria-label="Due persone di profilo. A sinistra l'archetto: capsula all'angolo della bocca a 1-2 cm, cavo lungo la schiena fino al beltpack in cintura; sbagliato metterla davanti alla bocca. A destra il lavalier a clip sullo sterno, a 15-20 cm dalla bocca, con il beltpack in cintura; sbagliato vicino al colletto che sfrega." font-family="inherit" font-size="13" stroke-linecap="round" stroke-linejoin="round">
-<g fill="none" stroke="var(--ink)" stroke-width="1.6">
-<!-- persona 1 (di profilo, guarda a destra) -->
-<circle cx="150" cy="90" r="34" fill="var(--card)"/>
-<path d="M184 90l8 4-8 4" />
-<path d="M140 124V140M110 140H190V300H110z" fill="var(--card)" />
-<path d="M110 140L90 220M190 140L206 220"/>
-<path d="M110 270H190" stroke-width="5"/>
-<rect x="104" y="262" width="22" height="26" rx="3" fill="var(--bg)"/>
-<!-- archetto -->
-<path d="M118 90Q118 52 150 56" stroke="var(--acc)" stroke-width="2.4"/>
-<path d="M118 90Q124 108 140 112Q160 114 176 108" stroke="var(--acc)" stroke-width="2.4"/>
-<circle cx="177" cy="108" r="4" fill="var(--acc)"/>
-<path d="M118 90Q108 130 112 262" stroke="var(--sig)" stroke-width="2" stroke-dasharray="5 3"/>
-<!-- croce davanti alla bocca -->
-<path d="M216 100l16 16M232 100l-16 16" stroke="var(--acc)" stroke-width="3"/>
-<!-- persona 2 -->
-<circle cx="500" cy="90" r="34" fill="var(--card)"/>
-<path d="M534 90l8 4-8 4"/>
-<path d="M490 124V140M460 140H540V300H460z" fill="var(--card)"/>
-<path d="M460 140L440 220M540 140L556 220"/>
-<path d="M460 270H540" stroke-width="5"/>
-<rect x="454" y="262" width="22" height="26" rx="3" fill="var(--bg)"/>
-<!-- lavalier -->
-<rect x="514" y="170" width="8" height="14" rx="3" fill="var(--acc)" stroke="var(--acc)"/>
-<path d="M518 184C500 220 470 240 466 262" stroke="var(--sig)" stroke-width="2"/>
-<path d="M490 132H530" stroke="var(--rule)"/>
-<!-- quota 15-20 cm -->
-<path d="M570 112V170" stroke="var(--soft)" stroke-width="1.2"/><path d="M564 112H576M564 170H576" stroke="var(--soft)" stroke-width="1.2"/>
-<!-- croce vicino al colletto -->
-<path d="M548 118l12 12M560 118l-12 12" stroke="var(--acc)" stroke-width="3"/>
-</g>
-<g fill="var(--ink)" stroke="none">
-<text x="150" y="28" font-size="14" font-weight="bold" text-anchor="middle">archetto</text>
-<text x="500" y="28" font-size="14" font-weight="bold" text-anchor="middle">lavalier</text>
-<text x="214" y="176" font-size="12" fill="var(--acc)" font-weight="bold">capsula all'angolo</text>
-<text x="214" y="191" font-size="12" fill="var(--acc)" font-weight="bold">della bocca (1-2 cm)</text>
-<text x="224" y="130" font-size="11" fill="var(--acc)" text-anchor="middle">no: davanti</text>
-<text x="224" y="144" font-size="11" fill="var(--acc)" text-anchor="middle">alla bocca</text>
-<text x="6" y="188" font-size="11" fill="var(--sig)" font-weight="bold">cavo</text>
-<text x="6" y="202" font-size="11" fill="var(--sig)" font-weight="bold">sulla schiena</text>
-<text x="150" y="320" font-size="12" text-anchor="middle">beltpack in cintura</text>
-<text x="500" y="320" font-size="12" text-anchor="middle">beltpack in cintura</text>
-<text x="580" y="146" font-size="11" fill="var(--soft)">15-20 cm</text>
-<text x="565" y="196" font-size="12" fill="var(--acc)" font-weight="bold">clip sullo sterno</text>
-<text x="600" y="100" font-size="11" fill="var(--acc)">no: vicino al colletto,</text>
-<text x="600" y="114" font-size="11" fill="var(--acc)">sfrega e fa rumore</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 412" data-wide="1" role="img" aria-label="Due figure di persona. Con l archetto la capsula sta all angolo della bocca, a 1-2 centimetri, il cavo scende sulla schiena fino al trasmettitore da cintura; la posizione sbagliata è davanti alla bocca. Con il lavalier la clip sta sullo sterno, a 15-20 centimetri dalla bocca, con il trasmettitore in cintura; la posizione sbagliata è sul colletto, dove sfrega">
+<defs><marker id="archetto-lavalier-a" markerWidth="9" markerHeight="9" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L8,4 L0,8 Z" fill="var(--sig)" stroke="none"/></marker></defs>
+<g fill="none" stroke="var(--ink)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+<path d="M360 20 V400" stroke="var(--rule)" stroke-dasharray="5 5"/>
+<circle cx="170" cy="96" r="36" fill="var(--card)"/>
+<circle cx="158" cy="90" r="2" fill="var(--ink)" stroke="none"/><circle cx="182" cy="90" r="2" fill="var(--ink)" stroke="none"/><path d="M162 112 H178" stroke-width="1.4"/>
+<path d="M170 132 V150"/><rect x="126" y="150" width="88" height="200" rx="4" fill="var(--card)"/>
+<path d="M126 158 L108 262 M214 158 L232 262"/>
+<path d="M126 300 H214" stroke-width="3"/>
+<path d="M130 98 A40 40 0 0 1 210 98" stroke="var(--acc)" stroke-width="3"/>
+<circle cx="130" cy="102" r="5" fill="var(--acc)"/><circle cx="210" cy="102" r="5" fill="var(--acc)"/>
+<path d="M210 106 C208 124 200 124 188 118" stroke="var(--acc)" stroke-width="2.4"/><circle cx="186" cy="118" r="5" fill="var(--acc)"/>
+<circle cx="170" cy="124" r="6" stroke="var(--r)" stroke-width="1.6" stroke-dasharray="3 2"/><path d="M165 119 L175 129 M175 119 L165 129" stroke="var(--r)" stroke-width="2"/>
+<path d="M125 104 C98 150 102 250 132 290" stroke="var(--soft)" stroke-width="1.6" stroke-dasharray="5 4"/>
+<rect x="130" y="288" width="30" height="42" rx="4" fill="var(--bg)"/>
+<circle cx="530" cy="96" r="36" fill="var(--card)"/>
+<circle cx="518" cy="90" r="2" fill="var(--ink)" stroke="none"/><circle cx="542" cy="90" r="2" fill="var(--ink)" stroke="none"/><path d="M522 112 H538" stroke-width="1.4"/>
+<path d="M530 132 V150"/><rect x="486" y="150" width="88" height="200" rx="4" fill="var(--card)"/>
+<path d="M486 158 L468 262 M574 158 L592 262"/>
+<path d="M486 300 H574" stroke-width="3"/>
+<path d="M512 150 L530 170 L548 150" stroke="var(--soft)" stroke-width="1.4"/>
+<rect x="525" y="200" width="10" height="18" rx="4" fill="var(--acc)" stroke="none"/>
+<path d="M530 218 C530 250 510 266 504 288" stroke="var(--soft)" stroke-width="1.8"/>
+<rect x="490" y="288" width="30" height="42" rx="4" fill="var(--bg)"/>
+<path d="M505 158 L515 168 M515 158 L505 168" stroke="var(--r)" stroke-width="2.4"/>
+<path d="M650 118 V209 M644 118 H656 M644 209 H656" stroke="var(--soft)" stroke-width="1.4"/>
+<text x="170" y="36" text-anchor="middle" font-family="inherit" font-size="14" fill="var(--ink)" stroke="none" font-weight="700">archetto</text>
+<text x="530" y="36" text-anchor="middle" font-family="inherit" font-size="14" fill="var(--ink)" stroke="none" font-weight="700">lavalier</text>
+<text x="224" y="128" font-family="inherit" font-size="11" fill="var(--acc)" stroke="none">capsula all'angolo</text>
+<text x="224" y="142" font-family="inherit" font-size="11" fill="var(--acc)" stroke="none">della bocca, a 1-2 cm</text>
+<text x="64" y="324" text-anchor="middle" font-family="inherit" font-size="11" fill="var(--soft)" stroke="none">trasmettitore</text>
+<text x="64" y="338" text-anchor="middle" font-family="inherit" font-size="11" fill="var(--soft)" stroke="none">(beltpack)</text>
+<text x="424" y="324" text-anchor="middle" font-family="inherit" font-size="11" fill="var(--soft)" stroke="none">trasmettitore</text>
+<text x="424" y="338" text-anchor="middle" font-family="inherit" font-size="11" fill="var(--soft)" stroke="none">(beltpack)</text>
+<text x="550" y="214" font-family="inherit" font-size="11" fill="var(--acc)" stroke="none">clip sullo sterno</text>
+<text x="658" y="160" font-family="inherit" font-size="11" fill="var(--soft)" stroke="none">15-20 cm</text>
+<text x="658" y="174" font-family="inherit" font-size="11" fill="var(--soft)" stroke="none">dalla</text>
+<text x="658" y="188" font-family="inherit" font-size="11" fill="var(--soft)" stroke="none">bocca</text>
+
+<text x="14" y="392" font-family="inherit" font-size="11" fill="var(--r)" stroke="none">no: davanti alla bocca (le "p" e le "b" scoppiettano)</text>
+<text x="380" y="392" font-family="inherit" font-size="11" fill="var(--r)" stroke="none">no: sul colletto (sfrega e fa rumore)</text>
 </g>
 </svg>

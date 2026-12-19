@@ -1,56 +1,54 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 400" data-wide="1" role="img" aria-label="Schema a blocchi dell'interruttore USB OUT. I canali con i tasti MAIN MIX, 1-2 e 3-4 alimentano MAIN MIX, prelevato prima del cursore main (i fade del cursore non vengono registrati), e SUB 1-2, pre-fader. Un commutatore USB OUT sceglie tra MAIN (sollevato) e SUB 1-2 (premuto) e manda il segnale al portatile. In basso il percorso inverso: dal portatile al canale 21/22, riproduzione." font-family="inherit" font-size="13" stroke-linecap="round" stroke-linejoin="round">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 390" data-wide="1" role="img" aria-label="Cosa va al computer con l'interruttore USB OUT. I canali assegnati a MAIN MIX vanno nel bus main; il segnale viene prelevato prima del cursore main, quindi i fade non vengono registrati. I canali assegnati a 1-2 vanno nei sub 1-2, prelevati prima dei cursori sub. L'interruttore USB OUT sceglie tra main (sollevato) e sub 1-2 (premuto) e manda la scelta al computer. I canali assegnati a 3-4 non vanno al computer. In basso, la riproduzione dal computer entra nel canale 21/22." font-family="inherit" font-size="13" fill="none" stroke="none" stroke-linecap="round" stroke-linejoin="round">
 <defs><marker id="usb-out-a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M1 1L9 5L1 9z" fill="var(--sig)" stroke="none"/></marker></defs>
-<g fill="none" stroke="var(--ink)" stroke-width="1.6">
-<rect x="15" y="30" width="130" height="200" rx="6" fill="var(--card)"/>
-<rect x="30" y="62" width="100" height="26" rx="4" fill="var(--bg)"/>
-<rect x="30" y="110" width="100" height="26" rx="4" fill="var(--bg)"/>
-<rect x="30" y="158" width="100" height="26" rx="4" fill="var(--bg)"/>
-<rect x="210" y="45" width="120" height="50" rx="5" fill="var(--card)"/>
-<rect x="210" y="160" width="120" height="50" rx="5" fill="var(--card)"/>
-<!-- cursore main -->
-<rect x="400" y="50" width="60" height="40" rx="4" fill="var(--card)"/>
-<path d="M430 55V85" stroke="var(--rule)" stroke-width="4"/><rect x="422" y="66" width="16" height="9" rx="2" fill="var(--bg)"/>
-<!-- commutatore -->
-<rect x="560" y="115" width="44" height="100" rx="5" fill="var(--card)"/>
-<circle cx="582" cy="140" r="5" fill="var(--bg)"/><circle cx="582" cy="190" r="5" fill="var(--bg)"/>
-<path d="M582 190L596 150" stroke="var(--acc)" stroke-width="3"/>
-<!-- portatile -->
-<rect x="640" y="250" width="58" height="40" rx="3" fill="var(--card)"/><path d="M632 290H706L702 300H636z" fill="var(--card)"/>
-<!-- canale 21/22 -->
-<rect x="210" y="318" width="120" height="50" rx="5" fill="var(--card)"/>
+<g stroke="var(--ink)" stroke-width="1.6">
+<rect x="20" y="30" width="160" height="200" rx="8" fill="var(--card)"/>
+<rect x="40" y="70" width="120" height="30" rx="5" fill="var(--bg)"/>
+<rect x="40" y="120" width="120" height="30" rx="5" fill="var(--bg)"/>
+<rect x="40" y="170" width="120" height="30" rx="5" fill="var(--bg)"/>
+<rect x="260" y="65" width="100" height="40" rx="5" fill="var(--card)"/>
+<rect x="260" y="115" width="100" height="40" rx="5" fill="var(--card)"/>
+<rect x="260" y="165" width="100" height="40" rx="5" fill="var(--card)"/>
+<rect x="500" y="60" width="60" height="50" rx="5" fill="var(--card)"/>
+<rect x="540" y="170" width="100" height="100" rx="6" fill="var(--card)"/>
+<rect x="630" y="300" width="80" height="50" rx="5" fill="var(--card)"/>
+<rect x="260" y="330" width="100" height="40" rx="5" fill="var(--card)"/>
+<circle cx="556" cy="190" r="5" fill="var(--acc)"/><circle cx="556" cy="240" r="5" fill="var(--bg)"/>
 </g>
-<g fill="none" stroke="var(--sig)" stroke-width="2">
-<path d="M130 75H210" marker-end="url(#usb-out-a)"/><path d="M130 123H178V70H210" />
-<path d="M130 171H178V185H210" marker-end="url(#usb-out-a)"/>
-<path d="M330 70H400" marker-end="url(#usb-out-a)"/>
-<path d="M460 70H530" marker-end="url(#usb-out-a)"/>
-<path d="M360 70V140H558" marker-end="url(#usb-out-a)"/>
-<path d="M330 185H520V190H558" marker-end="url(#usb-out-a)"/>
-<path d="M604 165H669V246" marker-end="url(#usb-out-a)"/>
-<path d="M669 304V343H330" marker-end="url(#usb-out-a)"/>
+<path d="M530 72V98" stroke="var(--rule)" stroke-width="4"/><rect x="521" y="80" width="18" height="9" rx="2" fill="var(--bg)" stroke="var(--ink)" stroke-width="1.4"/>
+<circle cx="470" cy="85" r="5" fill="var(--acc)"/><circle cx="380" cy="135" r="5" fill="var(--acc)" stroke="none"/>
+<g fill="var(--ink)">
+<text x="100" y="52" text-anchor="middle" font-weight="bold">tasti dei canali</text>
+<text x="100" y="90" text-anchor="middle">MAIN MIX</text><text x="100" y="140" text-anchor="middle">1-2</text><text x="100" y="190" text-anchor="middle">3-4</text>
+<text x="310" y="90" text-anchor="middle" font-weight="bold">MAIN MIX</text>
+<text x="310" y="140" text-anchor="middle" font-weight="bold">SUB 1-2</text>
+<text x="310" y="190" text-anchor="middle" font-weight="bold">SUB 3-4</text>
+<text x="590" y="160" text-anchor="middle" font-weight="bold">USB OUT</text>
+<text x="568" y="194" font-weight="bold" font-size="12">MAIN</text><text x="568" y="208" font-size="12" fill="var(--soft)">sollevato</text>
+<text x="568" y="244" font-weight="bold" font-size="12">SUB 1-2</text><text x="568" y="258" font-size="12" fill="var(--soft)">premuto</text>
+<text x="670" y="322" text-anchor="middle">computer</text><text x="670" y="340" text-anchor="middle" fill="var(--soft)" font-size="12">registra</text>
+<text x="310" y="354" text-anchor="middle" font-weight="bold">canale 21/22</text>
+<text x="530" y="52" text-anchor="middle" font-size="12">cursore main</text>
+<text x="620" y="90">alle casse</text>
 </g>
-<g fill="none" stroke="var(--acc)" stroke-width="2"><circle cx="360" cy="70" r="5" fill="var(--acc)"/>
-<path d="M486 56l16 28M502 56l-16 28" stroke-width="2.4"/></g>
-<g fill="var(--ink)" stroke="none">
-<text x="80" y="22" font-size="14" font-weight="bold" text-anchor="middle">canali</text>
-<text x="80" y="80" font-size="12" text-anchor="middle">MAIN MIX</text>
-<text x="80" y="128" font-size="12" text-anchor="middle">1-2</text>
-<text x="80" y="176" font-size="12" text-anchor="middle">3-4</text>
-<text x="270" y="75" font-size="13" text-anchor="middle" font-weight="bold">MAIN MIX</text>
-<text x="270" y="190" font-size="13" text-anchor="middle" font-weight="bold">SUB 1-2</text>
-<text x="430" y="40" font-size="12" text-anchor="middle">cursore main</text>
-<text x="520" y="52" font-size="11" fill="var(--soft)" text-anchor="middle">alle casse</text>
-<text x="494" y="102" font-size="11" fill="var(--acc)" text-anchor="middle" font-weight="bold">fade non</text>
-<text x="494" y="116" font-size="11" fill="var(--acc)" text-anchor="middle" font-weight="bold">registrati</text>
-<text x="366" y="108" font-size="11" fill="var(--acc)" font-weight="bold">prelievo prima del</text>
-<text x="366" y="123" font-size="11" fill="var(--acc)" font-weight="bold">cursore main</text>
-<text x="430" y="177" font-size="11" fill="var(--soft)" text-anchor="middle">pre-fader</text>
-<text x="582" y="104" font-size="14" font-weight="bold" text-anchor="middle">USB OUT</text>
-<text x="612" y="144" font-size="11">MAIN</text><text x="612" y="157" font-size="11" fill="var(--soft)">(sollevato)</text>
-<text x="612" y="196" font-size="11">SUB 1-2</text><text x="612" y="209" font-size="11" fill="var(--soft)">(premuto)</text>
-<text x="669" y="320" font-size="12" text-anchor="middle">portatile</text>
-<text x="270" y="348" font-size="13" text-anchor="middle" font-weight="bold">canale 21/22</text>
-<text x="500" y="336" font-size="12" fill="var(--soft)" text-anchor="middle">riproduzione (dal computer)</text>
-<text x="270" y="390" font-size="11" fill="var(--soft)" text-anchor="middle">il tasto USB del canale lo fa entrare</text>
+<g fill="var(--acc)" font-size="12" font-weight="bold">
+<text x="368" y="40">prelievo qui,</text><text x="368" y="56">prima del cursore</text>
 </g>
+<g fill="var(--soft)" font-size="12">
+<text x="530" y="128" text-anchor="middle">i fade fatti qui</text><text x="530" y="144" text-anchor="middle">non si registrano</text>
+<text x="392" y="132">pre-fader</text>
+<text x="262" y="224">non va al computer</text>
+<text x="380" y="346">riproduzione dal computer</text>
+</g>
+<g stroke="var(--sig)" stroke-width="2" fill="none">
+<path d="M160 85H258" marker-end="url(#usb-out-a)"/>
+<path d="M160 135H258" marker-end="url(#usb-out-a)"/>
+<path d="M160 185H258" marker-end="url(#usb-out-a)"/>
+<path d="M360 85H498" marker-end="url(#usb-out-a)"/>
+<path d="M560 85H612" marker-end="url(#usb-out-a)"/>
+<path d="M470 85V190H540" marker-end="url(#usb-out-a)"/>
+<path d="M360 135H380V240H540" marker-end="url(#usb-out-a)"/>
+<path d="M640 215H670V298" marker-end="url(#usb-out-a)"/>
+<path d="M630 350H362" marker-end="url(#usb-out-a)"/>
+</g>
+
 </svg>

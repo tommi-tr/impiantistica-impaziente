@@ -1,17 +1,3 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 300" role="img" aria-label="Presa combo vista di fronte: il cannon entra nei tre fori esterni, il jack nel foro centrale; si attacca uno solo dei due" fill="none" stroke="var(--ink)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" font-family="inherit" font-size="12">
-<defs><marker id="combo-ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M1 1L9 5L1 9z" fill="var(--sig)" stroke="none"/></marker></defs>
-<g fill="var(--ink)" stroke="none"><text x="10" y="20">qui il cannon</text><text x="265" y="290" text-anchor="middle">qui il jack</text>
-<text x="110" y="248" text-anchor="middle">attacca uno solo dei due</text></g>
-<circle cx="160" cy="150" r="62" fill="var(--card)"/>
-<circle cx="160" cy="150" r="14" fill="var(--bg)"/><circle cx="160" cy="150" r="6"/>
-<circle cx="136" cy="116" r="5" fill="var(--bg)"/><circle cx="184" cy="116" r="5" fill="var(--bg)"/><circle cx="160" cy="192" r="5" fill="var(--bg)"/>
-<rect x="154" y="90" width="12" height="8" rx="2" fill="var(--bg)"/>
-<!-- cannon -->
-<circle cx="45" cy="52" r="18" fill="var(--card)"/><circle cx="45" cy="52" r="13"/>
-<circle cx="38" cy="56" r="2.5" fill="var(--ink)"/><circle cx="45" cy="46" r="2.5" fill="var(--ink)"/><circle cx="52" cy="56" r="2.5" fill="var(--ink)"/>
-<path d="M60 64L131 113" stroke="var(--sig)" stroke-width="2" marker-end="url(#combo-ah)"/>
-<!-- jack -->
-<rect x="262" y="239" width="43" height="24" rx="5" fill="var(--card)"/>
-<path d="M262 245H226Q220 251 226 257H262Z" fill="var(--card)"/><rect x="242" y="245" width="5" height="12" fill="var(--ink)"/>
-<path d="M225 240L170 160" stroke="var(--sig)" stroke-width="2" marker-end="url(#combo-ah)"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 256" role="img" aria-label="Presa combo vista di fronte: tre fori del cannon attorno al foro del jack al centro" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="160" cy="110" r="72" fill="var(--card)" stroke="var(--ink)" stroke-width="1.6"/><circle cx="160" cy="110" r="64" fill="none" stroke="var(--soft)" stroke-width="1"/><circle cx="160" cy="70" r="6" fill="var(--bg)" stroke="var(--ink)" stroke-width="1.6"/><circle cx="125" cy="134" r="6" fill="var(--bg)" stroke="var(--ink)" stroke-width="1.6"/><circle cx="195" cy="134" r="6" fill="var(--bg)" stroke="var(--ink)" stroke-width="1.6"/><circle cx="160" cy="110" r="17" fill="var(--bg)" stroke="var(--ink)" stroke-width="1.6"/><circle cx="160" cy="110" r="8" fill="var(--card)" stroke="var(--soft)" stroke-width="1.2"/><rect x="148" y="32" width="24" height="8" rx="2" fill="var(--card)" stroke="var(--ink)" stroke-width="1.6"/><text x="160" y="208" font-family="inherit" font-size="13" fill="var(--ink)" stroke="none" text-anchor="middle" font-weight="700">un buco, due strade</text><text x="10" y="26" font-family="inherit" font-size="12" fill="var(--ink)" stroke="none" text-anchor="start" font-weight="700">cannon:</text><text x="10" y="42" font-family="inherit" font-size="12" fill="var(--soft)" stroke="none" text-anchor="start">i 3 fori</text><text x="10" y="57" font-family="inherit" font-size="12" fill="var(--soft)" stroke="none" text-anchor="start">attorno</text><line x1="60" y1="60" x2="120" y2="134" stroke="var(--soft)" stroke-width="1" /><text x="310" y="26" font-family="inherit" font-size="12" fill="var(--ink)" stroke="none" text-anchor="end" font-weight="700">jack:</text><text x="310" y="42" font-family="inherit" font-size="12" fill="var(--soft)" stroke="none" text-anchor="end">il foro</text><text x="310" y="57" font-family="inherit" font-size="12" fill="var(--soft)" stroke="none" text-anchor="end">al centro</text><line x1="262" y1="62" x2="168" y2="104" stroke="var(--soft)" stroke-width="1" /><text x="160" y="240" font-family="inherit" font-size="12" fill="var(--soft)" stroke="none" text-anchor="middle">ne attacchi uno solo alla volta</text>
 </svg>

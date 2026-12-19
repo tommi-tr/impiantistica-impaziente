@@ -9,49 +9,49 @@ Una pagina sola, da stampare e attaccare al mixer con lo scotch. Il resto è per
 :::
 
 ::: intro 2-4
-Qui in fondo trovi il foglietto da stampare e il glossario di tutte le parole strane usate nella guida. Salendo di livello si aggiungono qualche link per approfondire e, al livello 4, la tabella dei preset degli effetti, le specifiche del mixer e l'indice analitico. Roba da consultare, non da leggere di fila (a meno che tu non abbia molto tempo libero, o un treno molto lento).
+Qui in fondo trovi il foglietto da stampare e il glossario di tutte le parole strane usate nella guida. Salendo di livello si aggiungono qualche link per approfondire e, al livello 4, l'indice analitico. Roba da consultare, non da leggere di fila (a meno che tu non abbia molto tempo libero, o un treno molto lento).
 :::
 
 ## Il foglietto da tenere sul mixer {#il-foglietto L1}
 
-> riassunto 1: Ricorda: stampalo, plastificalo (o scotch) e attaccalo vicino al mixer. Partenza, accensione, gain, spegnimento, se fischia.
+> riassunto 1: Ricorda: stampalo e attaccalo vicino al mixer con lo scotch. Ti dice come partire, accendere, fare il gain, spegnere e cosa fare se fischia.
 > riassunto 2-4: Il foglietto riassume l'ordine di accensione, come si fa il gain, come si spegne e cosa fare se fischia, con il perché in due parole.
 
 ::: 1
 **PARTENZA (ogni canale)**
-[[EQ]] a metà, [[FX]] a zero, [[PAN]] al centro, [[MON]] a metà, [[GAIN]] al minimo.
+Metti [[EQ]] a metà, [[FX]] a zero, [[PAN]] al centro, [[MON]] a metà e [[GAIN]] al minimo.
 
 **ACCENSIONE**
-1. Corrente e cavi collegati, tutto ancora spento.
-2. Cursori giù, [[MUTE]] premuto su tutti i canali, [[MAIN MIX]] giù.
+1. Collega corrente e cavi, con tutto ancora spento.
+2. Abbassa i cursori, premi [[MUTE]] su tutti i canali e abbassa il [[MAIN MIX]].
 3. Accendi il **mixer**.
-4. Accendi le **casse** (per ultime).
+4. Accendi le **casse**, per ultime.
 5. Alza piano il [[MAIN MIX]].
 
 **GAIN (per ogni canale)**
-1. Premi [[PFL]] su quel canale (uno solo alla volta).
+1. Premi il [[PFL]] su quel canale (uno solo alla volta).
 2. Fai suonare la sorgente come nello spettacolo.
-3. Gira [[GAIN]]: meter di **sinistra** fino al led **0** (level set). **Mai rosso.**
-4. Rilascia il [[PFL]]. Togli il [[MUTE]]. Alza il cursore.
+3. Gira il [[GAIN]] finché i picchi nel meter di **sinistra** arrivano al led **0** (level set). **Mai rosso.**
+4. Rilascia il [[PFL]], togli il [[MUTE]] e alza il cursore.
 
 **SPEGNIMENTO**
-1. [[MAIN MIX]] giù.
-2. Spegni le **casse** (per prime).
+1. Abbassa il [[MAIN MIX]].
+2. Spegni le **casse**, per prime.
 3. Spegni il **mixer**.
 4. Spegni i fari caldi appena possibile.
 
 **SE FISCHIA**
 1. Abbassa il [[MAIN MIX]].
-2. Premi [[BREAK]]. [[MUTE]] su tutti, togli [[BREAK]], riattiva un canale alla volta.
-3. Sul canale che fischia: [[PFL]], abbassa [[GAIN]].
-4. Microfono attaccato alla bocca, lontano dalle casse.
-5. Fischia la spia? Abbassa il [[MON]] di quel canale.
+2. Premi [[BREAK]], metti [[MUTE]] su tutti i canali, togli il [[BREAK]] e riattiva un canale alla volta.
+3. Sul canale che fischia, premi [[PFL]] e abbassa il [[GAIN]].
+4. Tieni il microfono attaccato alla bocca e lontano dalle casse.
+5. Se fischia la spia, abbassa il [[MON]] di quel canale.
 
 **SE NON VA**
-Corrente? Cavo rotto? Batterie? Volumi? [[BREAK]] premuto?
+Controlla la corrente, il cavo, le batterie, i volumi e che il [[BREAK]] non sia premuto.
 
 **REGOLA D'ORO**
-Prima di staccare un cavo, il canale in [[MUTE]].
+Prima di staccare un cavo, metti il canale in [[MUTE]].
 :::
 
 ::: 2-4
@@ -101,7 +101,7 @@ Corrente? Cavo rotto? Volumi? Batterie? [[BREAK]] premuto? Tasto USB premuto?
 
 ::: fig foglietto 1-4
 Didascalia: Il foglietto da stampare, formato A5 o A4 verticale.
-Disegno: scheda a quattro riquadri colorati (verde ACCENSIONE, azzurro GAIN, arancione SPEGNIMENTO, rosso SE FISCHIA) con le liste numerate come nel testo, in carattere grande e leggibile a un metro. Piccole icone nei riquadri: interruttore, manopola con lucine verdi, interruttore al contrario, onda con triangolo di allarme. In basso striscia "Prima di staccare un cavo: MUTE!" in grassetto. Pensata per essere stampata in bianco e nero senza perdere leggibilità.
+Disegno: Scheda a riquadri con le liste numerate come nel testo del livello 1: PARTENZA in alto a tutta larghezza; ACCENSIONE e GAIN affiancati; SPEGNIMENTO e SE NON VA a sinistra, SE FISCHIA (bordo arancione) a destra. Carattere grande e leggibile a un metro, piccole icone nelle intestazioni (interruttore acceso e spento, manopola con lucine, triangolo di allarme). In basso una striscia nera: "Prima di staccare un cavo, metti il canale in MUTE!". Pensata per essere stampata anche in bianco e nero.
 :::
 
 ## Glossario {#glossario L2}
@@ -123,7 +123,7 @@ Le parole sono quelle della guida, spiegate come si spiegherebbero al volo a un 
 - **BREAK**: tasto che zittisce tutti i canali verso il main in un colpo solo. Ideale tra un pezzo e l'altro.
 - **Canale**: la strada dedicata a un segnale dentro il mixer, dall'ingresso al main.
 - **Canali doppi**: le ultime strisce (19/20 e 21/22) che prendono due jack, sinistra e destra. Ci va il computer.
-- **Cannon (XLR)**: connettore a tre punte dei microfoni e delle uscite del mixer. Si usa per l'audio, nelle luci si chiama DMX.
+- **Cannon (XLR)**: connettore a tre punte dei microfoni e delle uscite del mixer. Si usa per l'audio; nelle luci, in versione a 5 poli, serve per il DMX.
 - **Cassa**: l'altoparlante in un box, quello che fa il rumore.
 - **Combo**: presa che accetta sia cannon sia jack. La trovi su tanti mixer e casse.
 - **Compressore**: riduce i picchi di volume. Sul mixer sui canali 11-14.
@@ -176,7 +176,7 @@ Termini che incontri dal livello 3:
 - **Control room**: uscita per ascoltare il mix (con le cuffie) senza passare dal main.
 - **Decibel (dB)**: unità per misurare i livelli. Conta la differenza: +6 dB è parecchio di più, +1 dB lo senti a malapena. I conti veri sono al livello 4, nel capitolo 1.
 - **Delay**: effetto che ripete il suono dopo un po', come un eco.
-- **DMX**: il segnale che comanda le luci. Usa cavi con il connettore cannon, ma non è audio: non mescolarli.
+- **DMX**: il segnale che comanda le luci. Usa cavi con un connettore simile al cannon (di solito a 5 poli), ma non è audio: non mescolarli.
 - **Equalizzatore grafico**: EQ con tanti cursori, ognuno per una banda di frequenze.
 - **Hi-Z**: ingresso per strumenti (chitarra, basso) ad "alta impedenza". Sul mixer da 22 canali non c'è: per chitarre e bassi passivi serve una DI box.
 - **Impedenza**: la "resistenza" di un ingresso o di un'uscita al segnale, misurata in ohm.
@@ -236,132 +236,13 @@ Se vuoi andare oltre questa guida (e se vuoi imparare ad arrotolare davvero i ca
 Guardali con il cavo in mano. Anche due volte. All'inizio ci si incastra sempre, dopo un po' si fa canticchiando.
 
 **Il manuale ufficiale**
-Il mixer di riferimento è un Mackie ProFX22v2 e il suo manuale (*Owner's Manual*, in inglese) si trova sul sito del produttore: cerca il modello nella pagina dei prodotti, scheda "Downloads" o "Support". Ha uno schema a blocchi, il significato di ogni manopola e le specifiche tecniche. È un manuale, ma chi l'ha scritto si è divertito: la spia RUDE SOLO chiede scusa per la sua maleducazione e "vuole essere tua amica", e il tasto BREAK serve a impedire ai cantanti di karaoke abusivi di prendere il palco durante l'intervallo. Leggerlo non è una tortura, promesso.
+Il mixer di riferimento è un Mackie ProFX22v2 e il suo manuale (*Owner's Manual*, in inglese) si trova sul sito del produttore: cerca il modello nella pagina dei prodotti, scheda "Downloads" o "Support". Ha uno schema a blocchi e il significato di ogni manopola. È un manuale, ma chi l'ha scritto si è divertito: la spia RUDE SOLO chiede scusa per la sua maleducazione e "vuole essere tua amica", e il tasto BREAK serve a impedire ai cantanti di karaoke abusivi di prendere il palco durante l'intervallo. Leggerlo non è una tortura, promesso.
 
 Come si legge è spiegato nel capitolo 5, *Il manuale ufficiale e come leggerlo*. In breve: le figure dei pannelli hanno dei numeri che rimandano alle voci, e i nomi dei modelli tra parentesi quadre ti dicono se quella funzione c'è sul tuo (se il 22 non è nella lista, salta).
 :::
 
 ::: 4
 Per chi vuole proseguire dopo la guida: le parole chiave da cercare (in inglese si trova molto di più) sono "gain staging", "feedback", "ground loop", "live sound basics". Poi ci sono i corsi di tecnica del suono dal vivo. E un trucco: leggere il manuale di un mixer più grande del tuo insegna parecchio, perché spiega anche le cose che il tuo fa senza dirtelo. Ma il miglior maestro resta un pomeriggio di prove con un impianto acceso e nessuno che ti mette fretta.
-:::
-
-## Tabella dei 16 preset {#tabella-dei-16-preset L4}
-
-> riassunto 4: I 16 effetti interni del mixer (ReadyFX), con una traduzione del manuale e un commento su quando usarli.
-
-::: 4
-Il mixer ha 16 preset di effetti (ReadyFX), scelti con la manopola "Preset Selector": il numero compare nel display. Il nuovo preset si carica circa un quarto di secondo dopo che smetti di girare e viene memorizzato dopo circa un secondo, così alla riaccensione il mixer riparte dall'ultimo usato. Uno solo alla volta: niente cattedrale con l'eco sopra. Ecco la tabella del manuale (Appendice C), tradotta e commentata. I commenti sono miei, i nomi sono quelli scritti sul mixer.
-
-| N. | Nome | Cosa fa (dal manuale) | A cosa serve (dal manuale) | Commento |
-|---|---|---|---|---|
-| 01 | Bright Room | Stanza dal tono brillante con tante riflessioni sparse, simula superfici dure e riflettenti | Voci che devono bucare il mix, strumenti acustici più vivaci | Il più "stanzetta": per voce parlata che deve restare naturale |
-| 02 | Warm Lounge | Stanza di dimensioni medie, con medio-bassi ravvivati per un tono caldo | Voci in brani che vogliono un suono più "bagnato", per dare dimensione a ottoni brillanti senza durezza | Caldo e accogliente, buono per cantare piano |
-| 03 | Small Stage | Piccolo palco da concerto con tempo di riverbero medio | Voci o chitarre in brani veloci e energici che vogliono un riverbero "live" | Per canzoni ritmate |
-| 04 | Warm Theater | Riverbero caldo e pieno, tempo medio-lungo, simula l'acustica di un teatro | Voci, batteria, chitarre acustiche ed elettriche, tastiere e altro | Il tuttofare per i cori e la musica dal vivo |
-| 05 | Warm Hall | Sala da concerti spaziosa ma accogliente, con tende e moquette, tono caldissimo | Ambiente naturale per strumenti d'orchestra ripresi da vicino | Più per strumenti che per voce parlata |
-| 06 | Concert Hall | Riverbero di sala grande e spaziosa, lungo pre-delay, tono vivace | Dà vita a strumenti acustici e voci, dai solisti ai cori e alle sinfonie | Per cori e brani lenti, con calma |
-| 07 | Plate Reverb | Emula il riverbero meccanico a piastra metallica, molte prime riflessioni, nessun pre-delay | Ispessire strumenti percussivi o voci a più parti molto strette | Voci e percussioni, suono "da disco" |
-| 08 | Cathedral | Code lunghissime, diffusione fitta, pre-delay lungo, come in una chiesa grandissima di pietra | Profondità a cori, fiati, organi e chitarre acustiche dolci | Il più "chiesa": poco, mai su voce parlata (rischia di impastare le parole) |
-| 09 | Chorus | Effetto morbido ed etereo a "ondeggiamento", ispessisce e fa emergere un suono | Chitarra elettrica o acustica, basso, voci armonizzate o cori | Sull'effetto ci si sbizzarrisce, ma con parsimonia |
-| 10 | Chorus + Reverb | Chorus unito a un grande riverbero da stanza | Ispessisce il suono con il chorus, aggiunge calore e spazio con il riverbero | Per brani contemplativi |
-| 11 | Doubler | Simula una voce o uno strumento registrato due volte in sovraincisione | Effetto simile al chorus, senza l'ondeggiamento | Voce che sembra "più piena" |
-| 12 | Echo | Eco a ripetizione singola, relativamente rapida (meno del Doubler), con il calore degli echi a nastro d'epoca | Detto anche slap back: fa emergere voce o chitarra senza alzare il volume | Un tocco, non troppo |
-| 13 | DLY 1 (Fast) | Delay veloce | Funzionano meglio con musica piena e ritmata, tipo rock, dove il delay deve bucare il mix | Eco veloce, buono per ritmi serrati |
-| 14 | DLY 2 (Med) | Delay medio | come sopra | Via di mezzo, il più usato |
-| 15 | DLY 3 (Slow) | Delay lento | come sopra | Ripetizioni lente, con parsimonia (o diventa una grotta) |
-| 16 | Pan Delay | Delay veloce che rimbalza il segnale da sinistra a destra e ritorno; tempo di decadimento più breve di DLY 1-3 | Funziona meglio in un mix stereo | Divertente, ma se il pubblico sta tutto da un lato, metà del rimbalzo se la perde |
-
-**Come sceglierne uno in pratica:** per la voce parlata, nessuno (davvero, nessuno) oppure *Bright Room* o *Warm Lounge* a livello bassissimo. Per il canto, *Warm Theater*, *Small Stage* o *Concert Hall*. Per il coro, *Concert Hall* o *Cathedral* con la manopola [[FX]] dei singoli canali molto bassa. Per effetti speciali, i delay. Altre ricette nel capitolo 8, *Ricette: voce parlata, canto, coro*.
-:::
-
-## Specifiche del mixer di riferimento {#specifiche L4}
-
-> riassunto 4: I numeri del Mackie ProFX22v2 dal manuale: ingressi, EQ, livelli, rumore, USB, alimentazione, dimensioni.
-
-::: 4
-I numeri del manuale del produttore (Appendice B), per il modello a 22 canali: dove il manuale distingue tra modelli, qui c'è il valore del 22. Non servono per fare una serata, servono per capire cosa puoi chiedere al mixer (e per vincere le discussioni al bar tra tecnici).
-
-**Ingressi e guadagno**
-
-| Voce | Valore |
-|---|---|
-| Canali | 22 in 18 strisce: 1-14 mono, 15/16 e 17/18 stereo con ingresso microfono, 19/20 e 21/22 stereo di sola linea |
-| Preamplificatori microfonici | Vita, a basso rumore |
-| Gain del microfono (cannon) | da 0 dB a +50 dB |
-| Gain dell'ingresso di linea mono (jack) | da -20 dB (attenuazione) a +30 dB, guadagno unitario (U) a ore 12 |
-| Gain delle strisce 15/16 e 17/18 | agisce solo sul microfono (0 / +50 dB) |
-| Gain delle strisce stereo di linea (19/20, 21/22) | -20 dB / +20 dB |
-| Alimentazione phantom | 48 V DC, a tutti i canali microfonici insieme (un solo tasto) |
-| Livello massimo ingressi | +22 dBu |
-| Impedenza ingresso microfono | 3,3 kΩ |
-| Impedenza ritorno insert | 10 kΩ |
-| Impedenza altri ingressi | ≥ 20 kΩ |
-
-**Equalizzazione**
-
-| Voce | Valore |
-|---|---|
-| EQ canali mono | Basso ±15 dB a 80 Hz; Medio ±15 dB, frequenza regolabile da 100 Hz a 8 kHz; Alto ±15 dB a 12 kHz |
-| EQ canali stereo | Basso ±15 dB a 80 Hz; Medio ±15 dB a 2,5 kHz; Alto ±15 dB a 12 kHz |
-| Low cut | 18 dB per ottava a 100 Hz (sui canali con ingresso microfono) |
-| EQ grafico | 7 bande (125, 250, 500 Hz; 1, 2, 4, 8 kHz), ±15 dB; assegnabile a main o Mon 1; escludibile (bypass) |
-
-**Compressore**
-
-| Voce | Valore |
-|---|---|
-| Canali con compressore | gli ultimi quattro mono (11-14), al posto dell'insert |
-| Rapporto | circa 6:1, a ginocchio morbido (soft knee); attacco e rilascio fissi |
-| Soglia | da off (nessuna compressione) a 0 dBu (massimo) |
-
-**Uscite e livelli**
-
-| Voce | Valore |
-|---|---|
-| Uscite main | cannon bilanciate (XLR) e jack TRS bilanciate o sbilanciate |
-| Livello massimo uscita main XLR | +28 dBu |
-| Livello massimo altre uscite | +22 dBu |
-| Differenza tra le uscite main | l'XLR esce 6 dB sopra il jack |
-| Impedenza uscita cuffie | 25 Ω |
-| Impedenza uscita Tape | 1 kΩ |
-| Impedenza altre uscite | 120 Ω sbilanciate, 240 Ω bilanciate |
-| Meter del main | due colonne da 12 segmenti: OL (+20 dBu), +15, +10, +6, +3, 0 (0 dBu), -2, -4, -7, -10, -20, -30 |
-
-**Rumore e qualità**
-
-| Voce | Valore |
-|---|---|
-| Rumore equivalente di ingresso (EIN, 150 Ω, 20 Hz-20 kHz) | -128 dBu |
-| Rumore residuo uscite, master e canali spenti | -95 dBu |
-| Rumore residuo, master unitario e un canale unitario | -85 dBu |
-| Risposta in frequenza (microfono verso qualsiasi uscita, +0/-1 dB) | 20 Hz-40 kHz |
-| Distorsione (THD+N, microfono verso main, +4 dBu, banda 22 Hz-80 kHz) | < 0,01% |
-| Diafonia canali adiacenti, 1 kHz | -90 dBu |
-| Diafonia ingressi verso uscite, 1 kHz | -80 dBu |
-| Cursore a zero, 1 kHz | -75 dBu |
-| Mute / Break, 1 kHz | -100 dBu |
-| CMRR (microfono verso main, gain massimo, 1 kHz) | 70 dB |
-
-**Effetti e USB**
-
-| Voce | Valore |
-|---|---|
-| Effetti digitali | motore ReadyFX, 16 preset, ingresso mono, uscita stereo |
-| USB | USB 1.1, ingresso stereo e uscita stereo (2x2); registra main L/R o sub 1/2 |
-| Conversione A/D/A | 16 bit, 44,1 kHz / 48 kHz |
-| Cursori | 60 mm |
-| Tape | ingressi e uscite RCA stereo |
-
-**Alimentazione e dimensioni**
-
-| Voce | Valore |
-|---|---|
-| Alimentazione | universale, 100-240 V AC, 50-60 Hz, presa IEC a 3 poli |
-| Potenza assorbita | 45 W |
-| Altezza × larghezza × profondità | 97 × 639 × 407 mm |
-| Peso | 8,2 kg |
-
-Manca la tabella dei guadagni massimi (dal microfono a ogni uscita, e così via): è roba da laboratorio, e se ti serve davvero la trovi nel manuale ufficiale, Appendice B. Se sei arrivato fin qui senza sbadigliare, complimenti: hai la stoffa del tecnico.
 :::
 
 ## Indice analitico {#indice-analitico L4}
@@ -417,7 +298,7 @@ Voci in ordine alfabetico. Il numero rimanda al capitolo; "0" sono le premesse, 
 | Dimmer e ronzii | 2, 12 |
 | Dinamici e a condensatore | 4 |
 | DMX | 3 |
-| Effetti (FX, preset) | 6, 8, A |
+| Effetti (FX, preset) | 6, 8 |
 | Effetti esterni (FX Send) | 8 |
 | Effetto prossimità | 4 |
 | EQ canale (Hi, Mid, Low) | 5, 6 |
@@ -478,11 +359,12 @@ Voci in ordine alfabetico. Il numero rimanda al capitolo; "0" sono le premesse, 
 | Player (VLC, Jingle Palette) | 4 |
 | Pre e post fader | 5, 6 |
 | Prese e spine (L, schuko) | 2 |
-| Preset (tabella dei 16) | 8, A |
+| Preset (i 16 del mixer) | 8 |
 | Quadro elettrico | 2 |
 | RCA | 3, 9 |
 | Registrare (USB) | 9 |
 | Ricette per gli effetti | 8 |
+| Ring out (provare il larsen con l'EQ grafico) | 11, 12 |
 | Ritardi per le casse lontane | 10 |
 | Riverbero | 8 |
 | Ronzio | 2, 12 |
@@ -492,7 +374,6 @@ Voci in ordine alfabetico. Il numero rimanda al capitolo; "0" sono le premesse, 
 | Seguire il segnale | 1, 12 |
 | Soundcheck | 11 |
 | Speakon | 3, 10 |
-| Specifiche del mixer | A |
 | Spie (monitor) | 6, 7, 10 |
 | Srotolare i cavi | 3 |
 | Stagebox, multicavo | 11 |

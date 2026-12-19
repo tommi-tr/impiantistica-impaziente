@@ -1,26 +1,18 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 500" data-wide="1" role="img" aria-label="Pianta di una sala con il palco in alto e due casse ai lati: ogni cassa copre un cono di 90 gradi. Dove i coni si sovrappongono al centro il livello è più alto; ai bordi laterali e agli angoli del fondo la copertura è scarsa. Sull'asse centrale: prima fila 0 dB, centro meno 6 dB, fondo meno 12 dB." fill="none" stroke="var(--ink)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" font-family="inherit" font-size="12">
-<defs>
-<clipPath id="copertura-hall"><rect x="100" y="136" width="520" height="350"/></clipPath>
-<clipPath id="copertura-L"><path d="M200 136L-12 348A300 300 0 0 0 412 348Z"/></clipPath>
-</defs>
-<rect x="170" y="30" width="380" height="106" rx="5" fill="var(--card)"/>
-<rect x="100" y="136" width="520" height="350" fill="var(--card)" stroke="var(--soft)"/>
-<g clip-path="url(#copertura-hall)">
-<path d="M200 136L-12 348A300 300 0 0 0 412 348Z" fill="var(--sig)" fill-opacity="0.18" stroke="var(--ink)" stroke-dasharray="6 5"/>
-<path d="M520 136L308 348A300 300 0 0 0 732 348Z" fill="var(--sig)" fill-opacity="0.18" stroke="var(--ink)" stroke-dasharray="6 5"/>
-<g clip-path="url(#copertura-L)"><path d="M520 136L308 348A300 300 0 0 0 732 348Z" fill="var(--acc)" fill-opacity="0.3" stroke="none"/></g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 470" data-wide="1" role="img" aria-label="Pianta di una sala con il palco in alto e due casse ai lati del palco. Ogni cassa copre un cono di 90 gradi verso il pubblico. Dove i coni si sommano, al centro in fondo, c'è la sovrapposizione. Davanti, in mezzo tra le due casse, e negli angoli vicini al palco la sala è poco coperta." font-family="inherit" font-size="13" fill="none" stroke="none" stroke-linecap="round" stroke-linejoin="round">
+<defs><clipPath id="copertura-c"><rect x="60" y="112" width="600" height="320"/></clipPath></defs>
+<rect x="60" y="112" width="600" height="320" fill="var(--bg)" stroke="var(--ink)" stroke-width="1.6"/>
+<g clip-path="url(#copertura-c)" fill="var(--acc)" fill-opacity="0.2" stroke="var(--acc)" stroke-width="1.6" stroke-dasharray="6 5">
+<path d="M215 112L-105 432H535Z"/><path d="M505 112L185 432H825Z"/>
 </g>
-<rect x="178" y="110" width="44" height="26" rx="3" fill="var(--bg)"/><circle cx="200" cy="124" r="7"/>
-<rect x="498" y="110" width="44" height="26" rx="3" fill="var(--bg)"/><circle cx="520" cy="124" r="7"/>
-<path d="M360 150V480" stroke="var(--soft)" stroke-dasharray="3 5"/>
-<circle cx="360" cy="196" r="7" fill="var(--bg)"/><circle cx="360" cy="320" r="7" fill="var(--bg)"/><circle cx="360" cy="450" r="7" fill="var(--bg)"/>
-<g fill="var(--ink)" stroke="none">
-<text x="360" y="62" text-anchor="middle">palco</text>
-<text x="200" y="104" text-anchor="middle">cassa L</text><text x="520" y="104" text-anchor="middle">cassa R</text>
-<text x="374" y="200">prima fila: 0 dB</text><text x="374" y="324">centro: −6 dB</text><text x="374" y="454">fondo: −12 dB</text>
-<text x="114" y="240" font-size="11">coperto da</text><text x="114" y="254" font-size="11">una cassa</text>
-<text x="606" y="240" text-anchor="end" font-size="11">coperto da</text><text x="606" y="254" text-anchor="end" font-size="11">una cassa</text>
-<text x="360" y="384" text-anchor="middle" font-size="11">sovrapposizione</text>
+<rect x="190" y="14" width="340" height="98" rx="8" fill="var(--card)" stroke="var(--ink)" stroke-width="1.6"/>
+<g stroke="var(--ink)" stroke-width="1.6" fill="var(--card)"><rect x="195" y="92" width="40" height="20" rx="3"/><rect x="485" y="92" width="40" height="20" rx="3"/></g>
+<g fill="var(--ink)" text-anchor="middle"><text x="360" y="48">palco</text><text x="215" y="84" font-size="12">cassa L</text><text x="505" y="84" font-size="12">cassa R</text></g>
+<g fill="var(--soft)" font-size="12">
+<text x="72" y="140">poco coperto</text><text x="648" y="140" text-anchor="end">poco coperto</text>
+<text x="360" y="204" text-anchor="middle">poco coperto</text>
+<text x="100" y="340">coperto da</text><text x="100" y="356">una cassa</text>
+<text x="620" y="340" text-anchor="end">coperto da</text><text x="620" y="356" text-anchor="end">una cassa</text>
 </g>
-<g fill="var(--soft)" stroke="none"><text x="114" y="474" font-size="11">poco coperto</text><text x="606" y="474" text-anchor="end" font-size="11">poco coperto</text><text x="114" y="156" font-size="11">bordo laterale</text></g>
+<text x="360" y="372" text-anchor="middle" fill="var(--ink)" font-weight="bold">sovrapposizione</text>
+<text x="360" y="456" text-anchor="middle" fill="var(--soft)" font-size="12">ogni cono è l'angolo di copertura della cassa (qui 90°)</text>
 </svg>
