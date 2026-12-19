@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 280" data-wide="1" role="img" aria-label="Griglia di otto connettori domestici nel mondo, tipi A, B, C, E, F, G, I, L, ciascuno con i paesi dove è comune. I tipi L, F ed E sono evidenziati." font-family="inherit" font-size="13" stroke-linecap="round" stroke-linejoin="round">
+<rect x="4" y="6" width="172" height="130" rx="8" fill="none" stroke="var(--rule)" stroke-width="1.6"/>
+<circle cx="86" cy="54" r="34" fill="var(--card)" stroke="var(--ink)" stroke-width="1.6"/>
+<g fill="var(--ink)" stroke="none"><rect x="71" y="44" width="6" height="20"/><rect x="95" y="44" width="6" height="20"/></g>
+<text x="86" y="110" text-anchor="middle" fill="var(--ink)" font-weight="bold" stroke="none">tipo A</text>
+<text x="86" y="126" text-anchor="middle" fill="var(--soft)" font-size="12" stroke="none">USA, Giappone</text>
+<rect x="184" y="6" width="172" height="130" rx="8" fill="none" stroke="var(--rule)" stroke-width="1.6"/>
+<circle cx="266" cy="54" r="34" fill="var(--card)" stroke="var(--ink)" stroke-width="1.6"/>
+<g fill="var(--ink)" stroke="none"><rect x="251" y="38" width="6" height="20"/><rect x="275" y="38" width="6" height="20"/><circle cx="266" cy="70" r="4"/></g>
+<text x="266" y="110" text-anchor="middle" fill="var(--ink)" font-weight="bold" stroke="none">tipo B</text>
+<text x="266" y="126" text-anchor="middle" fill="var(--soft)" font-size="12" stroke="none">USA, Canada</text>
+<rect x="364" y="6" width="172" height="130" rx="8" fill="none" stroke="var(--rule)" stroke-width="1.6"/>
+<circle cx="446" cy="54" r="34" fill="var(--card)" stroke="var(--ink)" stroke-width="1.6"/>
+<g fill="var(--ink)" stroke="none"><circle cx="435" cy="54" r="4"/><circle cx="457" cy="54" r="4"/></g>
+<text x="446" y="110" text-anchor="middle" fill="var(--ink)" font-weight="bold" stroke="none">tipo C</text>
+<text x="446" y="126" text-anchor="middle" fill="var(--soft)" font-size="12" stroke="none">gran parte d'Europa</text>
+<text x="446" y="142" text-anchor="middle" fill="var(--soft)" font-size="12" stroke="none">(spina piccola)</text>
+<rect x="544" y="6" width="172" height="130" rx="8" fill="none" stroke="var(--acc)" stroke-width="3"/>
+<circle cx="626" cy="54" r="34" fill="var(--card)" stroke="var(--ink)" stroke-width="1.6"/>
+<g fill="var(--ink)" stroke="none"><circle cx="615" cy="58" r="4"/><circle cx="637" cy="58" r="4"/><circle cx="626" cy="34" r="3.5"/></g>
+<text x="626" y="110" text-anchor="middle" fill="var(--ink)" font-weight="bold" stroke="none">tipo E</text>
+<text x="626" y="126" text-anchor="middle" fill="var(--soft)" font-size="12" stroke="none">Francia, Belgio</text>
+<rect x="4" y="146" width="172" height="130" rx="8" fill="none" stroke="var(--acc)" stroke-width="3"/>
+<circle cx="86" cy="194" r="34" fill="var(--card)" stroke="var(--ink)" stroke-width="1.6"/>
+<g fill="var(--ink)" stroke="none"><circle cx="75" cy="194" r="4"/><circle cx="97" cy="194" r="4"/><rect x="55" y="187" width="6" height="14" rx="2"/><rect x="111" y="187" width="6" height="14" rx="2"/></g>
+<text x="86" y="250" text-anchor="middle" fill="var(--ink)" font-weight="bold" stroke="none">tipo F</text>
+<text x="86" y="266" text-anchor="middle" fill="var(--soft)" font-size="12" stroke="none">Germania, Spagna</text>
+<rect x="184" y="146" width="172" height="130" rx="8" fill="none" stroke="var(--rule)" stroke-width="1.6"/>
+<circle cx="266" cy="194" r="34" fill="var(--card)" stroke="var(--ink)" stroke-width="1.6"/>
+<g fill="var(--ink)" stroke="none"><rect x="262" y="176" width="8" height="12"/><rect x="248" y="196" width="8" height="12"/><rect x="276" y="196" width="8" height="12"/></g>
+<text x="266" y="250" text-anchor="middle" fill="var(--ink)" font-weight="bold" stroke="none">tipo G</text>
+<text x="266" y="266" text-anchor="middle" fill="var(--soft)" font-size="12" stroke="none">Regno Unito,</text>
+<text x="266" y="282" text-anchor="middle" fill="var(--soft)" font-size="12" stroke="none">Irlanda</text>
+<rect x="364" y="146" width="172" height="130" rx="8" fill="none" stroke="var(--rule)" stroke-width="1.6"/>
+<circle cx="446" cy="194" r="34" fill="var(--card)" stroke="var(--ink)" stroke-width="1.6"/>
+<g fill="none" stroke="var(--ink)" stroke-width="4"><path d="M432 180L439 191M460 180L453 191M446 196V210"/></g>
+<text x="446" y="250" text-anchor="middle" fill="var(--ink)" font-weight="bold" stroke="none">tipo I</text>
+<text x="446" y="266" text-anchor="middle" fill="var(--soft)" font-size="12" stroke="none">Australia, Cina</text>
+<rect x="544" y="146" width="172" height="130" rx="8" fill="none" stroke="var(--acc)" stroke-width="3"/>
+<circle cx="626" cy="194" r="34" fill="var(--card)" stroke="var(--ink)" stroke-width="1.6"/>
+<g fill="var(--ink)" stroke="none"><circle cx="612" cy="194" r="3.5"/><circle cx="626" cy="194" r="3.5"/><circle cx="640" cy="194" r="3.5"/></g>
+<text x="626" y="250" text-anchor="middle" fill="var(--ink)" font-weight="bold" stroke="none">tipo L</text>
+<text x="626" y="266" text-anchor="middle" fill="var(--soft)" font-size="12" stroke="none">Italia</text>
+</svg>

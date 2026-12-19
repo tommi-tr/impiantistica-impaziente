@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" role="img" aria-label="Due rettangoli A e B collegati da una freccia da A a B: all'uscita di A il segnale si chiama OUTPUT di A, all'ingresso di B si chiama INPUT di B. Stesso segnale, due nomi." font-family="inherit" font-size="13" stroke-linecap="round" stroke-linejoin="round">
+<defs>
+<marker id="inout-a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M1 1L9 5L1 9z" fill="var(--sig)" stroke="var(--sig)"/></marker>
+</defs>
+<g fill="var(--card)" stroke="var(--ink)" stroke-width="1.6">
+<rect x="10" y="50" width="70" height="70" rx="6"/>
+<rect x="240" y="50" width="70" height="70" rx="6"/>
+</g>
+<path d="M80 85H158" fill="none" stroke="var(--acc)" stroke-width="3"/>
+<path d="M162 85H240" fill="none" stroke="var(--sig)" stroke-width="3" marker-end="url(#inout-a)"/>
+<g fill="var(--ink)" stroke="none" text-anchor="middle" font-size="22" font-weight="bold">
+<text x="45" y="94">A</text><text x="275" y="94">B</text>
+</g>
+<g stroke="none" text-anchor="middle" font-size="13" font-weight="bold">
+<text x="118" y="64" fill="var(--acc)">OUTPUT</text>
+<text x="118" y="78" fill="var(--acc)" font-size="12">di A</text>
+<text x="202" y="64" fill="var(--sig)">INPUT</text>
+<text x="202" y="78" fill="var(--sig)" font-size="12">di B</text>
+</g>
+<text x="160" y="180" fill="var(--soft)" font-size="12" text-anchor="middle">Stesso segnale, due nomi:</text>
+<text x="160" y="196" fill="var(--soft)" font-size="12" text-anchor="middle">dipende da chi guardi</text>
+</svg>

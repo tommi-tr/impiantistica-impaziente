@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 440" data-wide="1" role="img" aria-label="Pianta di un palco e di una sala: il cavo elettrico (a sinistra) e il cavo audio (a destra) corrono lungo i bordi; si incrociano a 90 gradi, non in parallelo; dove la gente passa c'è un passacavi; un cavo troppo teso in un angolo è sbagliato, uno con una curva morbida è giusto." fill="none" stroke="var(--ink)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" font-family="inherit" font-size="12">
+<rect x="10" y="10" width="700" height="420" rx="6" stroke="var(--soft)"/>
+<rect x="170" y="25" width="390" height="190" rx="5" fill="var(--card)"/>
+<rect x="590" y="195" width="110" height="60" stroke="var(--rule)" stroke-dasharray="5 4"/>
+<rect x="330" y="305" width="70" height="50" rx="4" fill="var(--card)"/>
+<rect x="40" y="48" width="14" height="14" fill="var(--acc)"/>
+<circle cx="230" cy="110" r="7" fill="var(--bg)"/><path d="M230 117V140" />
+<g fill="none" stroke-width="2.4">
+<path d="M54 55H100V330H326" stroke="var(--pow)"/>
+<path d="M230 140V380H365V358" stroke="var(--sig)"/>
+<path d="M560 110H660V345H404" stroke="var(--sig)"/>
+</g>
+<!-- angolo retto all'incrocio -->
+<path d="M230 318H242V330" stroke-width="1.2"/>
+<!-- passacavi -->
+<rect x="647" y="205" width="26" height="40" rx="3" fill="var(--acc)"/>
+<circle cx="610" cy="222" r="6" fill="var(--bg)"/><path d="M600 245q10-20 20 0"/><path d="M622 232H636" stroke="var(--soft)"/>
+<!-- esempi -->
+<path d="M455 362H545V405" stroke="var(--pow)" stroke-width="2.4"/>
+<path d="M527 370L563 396M563 370L527 396" stroke="var(--r)" stroke-width="3"/>
+<path d="M590 380H610C630 380 630 405 650 405H675" stroke="var(--sig)" stroke-width="2.4"/>
+<path d="M684 392L690 399L702 384" stroke="var(--ink)" stroke-width="2.2"/>
+<g fill="var(--ink)" stroke="none">
+<text x="365" y="52" text-anchor="middle" fill="var(--soft)">palco</text>
+<text x="60" y="48">presa</text>
+<text x="94" y="200" text-anchor="end">cavi</text><text x="94" y="216" text-anchor="end">elettrici</text>
+<text x="224" y="200" text-anchor="end">cavi audio</text>
+<text x="106" y="292">incrocio a 90°,</text><text x="106" y="308">non in parallelo</text>
+<text x="365" y="326" text-anchor="middle" font-size="11">mixer</text>
+<text x="646" y="190" text-anchor="end">passaggio</text>
+<text x="660" y="272" text-anchor="middle">passacavi</text>
+<text x="500" y="424" text-anchor="middle" font-size="11">no, troppo teso</text>
+<text x="640" y="424" text-anchor="middle" font-size="11">sì, con la pancia</text>
+</g>
+</svg>

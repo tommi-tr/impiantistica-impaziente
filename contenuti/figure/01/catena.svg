@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 240" data-wide="1" role="img" aria-label="Catena del segnale da sinistra a destra: sorgenti (microfono, chitarra, computer), mixer, amplificatore (tratteggiato, spesso già dentro le casse), casse sinistra e destra. Le frecce del segnale audio vanno tutte nello stesso verso." font-family="inherit" font-size="13" stroke-linecap="round" stroke-linejoin="round">
+<defs>
+<marker id="catena-a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M1 1L9 5L1 9z" fill="var(--sig)" stroke="var(--sig)"/></marker>
+</defs>
+<g fill="var(--card)" stroke="var(--ink)" stroke-width="1.6">
+<rect x="8" y="40" width="120" height="150" rx="6"/>
+<rect x="208" y="40" width="110" height="150" rx="6"/>
+<rect x="398" y="40" width="100" height="150" rx="6" stroke-dasharray="6 4" fill="none"/>
+<rect x="578" y="40" width="134" height="150" rx="6"/>
+</g>
+<g fill="none" stroke="var(--ink)" stroke-width="1.6">
+<rect x="24" y="55" width="10" height="18" rx="5"/>
+<path d="M20 66a9 9 0 0 0 18 0M29 75V81"/>
+<ellipse cx="28" cy="110" rx="9" ry="7"/>
+<path d="M35 105L50 92M47 90L53 96"/>
+<rect x="19" y="134" width="24" height="15" rx="2"/>
+<path d="M14 154H48"/>
+</g>
+<g fill="none" stroke="var(--ink)" stroke-width="1.6">
+<circle cx="226" cy="72" r="7"/><circle cx="248" cy="72" r="7"/><circle cx="270" cy="72" r="7"/><circle cx="292" cy="72" r="7"/>
+<path d="M226 72V66M248 72L252 67M270 72V66M292 72L288 67"/>
+<circle cx="226" cy="100" r="7"/><circle cx="248" cy="100" r="7"/><circle cx="270" cy="100" r="7"/><circle cx="292" cy="100" r="7"/>
+<path d="M226 100L230 95M248 100V94M270 100L266 95M292 100V94"/>
+<path d="M226 122V160M248 122V160M270 122V160M292 122V160"/>
+<path d="M221 148H231M243 138H253M265 150H275M287 134H297" stroke-width="3"/>
+</g>
+<g fill="none" stroke="var(--ink)" stroke-width="1.6">
+<path d="M424 66L474 96L424 126z"/>
+<path d="M448 190V204" stroke="var(--soft)" stroke-dasharray="3 3"/>
+</g>
+<g fill="var(--bg)" stroke="var(--ink)" stroke-width="1.6">
+<rect x="588" y="56" width="56" height="90" rx="4"/>
+<rect x="646" y="56" width="56" height="90" rx="4"/>
+<circle cx="616" cy="112" r="17"/><circle cx="674" cy="112" r="17"/>
+<circle cx="616" cy="78" r="6"/><circle cx="674" cy="78" r="6"/>
+</g>
+<g fill="none" stroke="var(--sig)" stroke-width="2">
+<path d="M128 115H206" marker-end="url(#catena-a)"/>
+<path d="M318 115H396" marker-end="url(#catena-a)"/>
+<path d="M498 115H576" marker-end="url(#catena-a)"/>
+</g>
+<g fill="var(--ink)" stroke="none" text-anchor="middle">
+<text x="68" y="182" font-weight="bold">Sorgenti</text>
+<text x="263" y="182" font-weight="bold">Mixer</text>
+<text x="448" y="182" font-weight="bold">Amplificatore</text>
+<text x="645" y="182" font-weight="bold">Casse</text>
+<text x="616" y="164">L</text><text x="674" y="164">R</text>
+</g>
+<g fill="var(--ink)" stroke="none" font-size="12">
+<text x="56" y="68">microfono</text>
+<text x="56" y="112">chitarra</text>
+<text x="56" y="148">computer</text>
+</g>
+<g fill="var(--sig)" stroke="none" font-size="12" text-anchor="middle">
+<text x="168" y="86">segnale</text><text x="168" y="100">audio</text>
+<text x="358" y="86">segnale</text><text x="358" y="100">audio</text>
+<text x="538" y="86">segnale</text><text x="538" y="100">audio</text>
+</g>
+<text x="448" y="222" fill="var(--soft)" font-size="12" text-anchor="middle">spesso già dentro le casse</text>
+</svg>

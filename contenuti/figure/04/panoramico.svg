@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 380" role="img" aria-label="Vista dall'alto di un palco: un coro disposto a semicerchio e, davanti, un microfono panoramico su treppiede con un cono che mostra l'area coperta; il panoramico non è infinito, la voce va alzata; accanto al microfono l'icona 48V">
+<g fill="none" stroke="var(--ink)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+<rect x="10" y="40" width="300" height="300" rx="4" stroke="var(--rule)"/>
+<path d="M160 290 L20 190 Q160 0 300 190 Z" fill="var(--acc)" fill-opacity="0.18" stroke="var(--acc)" stroke-dasharray="6 5"/>
+<circle cx="66" cy="196" r="9" fill="var(--card)"/>
+<circle cx="83" cy="166" r="9" fill="var(--card)"/>
+<circle cx="110" cy="143" r="9" fill="var(--card)"/>
+<circle cx="143" cy="132" r="9" fill="var(--card)"/>
+<circle cx="177" cy="132" r="9" fill="var(--card)"/>
+<circle cx="210" cy="143" r="9" fill="var(--card)"/>
+<circle cx="237" cy="166" r="9" fill="var(--card)"/>
+<circle cx="254" cy="196" r="9" fill="var(--card)"/>
+<path d="M160 296 L160 312 M160 296 L144 318 M160 296 L176 318"/>
+<circle cx="160" cy="296" r="8" fill="var(--card)"/>
+<path d="M160 296 V284" stroke-width="3"/>
+<rect x="188" y="294" width="36" height="20" rx="4" fill="var(--card)" stroke="var(--pow)" stroke-width="2"/>
+</g>
+<g font-family="inherit" font-size="12" fill="var(--ink)" stroke="none">
+<text x="160" y="62" text-anchor="middle">il panoramico copre l'area</text>
+<text x="206" y="309" text-anchor="middle" font-size="12" fill="var(--pow)">48V</text>
+<text x="160" y="332" text-anchor="middle" font-size="11" fill="var(--soft)">treppiede</text>
+<text x="160" y="362" text-anchor="middle">ma non è infinito: la voce va alzata</text>
+<text x="160" y="106" text-anchor="middle" font-size="11" fill="var(--soft)">coro</text>
+</g>
+</svg>

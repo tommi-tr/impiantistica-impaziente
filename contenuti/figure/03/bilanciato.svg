@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320" role="img" aria-label="Sezione di un cavo bilanciato con tre conduttori (hot, cold, schermo) e di un cavo sbilanciato con due (segnale, schermo); esempi: microfono con cannon, chitarra con jack" fill="none" stroke="var(--ink)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" font-family="inherit" font-size="12">
+<g fill="var(--ink)" stroke="none"><text x="10" y="20">bilanciato</text><text x="10" y="190">sbilanciato</text>
+<text x="96" y="42" text-anchor="middle">+ (hot)</text><text x="124" y="168" text-anchor="middle">− (cold)</text><text x="185" y="99">schermo</text>
+<text x="110" y="212" text-anchor="middle">segnale</text><text x="185" y="259">schermo</text>
+<text x="315" y="150" text-anchor="end">microfono + cannon</text><text x="315" y="296" text-anchor="end">chitarra + jack</text></g>
+<g stroke="var(--rule)"><path d="M96 48V84M124 100V154M143 95H180M110 213V237M110 255H180"/></g>
+<!-- bilanciato -->
+<circle cx="110" cy="95" r="44" fill="var(--card)"/>
+<circle cx="110" cy="95" r="32" stroke-dasharray="4 3"/>
+<circle cx="96" cy="95" r="10" fill="var(--bg)"/><circle cx="124" cy="95" r="10" fill="var(--bg)"/>
+<path d="M91 95H101M96 90V100M119 95H129"/>
+<!-- sbilanciato -->
+<circle cx="110" cy="262" r="44" fill="var(--card)"/>
+<circle cx="110" cy="262" r="30" stroke-dasharray="4 3"/>
+<circle cx="110" cy="262" r="10" fill="var(--bg)"/>
+<!-- icone -->
+<circle cx="280" cy="52" r="12" fill="var(--card)"/><path d="M272 62L268 100H292L288 62" fill="var(--card)"/><path d="M274 70H286M274 78H286" stroke="var(--rule)"/>
+<path d="M255 215L275 255" stroke-width="1"/>
+<circle cx="285" cy="262" r="14" fill="var(--card)" stroke-width="1.6"/><circle cx="270" cy="278" r="12" fill="var(--card)"/><path d="M290 252L312 224" stroke-width="3"/>
+</svg>

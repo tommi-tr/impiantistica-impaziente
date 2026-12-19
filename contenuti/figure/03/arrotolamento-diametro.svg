@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 340" role="img" aria-label="Tre rotoli: troppo grande (no), giusto con la mano a scala (sì), troppo stretto con il cavo piegato (no)" fill="none" stroke="var(--ink)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" font-family="inherit" font-size="12">
+<g fill="var(--ink)" stroke="none"><text x="115" y="52" font-size="13">troppo grande</text><text x="115" y="70" fill="var(--soft)">non entra nella scatola</text>
+<text x="170" y="162" font-size="13">giusto</text><text x="170" y="180" fill="var(--soft)">sta nella mano</text>
+<text x="115" y="272" font-size="13">troppo stretto</text><text x="115" y="290" fill="var(--soft)">il cavo si piega</text></g>
+<g stroke="var(--rule)"><path d="M10 112H310M10 222H310"/></g>
+<!-- grande -->
+<circle cx="58" cy="58" r="44" stroke-width="6"/><circle cx="58" cy="58" r="44" stroke="var(--card)" stroke-width="3"/>
+<circle cx="58" cy="58" r="30" stroke-width="6"/><circle cx="58" cy="58" r="30" stroke="var(--card)" stroke-width="3"/>
+<path d="M276 42L296 62M296 42L276 62" stroke-width="3"/>
+<!-- giusto -->
+<circle cx="50" cy="170" r="26" stroke-width="6"/><circle cx="50" cy="170" r="26" stroke="var(--card)" stroke-width="3"/>
+<circle cx="50" cy="170" r="14" stroke-width="6"/><circle cx="50" cy="170" r="14" stroke="var(--card)" stroke-width="3"/>
+<path d="M100 188V172Q100 160 112 160V150Q112 144 118 144Q124 144 124 150V156V144Q124 138 130 138Q136 138 136 144V156V148Q136 142 142 142Q148 142 148 148V190Q148 202 136 202H112Q100 202 100 188Z" fill="var(--card)"/>
+<path d="M288 172L294 180L306 158" stroke="var(--acc)" stroke-width="3.5"/>
+<!-- stretto -->
+<circle cx="52" cy="282" r="13" stroke-width="6"/><circle cx="52" cy="282" r="13" stroke="var(--card)" stroke-width="3"/>
+<path d="M65 282L78 274L66 262L80 254" stroke-width="6"/><path d="M65 282L78 274L66 262L80 254" stroke="var(--card)" stroke-width="3"/>
+<path d="M276 262L296 282M296 262L276 282" stroke-width="3"/>
+</svg>

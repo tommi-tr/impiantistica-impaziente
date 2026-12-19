@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 250" data-wide="1" role="img" aria-label="A sinistra: mixer, amplificatore e cassa passiva in fila, con spina sull'amplificatore. A destra: mixer e cassa attiva aperta che mostra l'amplificatore dentro, con spina sulla cassa." font-family="inherit" font-size="13" stroke-linecap="round" stroke-linejoin="round">
+<defs>
+<marker id="amplificatore-a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M1 1L9 5L1 9z" fill="var(--sig)" stroke="var(--sig)"/></marker>
+</defs>
+<path d="M360 20V230" stroke="var(--rule)" stroke-dasharray="4 4" fill="none"/>
+<g fill="var(--card)" stroke="var(--ink)" stroke-width="1.6">
+<rect x="8" y="50" width="76" height="80" rx="6"/>
+<rect x="124" y="50" width="86" height="80" rx="6"/>
+<rect x="250" y="40" width="96" height="100" rx="6"/>
+<rect x="380" y="50" width="76" height="80" rx="6"/>
+<rect x="500" y="30" width="200" height="120" rx="6"/>
+</g>
+<g fill="var(--bg)" stroke="var(--ink)" stroke-width="1.6">
+<circle cx="298" cy="104" r="22"/><circle cx="298" cy="66" r="7"/>
+<circle cx="656" cy="100" r="26"/><circle cx="656" cy="58" r="7"/>
+<rect x="516" y="76" width="70" height="46" rx="4" stroke-dasharray="5 3"/>
+</g>
+<g fill="none" stroke="var(--ink)" stroke-width="1.6">
+<circle cx="26" cy="78" r="6"/><circle cx="46" cy="78" r="6"/><circle cx="66" cy="78" r="6"/>
+<path d="M20 108H72M20 118H72"/>
+<path d="M146 68L188 90L146 112z"/>
+<circle cx="398" cy="78" r="6"/><circle cx="418" cy="78" r="6"/><circle cx="438" cy="78" r="6"/>
+<path d="M392 108H444M392 118H444"/>
+<path d="M532 88L558 99L532 110z"/>
+</g>
+<g fill="none" stroke="var(--sig)" stroke-width="2">
+<path d="M84 90H124" marker-end="url(#amplificatore-a)"/>
+<path d="M210 90H250" marker-end="url(#amplificatore-a)"/>
+<path d="M456 90H516" marker-end="url(#amplificatore-a)"/>
+<path d="M586 99H626" marker-end="url(#amplificatore-a)"/>
+</g>
+<g fill="none" stroke="var(--pow)" stroke-width="2" stroke-dasharray="6 4">
+<path d="M167 130V156"/>
+<path d="M601 150V176"/>
+</g>
+<g fill="var(--card)" stroke="var(--pow)" stroke-width="1.6">
+<path d="M162 156V164M172 156V164" fill="none"/>
+<rect x="156" y="164" width="22" height="16" rx="3"/>
+<path d="M167 180V192" fill="none"/>
+<path d="M596 176V184M606 176V184" fill="none"/>
+<rect x="590" y="184" width="22" height="16" rx="3"/>
+<path d="M601 200V212" fill="none"/>
+</g>
+<g fill="var(--ink)" stroke="none" text-anchor="middle" font-size="12">
+<text x="46" y="42">Mixer</text>
+<text x="167" y="42">Amplificatore</text>
+<text x="298" y="32">Cassa passiva</text>
+<text x="418" y="42">Mixer</text>
+<text x="600" y="22">Cassa attiva</text>
+<text x="551" y="136" font-size="11">ampli</text>
+<text x="178" y="228" fill="var(--soft)">Passiva: serve l'amplificatore</text>
+</g>
+<g fill="var(--soft)" stroke="none" text-anchor="middle" font-size="12">
+<text x="536" y="232">Attiva: l'amplificatore è già dentro,</text>
+<text x="536" y="248">serve la corrente</text>
+</g>
+</svg>

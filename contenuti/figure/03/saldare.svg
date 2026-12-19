@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 220" data-wide="1" role="img" aria-label="Quattro riquadri: cavo spelato con guscio e serracavo infilati, fili stagnati, fili saldati sui pin 1, 2 e 3 del cannon, connettore chiuso con il serracavo evidenziato" fill="none" stroke="var(--ink)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" font-family="inherit" font-size="12">
+<g stroke="var(--rule)"><rect x="10" y="10" width="160" height="200" rx="6"/><rect x="190" y="10" width="160" height="200" rx="6"/><rect x="370" y="10" width="160" height="200" rx="6"/><rect x="550" y="10" width="160" height="200" rx="6"/></g>
+<g fill="var(--ink)" stroke="none" font-size="13"><text x="20" y="32">1 cavo spelato</text><text x="200" y="32">2 fili stagnati</text><text x="380" y="32">3 saldo sui pin</text><text x="560" y="32">4 chiuso</text></g>
+<g fill="var(--ink)" stroke="none"><text x="78" y="66" text-anchor="middle">guscio</text><text x="45" y="142" text-anchor="middle">serracavo</text><text x="130" y="82" text-anchor="middle">fili</text><text x="130" y="170" text-anchor="middle">≈ 3 cm</text>
+<text x="270" y="82" text-anchor="middle">stagno</text>
+<text x="425" y="190" text-anchor="middle" fill="var(--soft)">pin 1, 2, 3</text><text x="620" y="190" text-anchor="middle">serracavo</text></g>
+<!-- 1 -->
+<path d="M20 95H112" stroke-width="14"/><path d="M20 95H112" stroke="var(--card)" stroke-width="11"/>
+<rect x="34" y="82" width="22" height="26" rx="3" fill="var(--card)"/>
+<rect x="60" y="72" width="36" height="46" rx="4" fill="var(--card)"/>
+<path d="M112 90L152 84M112 95L152 95M112 100L152 108" stroke-width="2.4"/>
+<path d="M112 140V150M152 140V150M112 145H152" stroke-width="1.2"/>
+<!-- 2 -->
+<path d="M200 95H292" stroke-width="14"/><path d="M200 95H292" stroke="var(--card)" stroke-width="11"/>
+<path d="M292 90L332 84M292 95L332 95M292 100L332 108" stroke-width="2.4"/>
+<ellipse cx="330" cy="84" rx="5" ry="3.5" fill="var(--ink)"/><ellipse cx="331" cy="95" rx="5" ry="3.5" fill="var(--ink)"/><ellipse cx="330" cy="108" rx="5" ry="3.5" fill="var(--ink)"/>
+<path d="M270 90V86" stroke-width="1.2" stroke="none"/>
+<!-- 3 -->
+<path d="M380 110H410" stroke-width="14"/><path d="M380 110H410" stroke="var(--card)" stroke-width="11"/>
+<rect x="415" y="56" width="90" height="100" rx="6" fill="var(--card)"/>
+<g fill="var(--bg)"><circle cx="445" cy="80" r="8"/><circle cx="445" cy="106" r="8"/><circle cx="445" cy="132" r="8"/></g>
+<path d="M410 110L440 82M410 110L440 108M410 110L440 130" stroke-width="2"/>
+<g fill="var(--ink)" stroke="none" font-size="11" text-anchor="middle"><text x="480" y="84">1</text><text x="480" y="110">2</text><text x="480" y="136">3</text></g>
+<!-- 4 -->
+<path d="M560 110H590" stroke-width="14"/><path d="M560 110H590" stroke="var(--card)" stroke-width="11"/>
+<rect x="590" y="94" width="30" height="32" rx="3" fill="var(--acc)"/>
+<rect x="620" y="82" width="62" height="56" rx="6" fill="var(--card)"/>
+<rect x="682" y="90" width="14" height="40" rx="3" fill="var(--card)"/>
+<path d="M605 130V160" stroke-width="1.2"/>
+</svg>

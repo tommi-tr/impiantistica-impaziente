@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 340" role="img" aria-label="Una stazione radio con due antenne a V a 90 gradi tra loro; la linea tratteggiata tra il microfono e le antenne deve restare libera: una persona in mezzo e una scatola di cavi vicino alle antenne sono segnate con una croce rossa">
+<g fill="none" stroke="var(--ink)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="60" cy="50" r="10" fill="var(--bg)"/>
+<path d="M52 60 L55 100 H65 L68 60" fill="var(--card)"/>
+<path d="M72 96 L180 205" stroke="var(--sig)" stroke-width="2" stroke-dasharray="7 6"/>
+<rect x="150" y="235" width="100" height="50" rx="4" fill="var(--card)"/>
+<circle cx="170" cy="260" r="4" fill="var(--g)" stroke="none"/>
+<path d="M200 235 L150 185 M200 235 L250 185"/>
+<path d="M178 213 A30 30 0 0 1 222 213" stroke="var(--acc)" stroke-width="2.4"/>
+<path d="M200 235 H212" stroke="var(--soft)" stroke-width="1" stroke-dasharray="2 3"/>
+<circle cx="125" cy="140" r="9" fill="var(--card)"/>
+<path d="M107 175 Q107 152 125 152 Q143 152 143 175 V180 H107 Z" fill="var(--card)"/>
+<path d="M104 128 L146 186 M146 128 L104 186" stroke="var(--r)" stroke-width="3"/>
+<rect x="266" y="246" width="40" height="30" rx="2" fill="var(--card)"/>
+<path d="M266 258 H306 M286 246 V258"/>
+<path d="M262 238 L310 284 M310 238 L262 284" stroke="var(--r)" stroke-width="3"/>
+</g>
+<g font-family="inherit" font-size="12" fill="var(--ink)" stroke="none">
+<text x="78" y="46" fill="var(--soft)" font-size="11">microfono aereo</text>
+<text x="200" y="200" text-anchor="middle" fill="var(--acc)">90°</text>
+<text x="200" y="266" text-anchor="middle">stazione</text>
+<text x="256" y="168" text-anchor="start" font-size="11" fill="var(--soft)">antenne</text>
+<text x="20" y="226" font-size="11" fill="var(--soft)">strada da tenere</text>
+<text x="20" y="241" font-size="11" fill="var(--soft)">libera</text>
+<text x="286" y="302" text-anchor="middle" font-size="11" fill="var(--soft)">scatola di cavi</text>
+<text x="125" y="205" text-anchor="middle" font-size="11" fill="var(--r)">persona</text>
+</g>
+</svg>

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 380" role="img" aria-label="Loop di terra: portatile con alimentatore e mixer sono collegati alla terra del quadro con due fili; il cavo audio con la sua calza chiude un anello, dove scorre la corrente dovuta alla differenza di tensione tra le due terre, e nel segnale entra il ronzio a 50 Hz." font-family="inherit" font-size="13" fill="none" stroke="none">
+<defs><marker id="loop-terra-a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M1 1L9 5L1 9z" fill="var(--acc)" stroke="none"/></marker></defs>
+<g fill="none" stroke="var(--ink)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+<!-- portatile -->
+<rect x="28" y="36" width="94" height="44" rx="3" fill="var(--card)"/><path d="M18 80h114l-8 12H26z" fill="var(--card)"/>
+<!-- mixer -->
+<rect x="190" y="36" width="110" height="56" rx="4" fill="var(--card)"/>
+<circle cx="212" cy="54" r="6" fill="var(--bg)"/><circle cx="238" cy="54" r="6" fill="var(--bg)"/><circle cx="264" cy="54" r="6" fill="var(--bg)"/><path d="M204 76h86" stroke="var(--rule)"/>
+<!-- cavo audio -->
+<path d="M122 78H190" stroke-width="2"/>
+<!-- quadro -->
+<rect x="20" y="322" width="280" height="44" rx="4" fill="var(--card)"/>
+</g>
+<!-- fili di terra -->
+<g fill="none" stroke="var(--pow)" stroke-width="2" stroke-dasharray="6 4" stroke-linecap="round"><path d="M60 92V322"/><path d="M260 92V322"/></g>
+<!-- anello di corrente -->
+<g fill="none" stroke="var(--acc)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+<path d="M88 334V78H232V334Z"/>
+<path d="M126 78H176" marker-end="url(#loop-terra-a)"/><path d="M232 190V230" marker-end="url(#loop-terra-a)"/><path d="M200 334H150" marker-end="url(#loop-terra-a)"/><path d="M88 230V190" marker-end="url(#loop-terra-a)"/>
+</g>
+<g fill="none" stroke="var(--sig)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M122 122q6-9 12 0t12 0t12 0t12 0t12 0"/></g>
+<g fill="var(--ink)"><text x="75" y="20" text-anchor="middle">PC + alimentatore</text><text x="245" y="20" text-anchor="middle">mixer</text>
+<text x="160" y="104" text-anchor="middle">calza del cavo</text>
+<text x="160" y="146" text-anchor="middle">50 Hz nel segnale</text>
+<text x="160" y="216" text-anchor="middle">differenza di</text><text x="160" y="232" text-anchor="middle">tensione tra</text><text x="160" y="248" text-anchor="middle">le due terre</text>
+<text x="160" y="356" text-anchor="middle">quadro, terra</text></g>
+<g fill="var(--soft)"><text x="54" y="290" text-anchor="end">terra</text><text x="266" y="290">terra</text></g>
+</svg>

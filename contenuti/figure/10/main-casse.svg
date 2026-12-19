@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 400" role="img" aria-label="Retro del mixer con le uscite MAIN L e MAIN R (cannon maschio): un cavo va alla cassa di sinistra e uno alla cassa di destra, sull'ingresso impostato su LINE, non MIC." fill="none" stroke="var(--ink)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" font-family="inherit" font-size="12">
+<defs><marker id="main-casse-a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M1 1L9 5L1 9z" fill="var(--sig)" stroke="none"/></marker></defs>
+<!-- mixer, retro -->
+<rect x="8" y="120" width="110" height="140" rx="5" fill="var(--card)"/>
+<circle cx="98" cy="160" r="11" fill="var(--bg)"/><circle cx="94" cy="157" r="1.6" fill="var(--ink)"/><circle cx="102" cy="157" r="1.6" fill="var(--ink)"/><circle cx="98" cy="165" r="1.6" fill="var(--ink)"/>
+<circle cx="98" cy="220" r="11" fill="var(--bg)"/><circle cx="94" cy="217" r="1.6" fill="var(--ink)"/><circle cx="102" cy="217" r="1.6" fill="var(--ink)"/><circle cx="98" cy="225" r="1.6" fill="var(--ink)"/>
+<path d="M18 190H78M18 250H78" stroke="var(--rule)"/>
+<!-- casse -->
+<rect x="225" y="20" width="85" height="100" rx="4" fill="var(--card)"/>
+<circle cx="275" cy="48" r="9"/><circle cx="275" cy="86" r="16"/><circle cx="275" cy="86" r="5" fill="var(--bg)"/>
+<circle cx="225" cy="70" r="9" fill="var(--acc)"/>
+<rect x="225" y="268" width="85" height="100" rx="4" fill="var(--card)"/>
+<circle cx="275" cy="296" r="9"/><circle cx="275" cy="334" r="16"/><circle cx="275" cy="334" r="5" fill="var(--bg)"/>
+<circle cx="225" cy="318" r="9" fill="var(--acc)"/>
+<g fill="none" stroke="var(--sig)" stroke-width="2">
+<path d="M110 160C170 160 170 70 205 70" marker-end="url(#main-casse-a)"/>
+<path d="M110 220C170 220 170 318 205 318" marker-end="url(#main-casse-a)"/>
+</g>
+<g fill="var(--ink)" stroke="none">
+<text x="16" y="164">MAIN L</text><text x="16" y="224">MAIN R</text>
+<text x="63" y="282" text-anchor="middle" font-size="11">retro del mixer</text>
+<text x="267" y="14" text-anchor="middle">cassa L</text><text x="267" y="388" text-anchor="middle">cassa R</text>
+<text x="63" y="312" text-anchor="middle" font-size="11">maschio sul mixer,</text><text x="63" y="328" text-anchor="middle" font-size="11">femmina sulla cassa</text>
+<text x="267" y="138" text-anchor="middle" font-size="11">LINE, non MIC</text>
+<text x="267" y="266" text-anchor="middle" font-size="11">LINE, non MIC</text>
+</g>
+</svg>

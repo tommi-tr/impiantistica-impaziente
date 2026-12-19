@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 390" data-wide="1" role="img" aria-label="Vista laterale: la cassa su treppiede sta sopra le teste, inclinata verso il basso, con l'asse puntato al fondo della sala e un ventaglio che copre tutto il pubblico. Una cassa a terra con l'asse sulle prime file è sbagliata. Ogni raddoppio di distanza fa perdere 6 dB." fill="none" stroke="var(--ink)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" font-family="inherit" font-size="12">
+<defs><marker id="altezza-a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M1 1L9 5L1 9z" fill="var(--sig)" stroke="none"/></marker><marker id="altezza-d" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1 8L5 1L9 8z" fill="var(--soft)" stroke="none"/></marker></defs>
+<!-- palco e pavimento -->
+<rect x="10" y="270" width="270" height="40" fill="var(--card)"/>
+<path d="M280 310H710" stroke="var(--ink)"/>
+<path d="M10 272H710" stroke="var(--rule)" stroke-dasharray="3 5"/>
+<!-- cassa giusta su treppiede -->
+<path d="M140 190L120 270M140 190L160 270M140 190V270" stroke="var(--soft)"/>
+<g transform="rotate(8 140 172)"><rect x="118" y="150" width="44" height="44" rx="3" fill="var(--card)"/><circle cx="140" cy="176" r="12"/><circle cx="140" cy="161" r="4"/></g>
+<!-- ventaglio -->
+<path d="M164 172L700 190M164 172L450 310" stroke="var(--rule)" stroke-dasharray="6 5"/>
+<path d="M164 172L664 262" stroke="var(--sig)" stroke-width="2" stroke-dasharray="8 5" marker-end="url(#altezza-a)"/>
+<!-- cassa sbagliata a terra -->
+<rect x="215" y="228" width="50" height="42" rx="3" fill="var(--card)"/><circle cx="240" cy="254" r="11"/><circle cx="240" cy="238" r="4"/>
+<path d="M268 250H420" stroke="var(--r)" stroke-width="2" stroke-dasharray="6 4"/>
+<path d="M412 242L428 258M428 242L412 258" stroke="var(--r)" stroke-width="3"/>
+<!-- quota -->
+<path d="M44 272V176" stroke="var(--soft)" marker-start="url(#altezza-d)" marker-end="url(#altezza-d)"/>
+<!-- pubblico -->
+<g>
+<circle cx="450" cy="272" r="7" fill="var(--bg)"/><path d="M438 310q12-26 24 0"/>
+<circle cx="560" cy="272" r="7" fill="var(--bg)"/><path d="M548 310q12-26 24 0"/>
+<circle cx="670" cy="272" r="7" fill="var(--bg)"/><path d="M658 310q12-26 24 0"/>
+</g>
+<g fill="var(--ink)" stroke="none">
+<text x="54" y="226">sopra le teste</text>
+<text x="140" y="140" text-anchor="middle">cassa su treppiede</text>
+<text x="240" y="288" text-anchor="middle" font-size="11">cassa a terra</text>
+<text x="440" y="232" fill="var(--r)" stroke="none">sbagliato</text>
+<text x="450" y="336" text-anchor="middle">prima fila</text><text x="560" y="336" text-anchor="middle">metà sala</text><text x="670" y="336" text-anchor="middle">fondo</text>
+<text x="450" y="358" text-anchor="middle" font-size="11">0 dB</text><text x="560" y="358" text-anchor="middle" font-size="11">−6 dB</text><text x="670" y="358" text-anchor="middle" font-size="11">−12 dB</text>
+<text x="540" y="148" text-anchor="middle">asse verso il fondo</text>
+</g>
+<g fill="var(--soft)" stroke="none"><text x="40" y="296" font-size="11">palco</text><text x="360" y="382" text-anchor="middle" font-size="11">ogni raddoppio di distanza: −6 dB</text></g>
+</svg>

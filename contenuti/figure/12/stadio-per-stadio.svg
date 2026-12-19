@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 370" data-wide="1" role="img" aria-label="La catena del segnale in 13 tappe, dalla sorgente alla cassa, ciascuna con la sua domanda di controllo; il PFL manda il segnale alle cuffie; per trovare il guasto si controlla il punto di mezzo e si dividono i tratti a metà." font-family="inherit" font-size="12" fill="none" stroke="none">
+<defs><marker id="stadio-per-stadio-a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M1 1L9 5L1 9z" fill="var(--sig)" stroke="none"/></marker></defs>
+<rect x="10" y="62" width="90" height="56" rx="5" fill="var(--card)" stroke="var(--ink)" stroke-width="1.6"/>
+<text x="55" y="91" text-anchor="middle" fill="var(--ink)">sorgente</text>
+<circle cx="10" cy="62" r="10" fill="var(--bg)" stroke="var(--ink)" stroke-width="1.6"/><text x="10" y="66" text-anchor="middle" fill="var(--ink)">1</text>
+<text x="55" y="138" text-anchor="middle" fill="var(--soft)">acceso?</text>
+<rect x="110" y="62" width="90" height="56" rx="5" fill="var(--card)" stroke="var(--ink)" stroke-width="1.6"/>
+<text x="155" y="91" text-anchor="middle" fill="var(--ink)">cavo</text>
+<circle cx="110" cy="62" r="10" fill="var(--bg)" stroke="var(--ink)" stroke-width="1.6"/><text x="110" y="66" text-anchor="middle" fill="var(--ink)">2</text>
+<text x="155" y="138" text-anchor="middle" fill="var(--soft)">cavo buono?</text>
+<rect x="210" y="62" width="90" height="56" rx="5" fill="var(--card)" stroke="var(--ink)" stroke-width="1.6"/>
+<text x="255" y="84" text-anchor="middle" fill="var(--ink)">ingresso</text><text x="255" y="98" text-anchor="middle" fill="var(--ink)">canale</text>
+<circle cx="210" cy="62" r="10" fill="var(--bg)" stroke="var(--ink)" stroke-width="1.6"/><text x="210" y="66" text-anchor="middle" fill="var(--ink)">3</text>
+<text x="255" y="138" text-anchor="middle" fill="var(--soft)">cannon o jack</text>
+<rect x="310" y="62" width="90" height="56" rx="5" fill="var(--card)" stroke="var(--acc)" stroke-width="2.6"/>
+<text x="355" y="84" text-anchor="middle" fill="var(--ink)">GAIN</text><text x="355" y="98" text-anchor="middle" fill="var(--ink)">+ PFL</text>
+<circle cx="343" cy="109" r="3.5" fill="var(--g)" stroke="var(--ink)" stroke-width="1"/>
+<circle cx="355" cy="109" r="3.5" fill="var(--g)" stroke="var(--ink)" stroke-width="1"/>
+<circle cx="367" cy="109" r="3.5" fill="var(--y)" stroke="var(--ink)" stroke-width="1"/>
+<circle cx="310" cy="62" r="10" fill="var(--bg)" stroke="var(--ink)" stroke-width="1.6"/><text x="310" y="66" text-anchor="middle" fill="var(--ink)">4</text>
+<text x="355" y="138" text-anchor="middle" fill="var(--soft)">lucine?</text>
+<rect x="410" y="62" width="90" height="56" rx="5" fill="var(--card)" stroke="var(--ink)" stroke-width="1.6"/>
+<text x="455" y="84" text-anchor="middle" fill="var(--ink)">insert /</text><text x="455" y="98" text-anchor="middle" fill="var(--ink)">compressore</text>
+<circle cx="410" cy="62" r="10" fill="var(--bg)" stroke="var(--ink)" stroke-width="1.6"/><text x="410" y="66" text-anchor="middle" fill="var(--ink)">5</text>
+<text x="455" y="138" text-anchor="middle" fill="var(--soft)">esterno acceso?</text>
+<rect x="510" y="62" width="90" height="56" rx="5" fill="var(--card)" stroke="var(--ink)" stroke-width="1.6"/>
+<text x="555" y="84" text-anchor="middle" fill="var(--ink)">EQ /</text><text x="555" y="98" text-anchor="middle" fill="var(--ink)">low cut</text>
+<circle cx="510" cy="62" r="10" fill="var(--bg)" stroke="var(--ink)" stroke-width="1.6"/><text x="510" y="66" text-anchor="middle" fill="var(--ink)">6</text>
+<text x="555" y="138" text-anchor="middle" fill="var(--soft)">EQ a metà?</text>
+<rect x="610" y="62" width="90" height="56" rx="5" fill="var(--card)" stroke="var(--ink)" stroke-width="1.6"/>
+<text x="655" y="84" text-anchor="middle" fill="var(--ink)">MUTE e</text><text x="655" y="98" text-anchor="middle" fill="var(--ink)">cursore</text>
+<circle cx="610" cy="62" r="10" fill="var(--bg)" stroke="var(--ink)" stroke-width="1.6"/><text x="610" y="66" text-anchor="middle" fill="var(--ink)">7</text>
+<text x="655" y="138" text-anchor="middle" fill="var(--soft)">mute? cursore?</text>
+<rect x="10" y="200" width="90" height="56" rx="5" fill="var(--card)" stroke="var(--ink)" stroke-width="1.6"/>
+<text x="55" y="222" text-anchor="middle" fill="var(--ink)">PAN /</text><text x="55" y="236" text-anchor="middle" fill="var(--ink)">assegnazioni</text>
+<circle cx="10" cy="200" r="10" fill="var(--bg)" stroke="var(--ink)" stroke-width="1.6"/><text x="10" y="204" text-anchor="middle" fill="var(--ink)">8</text>
+<text x="55" y="276" text-anchor="middle" fill="var(--soft)">assegnato?</text>
+<rect x="110" y="200" width="90" height="56" rx="5" fill="var(--card)" stroke="var(--acc)" stroke-width="2.6"/>
+<text x="155" y="222" text-anchor="middle" fill="var(--ink)">MAIN MIX</text><text x="155" y="236" text-anchor="middle" fill="var(--ink)">meter</text>
+<circle cx="143" cy="247" r="3.5" fill="var(--g)" stroke="var(--ink)" stroke-width="1"/>
+<circle cx="155" cy="247" r="3.5" fill="var(--g)" stroke="var(--ink)" stroke-width="1"/>
+<circle cx="167" cy="247" r="3.5" fill="var(--y)" stroke="var(--ink)" stroke-width="1"/>
+<circle cx="110" cy="200" r="10" fill="var(--bg)" stroke="var(--ink)" stroke-width="1.6"/><text x="110" y="204" text-anchor="middle" fill="var(--ink)">9</text>
+<text x="155" y="276" text-anchor="middle" fill="var(--soft)">lucine?</text>
+<rect x="210" y="200" width="90" height="56" rx="5" fill="var(--card)" stroke="var(--ink)" stroke-width="1.6"/>
+<text x="255" y="229" text-anchor="middle" fill="var(--ink)">BREAK</text>
+<circle cx="210" cy="200" r="10" fill="var(--bg)" stroke="var(--ink)" stroke-width="1.6"/><text x="210" y="204" text-anchor="middle" fill="var(--ink)">10</text>
+<text x="255" y="276" text-anchor="middle" fill="var(--soft)">spento?</text>
+<rect x="310" y="200" width="90" height="56" rx="5" fill="var(--card)" stroke="var(--ink)" stroke-width="1.6"/>
+<text x="355" y="222" text-anchor="middle" fill="var(--ink)">cursore</text><text x="355" y="236" text-anchor="middle" fill="var(--ink)">MAIN MIX</text>
+<circle cx="310" cy="200" r="10" fill="var(--bg)" stroke="var(--ink)" stroke-width="1.6"/><text x="310" y="204" text-anchor="middle" fill="var(--ink)">11</text>
+<text x="355" y="276" text-anchor="middle" fill="var(--soft)">alzato?</text>
+<rect x="410" y="200" width="90" height="56" rx="5" fill="var(--card)" stroke="var(--ink)" stroke-width="1.6"/>
+<text x="455" y="222" text-anchor="middle" fill="var(--ink)">uscite MAIN</text><text x="455" y="236" text-anchor="middle" fill="var(--ink)">+ cavo</text>
+<circle cx="410" cy="200" r="10" fill="var(--bg)" stroke="var(--ink)" stroke-width="1.6"/><text x="410" y="204" text-anchor="middle" fill="var(--ink)">12</text>
+<text x="455" y="276" text-anchor="middle" fill="var(--soft)">cavi ok?</text>
+<rect x="510" y="200" width="90" height="56" rx="5" fill="var(--card)" stroke="var(--ink)" stroke-width="1.6"/>
+<text x="555" y="229" text-anchor="middle" fill="var(--ink)">cassa</text>
+<circle cx="510" cy="200" r="10" fill="var(--bg)" stroke="var(--ink)" stroke-width="1.6"/><text x="510" y="204" text-anchor="middle" fill="var(--ink)">13</text>
+<text x="555" y="276" text-anchor="middle" fill="var(--soft)">corrente?</text>
+<path d="M102 90H108" stroke="var(--sig)" stroke-width="2" stroke-linecap="round" marker-end="url(#stadio-per-stadio-a)"/>
+<path d="M202 90H208" stroke="var(--sig)" stroke-width="2" stroke-linecap="round" marker-end="url(#stadio-per-stadio-a)"/>
+<path d="M302 90H308" stroke="var(--sig)" stroke-width="2" stroke-linecap="round" marker-end="url(#stadio-per-stadio-a)"/>
+<path d="M402 90H408" stroke="var(--sig)" stroke-width="2" stroke-linecap="round" marker-end="url(#stadio-per-stadio-a)"/>
+<path d="M502 90H508" stroke="var(--sig)" stroke-width="2" stroke-linecap="round" marker-end="url(#stadio-per-stadio-a)"/>
+<path d="M602 90H608" stroke="var(--sig)" stroke-width="2" stroke-linecap="round" marker-end="url(#stadio-per-stadio-a)"/>
+<path d="M102 228H108" stroke="var(--sig)" stroke-width="2" stroke-linecap="round" marker-end="url(#stadio-per-stadio-a)"/>
+<path d="M202 228H208" stroke="var(--sig)" stroke-width="2" stroke-linecap="round" marker-end="url(#stadio-per-stadio-a)"/>
+<path d="M302 228H308" stroke="var(--sig)" stroke-width="2" stroke-linecap="round" marker-end="url(#stadio-per-stadio-a)"/>
+<path d="M402 228H408" stroke="var(--sig)" stroke-width="2" stroke-linecap="round" marker-end="url(#stadio-per-stadio-a)"/>
+<path d="M502 228H508" stroke="var(--sig)" stroke-width="2" stroke-linecap="round" marker-end="url(#stadio-per-stadio-a)"/>
+<path d="M702 90H714V170H55V196" stroke="var(--sig)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#stadio-per-stadio-a)"/>
+<path d="M355 58V36" stroke="var(--ink)" stroke-width="1.6" stroke-dasharray="4 3" stroke-linecap="round" marker-end="url(#stadio-per-stadio-a)"/>
+<g stroke="var(--ink)" stroke-width="1.6" stroke-linecap="round" fill="var(--card)"><path d="M338 24q0-16 17-16t17 16" fill="none"/><rect x="334" y="22" width="8" height="12" rx="2"/><rect x="368" y="22" width="8" height="12" rx="2"/></g>
+<text x="390" y="26" fill="var(--soft)">cuffie (PFL)</text>
+<g stroke="var(--ink)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M10 330H710"/><path d="M10 322V338M710 322V338M360 322V338"/><path d="M360 316L350 304H370Z" fill="var(--acc)"/></g>
+<text x="10" y="354" fill="var(--soft)">sorgente</text><text x="710" y="354" text-anchor="end" fill="var(--soft)">cassa</text><text x="360" y="354" text-anchor="middle" fill="var(--ink)">dividi a metà: controlla il punto di mezzo</text>
+</svg>

@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 380" data-wide="1" role="img" aria-label="Sezione Internal FX: manopola PRESET a rotazione continua, display con il numero 03 e, intorno, i 16 preset: 1 Bright Room, 2 Warm Lounge, 3 Small Stage, 4 Warm Theater, 5 Warm Hall, 6 Concert Hall, 7 Plate Reverb, 8 Cathedral, 9 Chorus, 10 Chorus + Reverb, 11 Doubler, 12 Echo, 13 DLY 1 Fast, 14 DLY 2 Med, 15 DLY 3 Slow, 16 Pan Delay. Cerchio = riverberi, triangolo = chorus, quadrato = echi e delay." font-family="inherit" font-size="13" fill="none" stroke="none">
+<defs><marker id="preset-a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M1 1L9 5L1 9z" fill="var(--soft)" stroke="none"/></marker></defs>
+<g fill="none" stroke="var(--ink)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+<ellipse cx="360" cy="190" rx="215" ry="135" stroke="var(--rule)"/>
+<!-- manopola -->
+<circle cx="310" cy="180" r="38" fill="var(--card)"/>
+<circle cx="310" cy="180" r="28" fill="var(--bg)"/>
+<path d="M310 180v-26" stroke-width="2.4"/>
+<path d="M310 126a54 54 0 0 1 48 28" stroke="var(--soft)" marker-end="url(#preset-a)"/>
+<path d="M310 234a54 54 0 0 1 -48 -28" stroke="var(--soft)" marker-end="url(#preset-a)"/>
+<!-- display -->
+<rect x="390" y="158" width="70" height="44" rx="5" fill="var(--bg)"/>
+<!-- marker riverberi -->
+<circle cx="394" cy="80" r="4.5"/><circle cx="457" cy="97" r="4.5"/><circle cx="506" cy="128" r="4.5" fill="var(--acc)"/><circle cx="532" cy="168" r="4.5"/><circle cx="532" cy="212" r="4.5"/><circle cx="506" cy="252" r="4.5"/><circle cx="457" cy="283" r="4.5"/><circle cx="394" cy="300" r="4.5"/>
+<circle cx="506" cy="128" r="9" stroke="var(--acc)" stroke-width="2.4"/>
+<!-- marker chorus -->
+<path d="M326 296l5 8h-10zM263 279l5 8h-10zM214 248l5 8h-10z"/>
+<!-- marker echo/delay -->
+<rect x="184" y="208" width="8" height="8"/><rect x="184" y="164" width="8" height="8"/><rect x="210" y="124" width="8" height="8"/><rect x="259" y="93" width="8" height="8"/><rect x="322" y="76" width="8" height="8"/>
+<!-- esempi famiglie -->
+
+</g>
+<g fill="var(--ink)">
+<text x="425" y="188" text-anchor="middle" font-size="22" font-weight="bold">03</text>
+<text x="250" y="262" text-anchor="middle" font-size="12">PRESET</text>
+<text x="400" y="62" text-anchor="middle">1 Bright Room</text>
+<text x="474" y="82">2 Warm Lounge</text>
+<text x="530" y="119" font-weight="bold">3 Small Stage</text>
+<text x="561" y="168">4 Warm Theater</text>
+<text x="561" y="220">5 Warm Hall</text>
+<text x="530" y="269">6 Concert Hall</text>
+<text x="474" y="306">7 Plate Reverb</text>
+<text x="400" y="326" text-anchor="middle">8 Cathedral</text>
+<text x="320" y="326" text-anchor="middle">9 Chorus</text>
+<text x="246" y="306" text-anchor="end">10 Chorus + Reverb</text>
+<text x="190" y="269" text-anchor="end">11 Doubler</text>
+<text x="159" y="220" text-anchor="end">12 Echo</text>
+<text x="159" y="168" text-anchor="end">13 DLY 1 Fast</text>
+<text x="190" y="119" text-anchor="end">14 DLY 2 Med</text>
+<text x="246" y="82" text-anchor="end">15 DLY 3 Slow</text>
+<text x="320" y="62" text-anchor="middle">16 Pan Delay</text>
+</g>
+<g fill="var(--soft)" font-size="12">
+<text x="440" y="130" text-anchor="middle">internal FX</text>
+<text x="360" y="244" text-anchor="middle">○ 1-8 riverberi</text>
+<text x="360" y="260" text-anchor="middle">△ 9-11 chorus e doubler</text>
+<text x="360" y="276" text-anchor="middle">□ 12-16 echo e delay</text>
+</g>
+</svg>

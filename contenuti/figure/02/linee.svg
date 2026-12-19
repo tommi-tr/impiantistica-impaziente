@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 430" role="img" aria-label="Quadro elettrico con tre interruttori: linea 1 audio verso mixer, due casse e computer tramite ciabatta; linee 2 e 3 verso i fari sinistro e destro di un palco. L'interruttore della linea 2 è spento e i fari di sinistra sono spenti." font-family="inherit" font-size="12" stroke-linecap="round" stroke-linejoin="round">
+<rect x="10" y="10" width="300" height="92" rx="6" fill="var(--card)" stroke="var(--ink)" stroke-width="1.6"/>
+<g fill="var(--bg)" stroke="var(--ink)" stroke-width="1.6">
+<rect x="39" y="22" width="22" height="34" rx="3"/>
+<rect x="149" y="22" width="22" height="34" rx="3"/>
+<rect x="259" y="22" width="22" height="34" rx="3"/>
+</g>
+<rect x="144" y="17" width="32" height="44" rx="5" fill="none" stroke="var(--acc)" stroke-width="3"/>
+<g fill="none" stroke="var(--ink)" stroke-width="3">
+<path d="M50 40V28M270 40V28"/>
+<path d="M160 38V50"/>
+</g>
+<g fill="var(--ink)" stroke="none" text-anchor="middle">
+<text x="50" y="78">Linea 1:</text><text x="50" y="93" font-weight="bold">audio</text>
+<text x="160" y="78">Linea 2:</text><text x="160" y="93" font-weight="bold">luci sinistra</text>
+<text x="270" y="78">Linea 3:</text><text x="270" y="93" font-weight="bold">luci destra</text>
+</g>
+<text x="182" y="43" fill="var(--acc)" font-weight="bold" font-size="13">spento</text>
+<g fill="none" stroke="var(--pow)" stroke-width="2">
+<path d="M50 102V145"/>
+<path d="M160 102V320" stroke-dasharray="6 4"/>
+<path d="M270 102V320"/>
+</g>
+<rect x="10" y="125" width="124" height="205" rx="6" fill="none" stroke="var(--rule)" stroke-width="1.6" stroke-dasharray="4 4"/>
+<g fill="var(--card)" stroke="var(--ink)" stroke-width="1.6">
+<rect x="20" y="145" width="104" height="14" rx="3"/>
+<rect x="22" y="195" width="40" height="22" rx="3"/>
+<rect x="76" y="195" width="40" height="22" rx="3"/>
+<rect x="20" y="248" width="44" height="64" rx="4"/>
+<rect x="74" y="248" width="44" height="64" rx="4"/>
+</g>
+<g fill="none" stroke="var(--pow)" stroke-width="2">
+<path d="M42 159V195M96 159V195M42 217V248M96 217V248"/>
+</g>
+<g fill="var(--bg)" stroke="var(--ink)" stroke-width="1.6">
+<circle cx="42" cy="288" r="12"/><circle cx="96" cy="288" r="12"/>
+<circle cx="42" cy="262" r="4"/><circle cx="96" cy="262" r="4"/>
+<circle cx="35" cy="152" r="2.5"/><circle cx="55" cy="152" r="2.5"/><circle cx="75" cy="152" r="2.5"/><circle cx="95" cy="152" r="2.5"/><circle cx="112" cy="152" r="2.5"/>
+</g>
+<g fill="var(--ink)" stroke="none" text-anchor="middle">
+<text x="42" y="210" font-size="11">mixer</text>
+<text x="96" y="210" font-size="11">computer</text>
+<text x="72" y="344" >impianto audio</text>
+</g>
+<g fill="var(--bg)" stroke="var(--ink)" stroke-width="1.6">
+<path d="M150 322H170L174 340H146z"/>
+<path d="M260 322H280L284 340H256z"/>
+</g>
+<g fill="none" stroke="var(--soft)" stroke-width="1.6" stroke-dasharray="3 4">
+<path d="M270 348L262 368M278 348V368M286 348L294 368"/>
+</g>
+<g fill="var(--card)" stroke="var(--ink)" stroke-width="1.6">
+<rect x="150" y="372" width="160" height="18" rx="3"/>
+</g>
+<g fill="var(--ink)" stroke="none" text-anchor="middle">
+<text x="230" y="410">palco</text>
+<text x="160" y="360" fill="var(--soft)" font-size="11">spenti</text>
+</g>
+</svg>

@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 335" data-wide="1" role="img" aria-label="Connettori industriali visti di fronte, maschio e femmina: a sinistra la coppia monofase blu con tre contatti e ghiera, a destra la coppia trifase rossa più grossa con cinque contatti. Sotto la sequenza: solleva il coperchio della femmina, inserisci il maschio, avvita la ghiera." font-family="inherit" font-size="13" stroke-linecap="round" stroke-linejoin="round">
+<defs><marker id="industriale-a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M1 1L9 5L1 9z" fill="var(--acc)" stroke="var(--acc)"/></marker></defs>
+<circle cx="80" cy="95" r="50" fill="var(--sig)" fill-opacity="0.3" stroke="var(--ink)" stroke-width="1.6"/>
+<circle cx="80" cy="95" r="36" fill="var(--card)" stroke="var(--ink)" stroke-width="1.6"/>
+<path d="M125.0 95.0L130.0 95.0" stroke="var(--ink)" stroke-width="1.6" fill="none"/>
+<path d="M121.6 112.2L126.2 114.1" stroke="var(--ink)" stroke-width="1.6" fill="none"/>
+<path d="M111.8 126.8L115.4 130.4" stroke="var(--ink)" stroke-width="1.6" fill="none"/>
+<path d="M97.2 136.6L99.1 141.2" stroke="var(--ink)" stroke-width="1.6" fill="none"/>
+<path d="M80.0 140.0L80.0 145.0" stroke="var(--ink)" stroke-width="1.6" fill="none"/>
+<path d="M62.8 136.6L60.9 141.2" stroke="var(--ink)" stroke-width="1.6" fill="none"/>
+<path d="M48.2 126.8L44.6 130.4" stroke="var(--ink)" stroke-width="1.6" fill="none"/>
+<path d="M38.4 112.2L33.8 114.1" stroke="var(--ink)" stroke-width="1.6" fill="none"/>
+<path d="M35.0 95.0L30.0 95.0" stroke="var(--ink)" stroke-width="1.6" fill="none"/>
+<path d="M38.4 77.8L33.8 75.9" stroke="var(--ink)" stroke-width="1.6" fill="none"/>
+<path d="M48.2 63.2L44.6 59.6" stroke="var(--ink)" stroke-width="1.6" fill="none"/>
+<path d="M62.8 53.4L60.9 48.8" stroke="var(--ink)" stroke-width="1.6" fill="none"/>
+<path d="M80.0 50.0L80.0 45.0" stroke="var(--ink)" stroke-width="1.6" fill="none"/>
+<path d="M97.2 53.4L99.1 48.8" stroke="var(--ink)" stroke-width="1.6" fill="none"/>
+<path d="M111.8 63.2L115.4 59.6" stroke="var(--ink)" stroke-width="1.6" fill="none"/>
+<path d="M121.6 77.8L126.2 75.9" stroke="var(--ink)" stroke-width="1.6" fill="none"/>
+<circle cx="80" cy="75" r="5" fill="var(--ink)" stroke="var(--ink)" stroke-width="1.6"/>
+<circle cx="63" cy="105" r="5" fill="var(--ink)" stroke="var(--ink)" stroke-width="1.6"/>
+<circle cx="97" cy="105" r="5" fill="var(--ink)" stroke="var(--ink)" stroke-width="1.6"/>
+<circle cx="220" cy="95" r="50" fill="var(--sig)" fill-opacity="0.3" stroke="var(--ink)" stroke-width="1.6"/>
+<circle cx="220" cy="95" r="36" fill="var(--card)" stroke="var(--ink)" stroke-width="1.6"/>
+<path d="M212 59V67M228 59V67" stroke="var(--ink)" stroke-width="1.6" fill="none"/>
+<circle cx="220" cy="75" r="6" fill="var(--bg)" stroke="var(--ink)" stroke-width="1.6"/>
+<circle cx="203" cy="105" r="6" fill="var(--bg)" stroke="var(--ink)" stroke-width="1.6"/>
+<circle cx="237" cy="105" r="6" fill="var(--bg)" stroke="var(--ink)" stroke-width="1.6"/>
+<circle cx="450" cy="95" r="60" fill="var(--pow)" fill-opacity="0.3" stroke="var(--ink)" stroke-width="1.6"/>
+<circle cx="450" cy="95" r="46" fill="var(--card)" stroke="var(--ink)" stroke-width="1.6"/>
+<path d="M505.0 95.0L510.0 95.0" stroke="var(--ink)" stroke-width="1.6" fill="none"/>
+<path d="M500.8 116.0L505.4 118.0" stroke="var(--ink)" stroke-width="1.6" fill="none"/>
+<path d="M488.9 133.9L492.4 137.4" stroke="var(--ink)" stroke-width="1.6" fill="none"/>
+<path d="M471.0 145.8L473.0 150.4" stroke="var(--ink)" stroke-width="1.6" fill="none"/>
+<path d="M450.0 150.0L450.0 155.0" stroke="var(--ink)" stroke-width="1.6" fill="none"/>
+<path d="M429.0 145.8L427.0 150.4" stroke="var(--ink)" stroke-width="1.6" fill="none"/>
+<path d="M411.1 133.9L407.6 137.4" stroke="var(--ink)" stroke-width="1.6" fill="none"/>
+<path d="M399.2 116.0L394.6 118.0" stroke="var(--ink)" stroke-width="1.6" fill="none"/>
+<path d="M395.0 95.0L390.0 95.0" stroke="var(--ink)" stroke-width="1.6" fill="none"/>
+<path d="M399.2 74.0L394.6 72.0" stroke="var(--ink)" stroke-width="1.6" fill="none"/>
+<path d="M411.1 56.1L407.6 52.6" stroke="var(--ink)" stroke-width="1.6" fill="none"/>
+<path d="M429.0 44.2L427.0 39.6" stroke="var(--ink)" stroke-width="1.6" fill="none"/>
+<path d="M450.0 40.0L450.0 35.0" stroke="var(--ink)" stroke-width="1.6" fill="none"/>
+<path d="M471.0 44.2L473.0 39.6" stroke="var(--ink)" stroke-width="1.6" fill="none"/>
+<path d="M488.9 56.1L492.4 52.6" stroke="var(--ink)" stroke-width="1.6" fill="none"/>
+<path d="M500.8 74.0L505.4 72.0" stroke="var(--ink)" stroke-width="1.6" fill="none"/>
+<circle cx="450" cy="71" r="5" fill="var(--ink)" stroke="var(--ink)" stroke-width="1.6"/>
+<circle cx="472" cy="88" r="5" fill="var(--ink)" stroke="var(--ink)" stroke-width="1.6"/>
+<circle cx="464" cy="114" r="5" fill="var(--ink)" stroke="var(--ink)" stroke-width="1.6"/>
+<circle cx="436" cy="114" r="5" fill="var(--ink)" stroke="var(--ink)" stroke-width="1.6"/>
+<circle cx="428" cy="88" r="5" fill="var(--ink)" stroke="var(--ink)" stroke-width="1.6"/>
+<circle cx="610" cy="95" r="60" fill="var(--pow)" fill-opacity="0.3" stroke="var(--ink)" stroke-width="1.6"/>
+<circle cx="610" cy="95" r="46" fill="var(--card)" stroke="var(--ink)" stroke-width="1.6"/>
+<path d="M602 49V57M618 49V57" stroke="var(--ink)" stroke-width="1.6" fill="none"/>
+<circle cx="610" cy="71" r="6" fill="var(--bg)" stroke="var(--ink)" stroke-width="1.6"/>
+<circle cx="632" cy="88" r="6" fill="var(--bg)" stroke="var(--ink)" stroke-width="1.6"/>
+<circle cx="624" cy="114" r="6" fill="var(--bg)" stroke="var(--ink)" stroke-width="1.6"/>
+<circle cx="596" cy="114" r="6" fill="var(--bg)" stroke="var(--ink)" stroke-width="1.6"/>
+<circle cx="588" cy="88" r="6" fill="var(--bg)" stroke="var(--ink)" stroke-width="1.6"/>
+<g fill="var(--soft)" stroke="none" font-size="12" text-anchor="middle"><text x="80" y="168">maschio</text><text x="220" y="168">femmina</text><text x="450" y="178">maschio</text><text x="610" y="178">femmina</text></g>
+<g fill="var(--ink)" stroke="none" text-anchor="middle" font-weight="bold"><text x="150" y="30" dy="-8">monofase, blu</text><text x="530" y="22">trifase, rossa</text></g>
+<path d="M360 20V205" stroke="var(--rule)" stroke-dasharray="4 4" fill="none"/>
+<g fill="var(--card)" stroke="var(--ink)" stroke-width="1.6">
+<rect x="60" y="244" width="70" height="30" rx="3"/>
+<rect x="240" y="244" width="40" height="30" rx="3"/><rect x="280" y="238" width="16" height="42" rx="3"/><rect x="330" y="244" width="60" height="30" rx="3"/>
+<rect x="470" y="244" width="110" height="30" rx="3"/><rect x="505" y="238" width="16" height="42" rx="3"/>
+</g>
+<g fill="none" stroke="var(--ink)" stroke-width="3"><path d="M130 244L152 226"/></g>
+<g fill="none" stroke="var(--acc)" stroke-width="2.4"><path d="M138 214Q162 198 178 216" marker-end="url(#industriale-a)"/><path d="M262 226H322" marker-end="url(#industriale-a)"/><path d="M490 226Q513 208 536 226" marker-end="url(#industriale-a)"/></g>
+<g fill="var(--ink)" stroke="none" text-anchor="middle" font-size="12"><text x="105" y="298">1. solleva il coperchio</text><text x="105" y="313">della femmina</text><text x="310" y="298">2. inserisci il maschio</text><text x="525" y="298">3. avvita la ghiera</text></g>
+</svg>

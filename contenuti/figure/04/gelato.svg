@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 420" role="img" aria-label="In alto il microfono gelato attaccato al mento sotto le labbra, a circa 2 millimetri dalla bocca; in basso lo stesso microfono lontano 20 centimetri, barrato in rosso: non si sente niente">
+<defs>
+<marker id="gelato-a" markerWidth="9" markerHeight="9" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L8,4 L0,8 Z" fill="var(--acc)" stroke="none"/></marker>
+<g id="gelato-testa" fill="var(--card)" stroke="var(--ink)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M60 170 L60 80 C60 40 90 18 118 24 C138 30 146 52 144 72 L156 98 L144 102 L146 112 L141 116 L147 121 L141 127 L144 137 C142 148 128 152 118 150 L118 170 Z"/><circle cx="124" cy="68" r="2" fill="var(--ink)"/></g>
+<g id="gelato-mic" fill="var(--card)" stroke="var(--ink)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M-10 12 L-6 75 H6 L10 12"/><path d="M-9.5 24 H9.5"/><circle r="13" fill="var(--bg)"/><path d="M-9 -9 L9 9 M-9 0 H9 M0 -9 V9 M-9 9 L9 -9" stroke="var(--rule)" stroke-width="1"/></g>
+</defs>
+<use href="#gelato-testa"/>
+<use href="#gelato-mic" transform="translate(157 132) rotate(-30)"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="157" cy="132" r="20" stroke="var(--acc)" stroke-width="2.4"/>
+<path d="M186 96 L170 114" stroke="var(--acc)" stroke-width="2" marker-end="url(#gelato-a)"/>
+<path d="M92 190 L118 158" stroke="var(--acc)" stroke-width="2" marker-end="url(#gelato-a)"/>
+<path d="M20 208 H300" stroke="var(--rule)"/>
+</g>
+<use href="#gelato-testa" transform="translate(0 215)"/>
+<use href="#gelato-mic" transform="translate(262 336) rotate(-30)"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M150 336 H246 M150 330 V342 M246 330 V342" stroke="var(--soft)" stroke-width="1.4"/>
+<path d="M266 330 L296 360 M296 330 L266 360" stroke="var(--r)" stroke-width="3.2"/>
+</g>
+<g font-family="inherit" font-size="12" fill="var(--ink)" stroke="none">
+<text x="190" y="90">2 mm</text>
+<text x="20" y="196" fill="var(--acc)">qui: il mento</text>
+<text x="198" y="326" text-anchor="middle" fill="var(--soft)">circa 20 cm</text>
+<text x="10" y="410" fill="var(--r)">non si sente niente</text>
+</g>
+</svg>

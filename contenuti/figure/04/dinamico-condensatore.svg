@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 420" data-wide="1" role="img" aria-label="Sezione di un microfono dinamico (membrana, bobina, magnete, uscita, nessuna alimentazione) a sinistra e di un condensatore (membrana, piastra posteriore, preamplificatore, ingresso 48 V dal cavo) a destra, con sotto un gelato e un panoramico su treppiede" font-family="inherit" font-size="13" stroke-linecap="round" stroke-linejoin="round">
+<defs><marker id="dinamico-condensatore-a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M1 1L9 5L1 9z" fill="var(--sig)" stroke="none"/></marker></defs>
+<path d="M360 20V400" fill="none" stroke="var(--rule)" stroke-width="1.6" stroke-dasharray="4 4"/>
+<!-- onde sonore -->
+<g fill="none" stroke="var(--sig)" stroke-width="2">
+<path d="M20 85H50" marker-end="url(#dinamico-condensatore-a)"/><path d="M20 115H50" marker-end="url(#dinamico-condensatore-a)"/>
+<path d="M380 85H410" marker-end="url(#dinamico-condensatore-a)"/><path d="M380 115H410" marker-end="url(#dinamico-condensatore-a)"/>
+</g>
+<!-- dinamico -->
+<g fill="none" stroke="var(--ink)" stroke-width="1.6">
+<path d="M62 60Q74 100 62 140" stroke-width="3"/>
+<path d="M120 60H220V140H120V118H96V82H120z" fill="var(--card)"/>
+<rect x="68" y="86" width="40" height="28" rx="2" fill="var(--bg)"/>
+<path d="M74 86V114M82 86V114M90 86V114M98 86V114M106 86V114"/>
+<path d="M62 100H68"/>
+</g>
+<g fill="none" stroke="var(--sig)" stroke-width="2"><path d="M88 114V170H260" marker-end="url(#dinamico-condensatore-a)"/></g>
+<rect x="120" y="60" width="50" height="80" fill="var(--acc)" fill-opacity="0.25" stroke="none"/>
+<!-- condensatore -->
+<g fill="none" stroke="var(--ink)" stroke-width="1.6">
+<path d="M422 60Q434 100 422 140" stroke-width="3"/>
+<path d="M458 60V140" stroke-width="3"/>
+<path d="M458 100H500"/>
+<path d="M500 70V130L560 100z" fill="var(--card)"/>
+<path d="M422 100V150H520V118" />
+</g>
+<g fill="none" stroke="var(--sig)" stroke-width="2"><path d="M560 100H620V170H640" marker-end="url(#dinamico-condensatore-a)"/></g>
+<g fill="none" stroke="var(--pow)" stroke-width="2"><path d="M530 120V196" /><path d="M530 196H500" stroke-dasharray="4 4"/></g>
+<!-- icone -->
+<g fill="none" stroke="var(--ink)" stroke-width="1.6">
+<circle cx="180" cy="290" r="26" fill="var(--card)"/>
+<path d="M156 290H204M162 276H198M162 304H198M180 264V316" stroke="var(--rule)"/>
+<path d="M168 316H192L186 385H174z" fill="var(--card)"/>
+<rect x="510" y="260" width="20" height="80" rx="10" fill="var(--card)"/>
+<path d="M520 340V362M520 362L496 392M520 362L544 392M520 362V392"/>
+</g>
+<g fill="var(--ink)" stroke="none">
+<text x="20" y="38" font-size="14" font-weight="bold">dinamico</text>
+<text x="165" y="48" text-anchor="middle" font-size="12">magnete</text>
+<text x="62" y="162" font-size="12" text-anchor="middle">membrana</text>
+<text x="88" y="196" font-size="12" fill="var(--soft)" text-anchor="middle">bobina</text>
+<text x="195" y="160" font-size="12">uscita</text>
+<text x="20" y="232" font-size="13" fill="var(--acc)" font-weight="bold">nessuna alimentazione</text>
+<text x="380" y="38" font-size="14" font-weight="bold">a condensatore</text>
+<text x="422" y="162" font-size="12" text-anchor="middle">membrana</text>
+<text x="470" y="48" font-size="12" text-anchor="middle">piastra posteriore</text>
+<text x="530" y="182" font-size="12" text-anchor="middle" fill="var(--soft)">preamplificatore</text>
+<text x="620" y="190" font-size="12" text-anchor="middle">uscita</text>
+<text x="530" y="214" font-size="13" text-anchor="middle" fill="var(--acc)" font-weight="bold">+48 V dal cavo</text>
+<text x="380" y="232" font-size="13" fill="var(--acc)" font-weight="bold">serve il tasto 48V</text>
+<text x="180" y="408" font-size="12" fill="var(--soft)" text-anchor="middle">il gelato</text>
+<text x="520" y="408" font-size="12" fill="var(--soft)" text-anchor="middle">il panoramico</text>
+</g>
+</svg>

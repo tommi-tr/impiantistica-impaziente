@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 260" role="img" aria-label="A sinistra un cavo con il connettore, a destra un cavo nudo con i fili scoperti" fill="none" stroke="var(--ink)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" font-family="inherit" font-size="12">
+<defs><marker id="connettore-nudo-ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M1 1L9 5L1 9z" fill="var(--ink)" stroke="none"/></marker></defs>
+<g fill="var(--ink)" stroke="none"><text x="80" y="245" text-anchor="middle">connettore</text><text x="240" y="245" text-anchor="middle">cavo nudo</text>
+<text x="110" y="82">coda del connettore</text><text x="110" y="97" fill="var(--soft)">qui si fissa il cavo</text></g>
+<!-- cavo + connettore -->
+<rect x="73" y="15" width="14" height="95" fill="var(--card)"/>
+<path d="M73 105H87L92 125H68Z" fill="var(--card)"/>
+<circle cx="80" cy="115" r="14" stroke="var(--acc)" stroke-width="2"/>
+<path d="M112 100L96 110" stroke-width="1.2" marker-end="url(#connettore-nudo-ah)"/>
+<rect x="62" y="125" width="36" height="50" rx="4" fill="var(--card)"/>
+<path d="M73 175V208Q80 218 87 208V175Z" fill="var(--card)"/>
+<rect x="73" y="192" width="14" height="4" fill="var(--ink)"/>
+<!-- cavo nudo -->
+<rect x="233" y="15" width="14" height="135" fill="var(--card)"/>
+<path d="M236 150Q232 175 222 205" stroke-width="2"/>
+<path d="M244 150Q250 175 262 205" stroke-width="2"/>
+<path d="M240 150Q237 172 242 198" stroke="var(--soft)" stroke-dasharray="3 3"/>
+<circle cx="222" cy="205" r="2" fill="var(--ink)"/><circle cx="262" cy="205" r="2" fill="var(--ink)"/>
+</svg>

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 270" role="img" aria-label="Coppie maschio e femmina di cannon e di jack: il segnale va dal maschio alla femmina" fill="none" stroke="var(--ink)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" font-family="inherit" font-size="12">
+<defs><marker id="maschio-femmina-ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M1 1L9 5L1 9z" fill="var(--sig)" stroke="none"/></marker></defs>
+<g fill="var(--ink)" stroke="none"><text x="10" y="22" fill="var(--soft)">cannon</text><text x="10" y="150" fill="var(--soft)">jack</text>
+<text x="60" y="120" text-anchor="middle">maschio = esce</text><text x="240" y="120" text-anchor="middle">femmina = riceve</text>
+<text x="65" y="248" text-anchor="middle">maschio = esce</text><text x="235" y="248" text-anchor="middle">femmina = riceve</text></g>
+<!-- cannon -->
+<rect x="15" y="45" width="40" height="50" rx="6" fill="var(--card)"/>
+<rect x="55" y="50" width="45" height="40" rx="3" fill="var(--card)"/>
+<path d="M63 60H96M63 70H96M63 80H96" stroke-width="3"/>
+<rect x="200" y="50" width="45" height="40" rx="3" fill="var(--card)"/>
+<path d="M204 60H228M204 70H228M204 80H228" stroke="var(--bg)" stroke-width="5"/>
+<rect x="245" y="45" width="40" height="50" rx="6" fill="var(--card)"/>
+<path d="M112 70H188" stroke="var(--sig)" stroke-width="2" marker-end="url(#maschio-femmina-ah)"/>
+<!-- jack -->
+<rect x="15" y="175" width="45" height="30" rx="5" fill="var(--card)"/>
+<path d="M60 183H108Q116 190 108 197H60Z" fill="var(--card)"/>
+<rect x="88" y="183" width="6" height="14" fill="var(--ink)"/>
+<rect x="200" y="172" width="70" height="36" rx="4" fill="var(--card)"/>
+<rect x="200" y="183" width="50" height="14" fill="var(--bg)"/>
+<path d="M124 190H188" stroke="var(--sig)" stroke-width="2" marker-end="url(#maschio-femmina-ah)"/>
+</svg>

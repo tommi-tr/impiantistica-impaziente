@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 190" role="img" aria-label="Dispositivo A con tre ingressi (IN 1, 2, 3) e due uscite (OUT 1, 2) collegate al dispositivo B, che ha due ingressi e una uscita verso destra." font-family="inherit" font-size="13" stroke-linecap="round" stroke-linejoin="round">
+<defs>
+<marker id="tanti-in-out-a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M1 1L9 5L1 9z" fill="var(--sig)" stroke="var(--sig)"/></marker>
+</defs>
+<g fill="var(--card)" stroke="var(--ink)" stroke-width="1.6">
+<rect x="70" y="30" width="70" height="120" rx="6"/>
+<rect x="210" y="50" width="60" height="80" rx="6"/>
+</g>
+<g fill="none" stroke="var(--sig)" stroke-width="2">
+<path d="M8 55H70" marker-end="url(#tanti-in-out-a)"/>
+<path d="M8 90H70" marker-end="url(#tanti-in-out-a)"/>
+<path d="M8 125H70" marker-end="url(#tanti-in-out-a)"/>
+<path d="M140 70H210" marker-end="url(#tanti-in-out-a)"/>
+<path d="M140 110H210" marker-end="url(#tanti-in-out-a)"/>
+<path d="M270 90H312" marker-end="url(#tanti-in-out-a)"/>
+</g>
+<g fill="var(--ink)" stroke="none" text-anchor="middle">
+<text x="105" y="95" font-size="22" font-weight="bold">A</text>
+<text x="240" y="96" font-size="22" font-weight="bold">B</text>
+<text x="34" y="48" font-size="12">IN 1</text>
+<text x="34" y="83" font-size="12">IN 2</text>
+<text x="34" y="118" font-size="12">IN 3</text>
+<text x="175" y="63" font-size="12">OUT 1</text>
+<text x="175" y="103" font-size="12">OUT 2</text>
+</g>
+<text x="160" y="178" fill="var(--soft)" font-size="12" text-anchor="middle">più ingressi, più uscite</text>
+</svg>

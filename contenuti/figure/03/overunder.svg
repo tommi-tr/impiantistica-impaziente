@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 375" role="img" aria-label="Quattro riquadri: giro Over, giro Under, secondo Over, rotolo finito chiuso con velcro vicino ai connettori" fill="none" stroke="var(--ink)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" font-family="inherit" font-size="12">
+<defs><marker id="overunder-ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M1 1L9 5L1 9z" fill="var(--acc)" stroke="none"/></marker></defs>
+<g stroke="var(--rule)"><rect x="5" y="5" width="150" height="180" rx="6"/><rect x="165" y="5" width="150" height="180" rx="6"/><rect x="5" y="195" width="150" height="180" rx="6"/><rect x="165" y="195" width="150" height="180" rx="6"/></g>
+<g fill="var(--ink)" stroke="none"><text x="13" y="24">1 over</text><text x="173" y="24">2 under</text><text x="13" y="214">3 over</text><text x="173" y="214">4 rotolo finito</text>
+<text x="80" y="178" text-anchor="middle" fill="var(--soft)">pollice fuori</text><text x="240" y="178" text-anchor="middle" fill="var(--soft)">pollice dentro</text><text x="80" y="368" text-anchor="middle" fill="var(--soft)">di nuovo over</text><text x="240" y="368" text-anchor="middle" fill="var(--soft)">connettori vicini</text>
+<text x="72" y="154" text-anchor="middle" font-size="11">mano</text><text x="232" y="154" text-anchor="middle" font-size="11">mano</text></g>
+<!-- 1 over -->
+<path d="M45 150C45 120 40 65 80 65C120 65 122 120 90 125" stroke-width="7"/><path d="M45 150C45 120 40 65 80 65C120 65 122 120 90 125" stroke="var(--card)" stroke-width="4"/>
+<rect x="30" y="130" width="30" height="20" rx="6" fill="var(--card)"/>
+<path d="M60 50Q80 36 100 50" stroke="var(--acc)" stroke-width="2" marker-end="url(#overunder-ah)"/>
+<!-- 2 under -->
+<path d="M275 150C275 120 280 65 240 65C200 65 198 120 230 125" stroke-width="7"/><path d="M275 150C275 120 280 65 240 65C200 65 198 120 230 125" stroke="var(--card)" stroke-width="4"/>
+<rect x="260" y="130" width="30" height="20" rx="6" fill="var(--card)"/>
+<path d="M260 50Q240 36 220 50" stroke="var(--acc)" stroke-width="2" marker-end="url(#overunder-ah)"/>
+<!-- 3 over x2 -->
+<path d="M45 340C45 310 40 255 80 255C120 255 122 310 90 315" stroke-width="7"/><path d="M45 340C45 310 40 255 80 255C120 255 122 310 90 315" stroke="var(--card)" stroke-width="4"/>
+<path d="M60 335C60 315 60 282 80 282C100 282 102 310 88 316" stroke-width="7"/><path d="M60 335C60 315 60 282 80 282C100 282 102 310 88 316" stroke="var(--card)" stroke-width="4"/>
+<rect x="30" y="320" width="30" height="20" rx="6" fill="var(--card)"/>
+<path d="M60 240Q80 226 100 240" stroke="var(--acc)" stroke-width="2" marker-end="url(#overunder-ah)"/>
+<!-- 4 rotolo -->
+<ellipse cx="240" cy="285" rx="56" ry="42" stroke-width="5"/><ellipse cx="240" cy="285" rx="56" ry="42" stroke="var(--card)" stroke-width="2.5"/>
+<ellipse cx="240" cy="285" rx="42" ry="31" stroke-width="5"/><ellipse cx="240" cy="285" rx="42" ry="31" stroke="var(--card)" stroke-width="2.5"/>
+<ellipse cx="240" cy="285" rx="28" ry="20" stroke-width="5"/><ellipse cx="240" cy="285" rx="28" ry="20" stroke="var(--card)" stroke-width="2.5"/>
+<rect x="224" y="314" width="32" height="12" rx="2" fill="var(--acc)"/>
+<rect x="222" y="334" width="10" height="16" rx="2" fill="var(--card)"/><rect x="248" y="334" width="10" height="16" rx="2" fill="var(--card)"/>
+<path d="M227 334V326M253 334V326"/>
+</svg>

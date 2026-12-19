@@ -1,0 +1,12 @@
+{
+  "name": "impiantistica-impaziente",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node build/build.mjs",
+    "check": "node build/check.mjs contenuti/capitoli contenuti/scaletta.js"
+  },
+  "devDependencies": {
+    "marked": "12.0.2"
+  }
+}

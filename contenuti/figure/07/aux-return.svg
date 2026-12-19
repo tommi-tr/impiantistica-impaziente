@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 410" data-wide="1" role="img" aria-label="Sezione aux: tre manopole master MON 1, MON 2 e FX con le uscite MON SEND 1, MON SEND 2 e FX SEND. L'FX SEND può andare, tratteggiato, a un effetto esterno, la cui uscita rientra negli ingressi STEREO RETURN L (MONO) e R, passa dalla manopola RETURN ed entra nel MAIN MIX." font-family="inherit" font-size="12" fill="none" stroke="none">
+<defs><marker id="aux-return-a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M1 1L9 5L1 9z" fill="var(--sig)" stroke="none"/></marker></defs>
+<g fill="none" stroke="var(--ink)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+<rect x="230" y="20" width="240" height="210" rx="6" fill="var(--card)"/>
+<circle cx="270" cy="100" r="14" fill="var(--bg)"/><path d="M270 100v-9"/>
+<circle cx="270" cy="145" r="14" fill="var(--bg)"/><path d="M270 145v-9"/>
+<circle cx="270" cy="190" r="14" fill="var(--bg)" stroke="var(--acc)" stroke-width="2.4"/><path d="M270 190v-9"/>
+<circle cx="470" cy="100" r="7" fill="var(--bg)"/><circle cx="470" cy="145" r="7" fill="var(--bg)"/><circle cx="470" cy="190" r="7" fill="var(--bg)"/>
+<!-- stereo return -->
+<circle cx="24" cy="330" r="7" fill="var(--bg)"/><circle cx="24" cy="365" r="7" fill="var(--bg)"/>
+<circle cx="150" cy="347" r="14" fill="var(--bg)" stroke="var(--acc)" stroke-width="2.4"/><path d="M150 347v-9"/>
+<rect x="290" y="320" width="130" height="55" rx="5" fill="var(--card)"/>
+<rect x="530" y="300" width="170" height="70" rx="5" fill="var(--card)" stroke-dasharray="6 4"/>
+</g>
+<g fill="none" stroke="var(--sig)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M290 100H456" marker-end="url(#aux-return-a)"/>
+<path d="M290 145H456" marker-end="url(#aux-return-a)"/>
+<path d="M290 190H456" marker-end="url(#aux-return-a)"/>
+<path d="M31 330H90V347"/><path d="M31 365H90V347"/>
+<path d="M90 347H128" marker-end="url(#aux-return-a)"/>
+<path d="M166 347H284" marker-end="url(#aux-return-a)"/>
+<path d="M610 370V398H10V330H15" stroke-dasharray="6 5" marker-end="url(#aux-return-a)"/>
+<path d="M10 365H15" stroke-dasharray="6 5" marker-end="url(#aux-return-a)"/>
+<path d="M477 190H520V250H615V294" stroke-dasharray="6 5" marker-end="url(#aux-return-a)"/>
+</g>
+<g fill="var(--ink)">
+<text x="350" y="46" text-anchor="middle">SEZIONE AUX</text>
+<text x="294" y="94" font-size="11">MON 1</text><text x="294" y="139" font-size="11">MON 2</text><text x="294" y="184" font-size="11">FX</text>
+<text x="488" y="104">MON SEND 1</text><text x="488" y="149">MON SEND 2</text><text x="488" y="178">FX SEND</text>
+<text x="40" y="324" font-size="11">L (MONO)</text><text x="40" y="369" font-size="11">R</text>
+<text x="10" y="306">STEREO RETURN</text>
+<text x="150" y="318" text-anchor="middle" font-size="11">RETURN</text>
+<text x="355" y="352" text-anchor="middle">MAIN MIX</text>
+<text x="615" y="340" text-anchor="middle">effetto esterno</text>
+</g>
+<g fill="var(--soft)">
+<text x="350" y="64" text-anchor="middle" font-size="11">aux master</text>
+<text x="294" y="218" font-size="11">l'FX arriva anche all'effetto interno</text>
+<text x="355" y="392" text-anchor="middle" font-size="11">e anche nel mix spia</text>
+</g>
+</svg>

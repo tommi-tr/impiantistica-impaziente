@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 300" role="img" aria-label="Spina jack piccola da 3,5 mm che si sdoppia in due jack grandi da 6,3 mm, con i diametri in scala" fill="none" stroke="var(--ink)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" font-family="inherit" font-size="12">
+<g fill="var(--ink)" stroke="none"><text x="10" y="92">al computer</text><text x="10" y="106">o telefono</text>
+<text x="165" y="40">al mixer, canale sinistro</text><text x="165" y="238">al mixer, canale destro</text>
+<text x="30" y="292" text-anchor="middle">3,5 mm</text><text x="100" y="292" text-anchor="middle">6,3 mm</text><text x="170" y="259" fill="var(--soft)">diametri in scala</text></g>
+<!-- jack piccolo -->
+<path d="M10 125H38V133H10Z" fill="var(--card)"/>
+<path d="M10 125H38V133H10Q4 129 10 125Z" fill="var(--card)"/>
+<rect x="26" y="125" width="3" height="8" fill="var(--ink)"/>
+<rect x="38" y="119" width="32" height="20" rx="4" fill="var(--card)"/>
+<!-- cavi a Y -->
+<path d="M70 129H110C140 129 140 70 175 70H212" stroke-width="6"/><path d="M70 129H110C140 129 140 70 175 70H212" stroke="var(--card)" stroke-width="3"/>
+<path d="M110 129C140 129 140 190 175 190H212" stroke-width="6"/><path d="M110 129C140 129 140 190 175 190H212" stroke="var(--card)" stroke-width="3"/>
+<!-- grandi -->
+<rect x="212" y="57" width="38" height="26" rx="5" fill="var(--card)"/>
+<path d="M250 63H305Q313 70 305 77H250Z" fill="var(--card)"/><rect x="284" y="63" width="5" height="14" fill="var(--ink)"/>
+<rect x="212" y="177" width="38" height="26" rx="5" fill="var(--card)"/>
+<path d="M250 183H305Q313 190 305 197H250Z" fill="var(--card)"/><rect x="284" y="183" width="5" height="14" fill="var(--ink)"/>
+<!-- scala -->
+<circle cx="30" cy="260" r="10.5" fill="var(--card)"/><circle cx="100" cy="260" r="19" fill="var(--card)"/>
+</svg>

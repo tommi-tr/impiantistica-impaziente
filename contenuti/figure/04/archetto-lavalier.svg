@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 400" data-wide="1" role="img" aria-label="Due persone di profilo. A sinistra l'archetto: capsula all'angolo della bocca a 1-2 cm, cavo lungo la schiena fino al beltpack in cintura; sbagliato metterla davanti alla bocca. A destra il lavalier a clip sullo sterno, a 15-20 cm dalla bocca, con il beltpack in cintura; sbagliato vicino al colletto che sfrega." font-family="inherit" font-size="13" stroke-linecap="round" stroke-linejoin="round">
+<g fill="none" stroke="var(--ink)" stroke-width="1.6">
+<!-- persona 1 (di profilo, guarda a destra) -->
+<circle cx="150" cy="90" r="34" fill="var(--card)"/>
+<path d="M184 90l8 4-8 4" />
+<path d="M140 124V140M110 140H190V300H110z" fill="var(--card)" />
+<path d="M110 140L90 220M190 140L206 220"/>
+<path d="M110 270H190" stroke-width="5"/>
+<rect x="104" y="262" width="22" height="26" rx="3" fill="var(--bg)"/>
+<!-- archetto -->
+<path d="M118 90Q118 52 150 56" stroke="var(--acc)" stroke-width="2.4"/>
+<path d="M118 90Q124 108 140 112Q160 114 176 108" stroke="var(--acc)" stroke-width="2.4"/>
+<circle cx="177" cy="108" r="4" fill="var(--acc)"/>
+<path d="M118 90Q108 130 112 262" stroke="var(--sig)" stroke-width="2" stroke-dasharray="5 3"/>
+<!-- croce davanti alla bocca -->
+<path d="M216 100l16 16M232 100l-16 16" stroke="var(--acc)" stroke-width="3"/>
+<!-- persona 2 -->
+<circle cx="500" cy="90" r="34" fill="var(--card)"/>
+<path d="M534 90l8 4-8 4"/>
+<path d="M490 124V140M460 140H540V300H460z" fill="var(--card)"/>
+<path d="M460 140L440 220M540 140L556 220"/>
+<path d="M460 270H540" stroke-width="5"/>
+<rect x="454" y="262" width="22" height="26" rx="3" fill="var(--bg)"/>
+<!-- lavalier -->
+<rect x="514" y="170" width="8" height="14" rx="3" fill="var(--acc)" stroke="var(--acc)"/>
+<path d="M518 184C500 220 470 240 466 262" stroke="var(--sig)" stroke-width="2"/>
+<path d="M490 132H530" stroke="var(--rule)"/>
+<!-- quota 15-20 cm -->
+<path d="M570 112V170" stroke="var(--soft)" stroke-width="1.2"/><path d="M564 112H576M564 170H576" stroke="var(--soft)" stroke-width="1.2"/>
+<!-- croce vicino al colletto -->
+<path d="M548 118l12 12M560 118l-12 12" stroke="var(--acc)" stroke-width="3"/>
+</g>
+<g fill="var(--ink)" stroke="none">
+<text x="150" y="28" font-size="14" font-weight="bold" text-anchor="middle">archetto</text>
+<text x="500" y="28" font-size="14" font-weight="bold" text-anchor="middle">lavalier</text>
+<text x="214" y="176" font-size="12" fill="var(--acc)" font-weight="bold">capsula all'angolo</text>
+<text x="214" y="191" font-size="12" fill="var(--acc)" font-weight="bold">della bocca (1-2 cm)</text>
+<text x="224" y="130" font-size="11" fill="var(--acc)" text-anchor="middle">no: davanti</text>
+<text x="224" y="144" font-size="11" fill="var(--acc)" text-anchor="middle">alla bocca</text>
+<text x="6" y="188" font-size="11" fill="var(--sig)" font-weight="bold">cavo</text>
+<text x="6" y="202" font-size="11" fill="var(--sig)" font-weight="bold">sulla schiena</text>
+<text x="150" y="320" font-size="12" text-anchor="middle">beltpack in cintura</text>
+<text x="500" y="320" font-size="12" text-anchor="middle">beltpack in cintura</text>
+<text x="580" y="146" font-size="11" fill="var(--soft)">15-20 cm</text>
+<text x="565" y="196" font-size="12" fill="var(--acc)" font-weight="bold">clip sullo sterno</text>
+<text x="600" y="100" font-size="11" fill="var(--acc)">no: vicino al colletto,</text>
+<text x="600" y="114" font-size="11" fill="var(--acc)">sfrega e fa rumore</text>
+</g>
+</svg>

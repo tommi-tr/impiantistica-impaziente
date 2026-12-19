@@ -1,0 +1,17 @@
+<svg viewBox="0 0 48 360" role="img" aria-label="Cavo cannon-jack">
+<g stroke="var(--ink)" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round">
+<path d="M24 4c3 0 4.5 2.4 4.5 5v4h-9V9c0-2.6 1.5-5 4.5-5z" fill="var(--soft)"/>
+<rect x="19.5" y="13" width="9" height="3" fill="var(--ink)"/>
+<rect x="19.5" y="16" width="9" height="12" fill="var(--soft)"/>
+<rect x="19.5" y="28" width="9" height="3" fill="var(--ink)"/>
+<rect x="19.5" y="31" width="9" height="20" fill="var(--soft)"/>
+<path d="M16 51h16l2 6v46l-4 12H18l-4-12V57z" fill="var(--ink)"/>
+<path d="M24 115v135" stroke="var(--ink)" stroke-width="5"/>
+<path d="M17 250h14l3 14H14z" fill="var(--ink)"/>
+<rect x="9" y="264" width="30" height="60" rx="4" fill="var(--card)"/>
+<path d="M13 276h22M13 282h22M13 288h22" stroke="var(--rule)"/>
+<rect x="11" y="324" width="26" height="28" rx="2" fill="var(--card)"/>
+<path d="M18 330v18M24 330v18M30 330v18" stroke="var(--ink)" stroke-width="2.4"/>
+</g>
+<circle cx="24" cy="300" r="4" fill="var(--acc)"/>
+</svg>

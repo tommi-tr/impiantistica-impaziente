@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 270" role="img" aria-label="Il bottoncino evidenziato sulla femmina del cannon e il maschio che si inserisce con un click" fill="none" stroke="var(--ink)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" font-family="inherit" font-size="12">
+<defs>
+<marker id="bottoncino-ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M1 1L9 5L1 9z" fill="var(--ink)" stroke="none"/></marker>
+<marker id="bottoncino-as" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M1 1L9 5L1 9z" fill="var(--sig)" stroke="none"/></marker>
+</defs>
+<g fill="var(--ink)" stroke="none"><text x="20" y="30">premi qui</text><text x="200" y="88">click</text>
+<text x="80" y="212" text-anchor="middle">femmina</text><text x="250" y="212" text-anchor="middle">maschio</text><text x="195" y="250" text-anchor="middle" fill="var(--soft)">inserisci finché senti il click</text></g>
+<!-- femmina -->
+<rect x="10" y="115" width="80" height="80" rx="8" fill="var(--card)"/>
+<rect x="90" y="125" width="60" height="60" rx="4" fill="var(--card)"/>
+<path d="M96 140H140M96 155H140M96 170H140" stroke="var(--bg)" stroke-width="7"/>
+<rect x="100" y="103" width="30" height="12" rx="3" fill="var(--acc)"/>
+<circle cx="115" cy="109" r="22" stroke="var(--acc)" stroke-width="2"/>
+<path d="M60 38L96 88" stroke-width="1.2" marker-end="url(#bottoncino-ah)"/>
+<!-- maschio -->
+<rect x="190" y="125" width="60" height="60" rx="4" fill="var(--card)"/>
+<path d="M196 140H244M196 155H244M196 170H244" stroke-width="3"/>
+<path d="M205 125V117H219V125" fill="var(--bg)"/>
+<path d="M212 92V114" stroke-width="1.2" marker-end="url(#bottoncino-ah)"/>
+<rect x="250" y="115" width="60" height="80" rx="8" fill="var(--card)"/>
+<path d="M235 225H160" stroke="var(--sig)" stroke-width="2" marker-end="url(#bottoncino-as)"/>
+</svg>

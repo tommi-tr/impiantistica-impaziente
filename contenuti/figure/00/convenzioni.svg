@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" role="img" aria-label="Legenda dei disegni: freccia del segnale audio, freccia tratteggiata della corrente elettrica, bordo evidenziato per il pezzo di cui si parla, tasto con scritta come sul mixer" font-family="inherit" font-size="13" stroke-linecap="round" stroke-linejoin="round">
+<defs>
+<marker id="convenzioni-s" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M1 1L9 5L1 9z" fill="var(--sig)" stroke="var(--sig)"/></marker>
+<marker id="convenzioni-p" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M1 1L9 5L1 9z" fill="var(--pow)" stroke="var(--pow)"/></marker>
+</defs>
+<g fill="none" stroke-width="3">
+<path d="M12 30H86" stroke="var(--sig)" marker-end="url(#convenzioni-s)"/>
+<path d="M12 78H86" stroke="var(--pow)" stroke-width="2.4" stroke-dasharray="7 5" marker-end="url(#convenzioni-p)"/>
+</g>
+<rect x="12" y="108" width="74" height="34" rx="4" fill="var(--card)" stroke="var(--acc)" stroke-width="3"/>
+<rect x="12" y="156" width="74" height="30" rx="6" fill="var(--card)" stroke="var(--ink)" stroke-width="1.6"/>
+<g fill="var(--ink)" stroke="none">
+<text x="104" y="35">segnale audio</text>
+<text x="104" y="83">corrente elettrica</text>
+<text x="104" y="121">il pezzo di cui</text>
+<text x="104" y="137">si parla</text>
+<text x="49" y="176" text-anchor="middle" font-size="13">GAIN</text>
+</g>
+<text x="104" y="167" fill="var(--soft)" font-size="12">stessa scritta</text>
+<text x="104" y="183" fill="var(--soft)" font-size="12">del mixer</text>
+</svg>

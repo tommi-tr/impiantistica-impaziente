@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 480" role="img" aria-label="Scala verticale dei livelli del segnale, dal più debole al più forte: microfono (zona piccola, ingresso cannon), strumento passivo (tramite DI box, ingresso cannon), linea con tastiera e computer (ingresso jack, il punto in cui tutto si incontra), cassa (zona molto alta, non va collegata agli ingressi del mixer)." font-family="inherit" font-size="13" stroke-linecap="round" stroke-linejoin="round">
+<defs>
+<marker id="livelli-a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M1 1L9 5L1 9z" fill="var(--sig)" stroke="var(--sig)"/></marker>
+</defs>
+<g stroke="var(--ink)" stroke-width="1.6">
+<rect x="112" y="410" width="30" height="30" fill="var(--sig)" fill-opacity="0.15"/>
+<rect x="112" y="350" width="30" height="60" fill="var(--sig)" fill-opacity="0.3"/>
+<rect x="112" y="260" width="30" height="90" fill="var(--sig)" fill-opacity="0.45"/>
+<rect x="112" y="100" width="30" height="160" fill="var(--sig)" fill-opacity="0.6"/>
+</g>
+<rect x="108" y="256" width="38" height="98" rx="3" fill="none" stroke="var(--acc)" stroke-width="3"/>
+<g fill="none" stroke="var(--sig)" stroke-width="2">
+<path d="M142 425H238" marker-end="url(#livelli-a)"/>
+<path d="M142 380H168"/>
+<path d="M208 380H238" marker-end="url(#livelli-a)"/>
+<path d="M146 305H238" marker-end="url(#livelli-a)"/>
+<path d="M142 180H238" marker-end="url(#livelli-a)"/>
+</g>
+<g fill="var(--bg)" stroke="var(--ink)" stroke-width="1.6">
+<circle cx="262" cy="425" r="14"/>
+<circle cx="262" cy="380" r="11"/>
+<circle cx="262" cy="305" r="11"/>
+<circle cx="262" cy="180" r="11"/>
+<circle cx="262" cy="305" r="4"/>
+<circle cx="262" cy="180" r="4"/>
+</g>
+<g fill="var(--card)" stroke="var(--ink)" stroke-width="1.6"><rect x="168" y="368" width="40" height="24" rx="3"/></g>
+<g fill="var(--ink)" stroke="none">
+<circle cx="257" cy="376" r="2"/><circle cx="267" cy="376" r="2"/><circle cx="262" cy="385" r="2"/>
+<circle cx="257" cy="421" r="2"/><circle cx="267" cy="421" r="2"/><circle cx="262" cy="430" r="2"/>
+</g>
+<path d="M248 166L276 194M276 166L248 194" fill="none" stroke="var(--ink)" stroke-width="4"/>
+<g fill="none" stroke="var(--ink)" stroke-width="1.6">
+<rect x="12" y="414" width="8" height="14" rx="4"/>
+<path d="M9 424a7 7 0 0 0 14 0M16 431V436"/>
+<ellipse cx="14" cy="372" rx="7" ry="6"/>
+<path d="M19 368L32 358M29 356L34 361"/>
+<rect x="8" y="276" width="28" height="12" rx="2"/>
+<path d="M13 282H31M13 285H31" stroke-width="1"/>
+<rect x="12" y="298" width="20" height="13" rx="2"/>
+<path d="M8 316H36"/>
+<path d="M10 176H16L24 168V196L16 188H10z"/>
+<path d="M28 175a8 8 0 0 1 0 14M32 170a14 14 0 0 1 0 24"/>
+</g>
+<g fill="var(--ink)" stroke="none" font-size="12">
+<text x="46" y="429">microfono</text>
+<text x="46" y="384">strumento</text>
+<text x="46" y="266" font-weight="bold">linea</text>
+<text x="46" y="184">cassa</text>
+</g>
+<g fill="var(--soft)" stroke="none" font-size="12" text-anchor="middle">
+<text x="188" y="362" font-size="11">DI box</text>
+<text x="262" y="400">cannon</text>
+<text x="262" y="358">cannon</text>
+<text x="262" y="283">jack</text>
+<text x="262" y="224">non collegare</text>
+<text x="262" y="239">agli ingressi</text>
+<text x="127" y="90">più forte</text>
+<text x="127" y="460">più debole</text>
+</g>
+<g fill="var(--acc)" stroke="none" font-size="12" text-anchor="middle" font-weight="bold">
+<text x="224" y="333">qui tutto</text>
+<text x="224" y="347">si incontra</text>
+</g>
+</svg>

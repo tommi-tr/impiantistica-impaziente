@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 470" role="img" aria-label="Adattatore industriale-italiana in alto; sotto il pannello del quadro mobile con cavo e spina industriale in ingresso e tre gruppi di prese italiane, ognuno con il suo interruttore: linea audio, luci sinistra, luci destra" font-family="inherit" font-size="12" stroke-linecap="round" stroke-linejoin="round">
+<defs><marker id="quadro-mobile-a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M1 1L9 5L1 9z" fill="var(--pow)" stroke="none"/></marker></defs>
+<g fill="none" stroke="var(--ink)" stroke-width="1.6">
+<rect x="14" y="22" width="52" height="40" rx="8" fill="var(--card)"/><circle cx="30" cy="42" r="4" fill="var(--bg)"/><circle cx="50" cy="42" r="4" fill="var(--bg)"/>
+<path d="M66 42H250" stroke="var(--pow)" stroke-width="2"/>
+<rect x="250" y="26" width="50" height="32" rx="6" fill="var(--card)"/><rect x="262" y="36" width="5" height="12" rx="2" fill="var(--bg)"/><rect x="273" y="36" width="5" height="12" rx="2" fill="var(--bg)"/><rect x="284" y="36" width="5" height="12" rx="2" fill="var(--bg)"/>
+<rect x="60" y="140" width="250" height="312" rx="8" fill="var(--card)"/>
+<path d="M8 300H60" stroke="var(--pow)" stroke-width="2" marker-end="url(#quadro-mobile-a)"/>
+<circle cx="8" cy="300" r="6" fill="var(--bg)"/>
+<g stroke-width="1.6">
+<rect x="76" y="190" width="30" height="40" rx="3" fill="var(--bg)"/><path d="M91 198V212" stroke-width="3"/>
+<rect x="76" y="290" width="30" height="40" rx="3" fill="var(--bg)"/><path d="M91 298V312" stroke-width="3"/>
+<rect x="76" y="390" width="30" height="40" rx="3" fill="var(--bg)"/><path d="M91 398V412" stroke-width="3"/>
+</g>
+<g fill="var(--bg)">
+<rect x="130" y="185" width="34" height="46" rx="5"/><rect x="172" y="185" width="34" height="46" rx="5"/><rect x="214" y="185" width="34" height="46" rx="5"/><rect x="256" y="185" width="34" height="46" rx="5"/>
+<rect x="130" y="285" width="34" height="46" rx="5"/><rect x="172" y="285" width="34" height="46" rx="5"/><rect x="214" y="285" width="34" height="46" rx="5"/>
+<rect x="130" y="385" width="34" height="46" rx="5"/><rect x="172" y="385" width="34" height="46" rx="5"/><rect x="214" y="385" width="34" height="46" rx="5"/>
+</g>
+<g fill="var(--ink)" stroke="none">
+<circle cx="140" cy="208" r="2"/><circle cx="147" cy="208" r="2"/><circle cx="154" cy="208" r="2"/>
+<circle cx="182" cy="208" r="2"/><circle cx="189" cy="208" r="2"/><circle cx="196" cy="208" r="2"/>
+<circle cx="224" cy="208" r="2"/><circle cx="231" cy="208" r="2"/><circle cx="238" cy="208" r="2"/>
+<circle cx="266" cy="208" r="2"/><circle cx="273" cy="208" r="2"/><circle cx="280" cy="208" r="2"/>
+<circle cx="140" cy="308" r="2"/><circle cx="147" cy="308" r="2"/><circle cx="154" cy="308" r="2"/>
+<circle cx="182" cy="308" r="2"/><circle cx="189" cy="308" r="2"/><circle cx="196" cy="308" r="2"/>
+<circle cx="224" cy="308" r="2"/><circle cx="231" cy="308" r="2"/><circle cx="238" cy="308" r="2"/>
+<circle cx="140" cy="408" r="2"/><circle cx="147" cy="408" r="2"/><circle cx="154" cy="408" r="2"/>
+<circle cx="182" cy="408" r="2"/><circle cx="189" cy="408" r="2"/><circle cx="196" cy="408" r="2"/>
+<circle cx="224" cy="408" r="2"/><circle cx="231" cy="408" r="2"/><circle cx="238" cy="408" r="2"/>
+</g>
+<rect x="70" y="180" width="224" height="56" rx="6" fill="none" stroke="var(--acc)" stroke-width="2.4"/>
+</g>
+<g fill="var(--ink)" stroke="none">
+<text x="158" y="34" text-anchor="middle" font-size="11" fill="var(--soft)">adattatore</text>
+<text x="14" y="82" font-size="11">industriale</text>
+<text x="244" y="82" font-size="11">italiana</text>
+<text x="70" y="168" font-weight="bold">linea audio</text>
+<text x="70" y="268" font-weight="bold">luci sinistra</text>
+<text x="70" y="368" font-weight="bold">luci destra</text>
+<text x="0" y="282" font-size="11" fill="var(--soft)">ingresso</text>
+<text x="0" y="294" font-size="11" fill="var(--soft)">industriale</text>
+</g>
+</svg>

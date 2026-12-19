@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 340" data-wide="1" role="img" aria-label="Una chitarra elettrica con cavo jack va all'ingresso Hi-Z di una DI box; dall'uscita un cavo cannon-cannon arriva al canale del mixer; dal Thru un secondo cavo va all'amplificatore della chitarra. La DI box trasforma un segnale ad alta impedenza in uno a bassa impedenza, bilanciato." font-family="inherit" font-size="13" stroke-linecap="round" stroke-linejoin="round">
+<defs><marker id="di-box-a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M1 1L9 5L1 9z" fill="var(--sig)" stroke="none"/></marker></defs>
+<g fill="none" stroke="var(--ink)" stroke-width="1.6">
+<!-- chitarra -->
+<path d="M20 70H110" stroke-width="5"/><rect x="8" y="62" width="14" height="16" rx="2" fill="var(--card)"/>
+<ellipse cx="128" cy="76" rx="22" ry="18" fill="var(--card)"/><ellipse cx="136" cy="112" rx="32" ry="26" fill="var(--card)"/>
+<rect x="116" y="66" width="30" height="42" fill="var(--card)" stroke="none"/>
+<path d="M126 90H148M126 100H148"/><circle cx="154" cy="116" r="4" fill="var(--bg)"/>
+<!-- DI box -->
+<rect x="290" y="60" width="170" height="130" rx="6" fill="var(--card)"/>
+<circle cx="300" cy="75" r="0"/>
+<circle cx="330" cy="105" r="10" fill="var(--bg)"/><circle cx="330" cy="105" r="3" fill="var(--ink)"/>
+<circle cx="330" cy="155" r="10" fill="var(--bg)"/><circle cx="330" cy="155" r="3" fill="var(--ink)"/>
+<rect x="378" y="95" width="24" height="16" rx="2" fill="var(--bg)"/><rect x="378" y="145" width="24" height="16" rx="2" fill="var(--bg)"/>
+<circle cx="430" cy="130" r="14" fill="var(--bg)"/><circle cx="430" cy="130" r="2" fill="var(--ink)"/><circle cx="424" cy="136" r="2" fill="var(--ink)"/><circle cx="436" cy="136" r="2" fill="var(--ink)"/>
+<rect x="320" y="92" width="26" height="26" rx="13" fill="none" stroke="var(--acc)" stroke-width="3"/>
+<!-- amplificatore -->
+<rect x="290" y="250" width="170" height="70" rx="6" fill="var(--card)"/><circle cx="375" cy="285" r="22" fill="var(--bg)"/><circle cx="375" cy="285" r="6"/>
+<!-- mixer canale -->
+<rect x="600" y="50" width="100" height="150" rx="6" fill="var(--card)"/>
+<circle cx="650" cy="86" r="14" fill="var(--bg)"/><circle cx="650" cy="86" r="2" fill="var(--ink)"/><circle cx="644" cy="92" r="2" fill="var(--ink)"/><circle cx="656" cy="92" r="2" fill="var(--ink)"/>
+<path d="M650 120V185" stroke="var(--rule)" stroke-width="4"/><rect x="640" y="145" width="20" height="12" rx="2" fill="var(--card)"/>
+</g>
+<g fill="none" stroke="var(--sig)" stroke-width="2">
+<path d="M154 116H250V105H320" marker-end="url(#di-box-a)"/>
+<path d="M444 130H560V86H600" marker-end="url(#di-box-a)"/>
+<path d="M330 165V215H300V268H290" marker-end="url(#di-box-a)" stroke-dasharray="0"/>
+</g>
+<g fill="var(--ink)" stroke="none">
+<text x="170" y="104" font-size="12" fill="var(--soft)">cavo jack</text>
+<text x="340" y="52" font-size="14" font-weight="bold">DI box</text>
+<text x="330" y="86" font-size="11" text-anchor="middle" fill="var(--acc)" font-weight="bold">ingresso Hi-Z</text>
+<text x="330" y="182" font-size="11" text-anchor="middle">Thru</text>
+<text x="390" y="132" font-size="11" text-anchor="middle">Pad</text>
+<text x="390" y="182" font-size="11" text-anchor="middle">Ground lift</text>
+<text x="430" y="162" font-size="11" text-anchor="middle">out</text>
+<text x="500" y="118" font-size="12" fill="var(--soft)">cannon-cannon</text>
+<text x="650" y="220" font-size="12" text-anchor="middle">canale del mixer</text>
+<text x="375" y="338" font-size="12" text-anchor="middle">amplificatore</text>
+<text x="60" y="160" font-size="12" text-anchor="middle">chitarra elettrica</text>
+<text x="60" y="230" font-size="12" text-anchor="middle" fill="var(--acc)" font-weight="bold">alta impedenza</text>
+<text x="60" y="250" font-size="12" text-anchor="middle" fill="var(--acc)" font-weight="bold">↓</text>
+<text x="60" y="270" font-size="12" text-anchor="middle" fill="var(--acc)" font-weight="bold">bassa impedenza,</text>
+<text x="60" y="286" font-size="12" text-anchor="middle" fill="var(--acc)" font-weight="bold">bilanciato</text>
+<text x="185" y="245" font-size="11" fill="var(--soft)">dal Thru all'ampli</text>
+</g>
+</svg>
