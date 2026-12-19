@@ -103,6 +103,7 @@ function shell({ title, desc, body, rel = '' }) {
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>${esc(title)}</title>
+<meta name="claude:search" content="Guida agli impianti audio per chi va di fretta, divisa in quattro livelli scelti con un cursore a fader: dai passi essenziali a tutto il mixer comando per comando. Stile da manuale di mixer, con schemi vettoriali, tema chiaro e scuro.">
 <meta name="description" content="${esc(desc)}">
 <link rel="icon" href="${rel}favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="${rel}style.css">
@@ -110,7 +111,7 @@ function shell({ title, desc, body, rel = '' }) {
 </head>
 <body>
 <header id="bar"><div class="in">
-  <a class="home" href="${rel}./" aria-label="Indice">Impiantistica<span> per l'impaziente</span></a>
+  <a class="home" href="${rel}index.html" aria-label="Indice">Impiantistica<span> per l'impaziente</span></a>
   <div id="fader">
     <label for="lv">Quanto vai di fretta?</label>
     <input id="lv" type="range" min="1" max="4" step="1" value="2" aria-valuetext="Livello 2">
@@ -138,7 +139,7 @@ chapters.forEach((c, i) => {
   const fl = primoLv(c);
   const assente = fl > 1 ? `<div class="absent-note r1${fl - 1}"><p>Questo capitolo comincia al livello ${fl}, <i>${esc(NOMI_LUNGHI[fl - 1])}</i>. Ai livelli più bassi non ti serve.</p><button type="button" class="go" data-go="${fl}">Passa al livello ${fl}</button></div>` : '';
   const more = [1, 2, 3].map(l => `<button type="button" class="go more r${l}${l}" data-go="${l + 1}">Vuoi sapere di più? Livello ${l + 1}, ${esc(NOMI_LUNGHI[l].toLowerCase())} →</button>`).join('');
-  const nav = `<nav class="pn">${prev ? `<a href="${slugFile(prev)}"><span>← ${badge(prev)}</span>${titoli(prev, 'b')}</a>` : '<span></span>'}${next ? `<a class="nx" href="${slugFile(next)}"><span>${badge(next)} →</span>${titoli(next, 'b')}</a>` : ''}</nav>`;
+  const nav = `<nav class="pn">${prev ? `<a href="${slugFile(prev)}.html"><span>← ${badge(prev)}</span>${titoli(prev, 'b')}</a>` : '<span></span>'}${next ? `<a class="nx" href="${slugFile(next)}.html"><span>${badge(next)} →</span>${titoli(next, 'b')}</a>` : ''}</nav>`;
   const toc = `<details class="loc"><summary>In questo capitolo</summary><ol>${c.sezioni.map(s => `<li class="r${s.min}4"><a href="#${esc(s.slug)}">${mdi(s.titolo)}</a></li>`).join('')}</ol></details>`;
   const body = `<main class="chap">
 <div class="in">
@@ -158,7 +159,7 @@ chapters.forEach((c, i) => {
 const tocRows = chapters.map(c => {
   const lv = [1, 2, 3, 4].map(l => c.sezioni.filter(s => s.min <= l).length);
   const sub = c.sezioni.slice(0, 40).map(s => `<span class="r${s.min}4">${mdi(s.titolo)}</span>`).join('');
-  return `<li class="${primoLv(c) > 1 ? 'opt-' + primoLv(c) : ''}"><a href="${slugFile(c)}">
+  return `<li class="${primoLv(c) > 1 ? 'opt-' + primoLv(c) : ''}"><a href="${slugFile(c)}.html">
    <span class="n">${badge(c)}</span>
    <span class="tt">${titoli(c, 'b')}</span>
    <span class="cnt">${lv.map((n, i) => `<span class="r${i + 1}${i + 1}">${n ? n + ' paragrafi' : 'dal livello ' + primoLv(c)}</span>`).join('')}</span>
